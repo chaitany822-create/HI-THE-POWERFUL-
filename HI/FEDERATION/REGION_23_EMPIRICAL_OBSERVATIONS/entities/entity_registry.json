@@ -1,0 +1,23 @@
+[
+  {
+    "entityId": "REG23-ENT-noaa_global_monitoring_laboratory",
+    "regionId": "HI-REG-23",
+    "entityType": "organization",
+    "canonicalName": "NOAA Global Monitoring Laboratory",
+    "aliases": [],
+    "attributes": {},
+    "temporalValidity": {
+      "era": "contemporary",
+      "validFrom": "1958-03-01",
+      "asOfDate": "2026-11-23",
+      "isTimeDependent": true
+    },
+    "provenanceSourceIds": [
+      "src_noaa_scripps"
+    ],
+    "recordIds": [
+      "REG23-OBS-MAUNALOA-CO2"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.828Z"
+  }
+]

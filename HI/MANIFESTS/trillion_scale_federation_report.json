@@ -1,0 +1,1637 @@
+{
+  "generatedAt": "2026-11-23T11:04:23.445Z",
+  "directiveTitle": "HI Universal Knowledge Vault — Trillion-Scale Masterization Architecture",
+  "longTermScaleTarget": "1,000,000,000,000+ meaningful records capacity (federated horizon; zero artificial fabrication)",
+  "initialTargetsPreserved": {
+    "hiUeoTarget": 900000,
+    "hiUeoCurrentRecords": 33,
+    "hiUkaTarget": 600000,
+    "hiUkaCurrentRecords": 55,
+    "note": "HI-UEO and HI-UKA remain strictly independent on HI/UEO/ and HI/UKA/ while operating as peer systems inside the 27+ Region Federation."
+  },
+  "askAiGeminiCompliance": {
+    "askAiUsesGemini": false,
+    "verifiedFilesFreeOfGeminiFallback": true,
+    "provider": "hi_native_llm"
+  },
+  "phase1VaultAudit": {
+    "existingVaultDocs": 26,
+    "existingVaultChunks": 663,
+    "existingVaultGraphConcepts": 253,
+    "existingKbEntries": 32,
+    "existingUeoRecords": 33,
+    "existingUkaRecords": 55,
+    "existingUeoUkaInteropBridges": 7,
+    "reusableSystems": [
+      "HI/KNOWLEDGE_VAULT/ (9 canonical layers + 26 subject dirs)",
+      "HI/UEO/ (256-shard Engineering & Intelligence Ontology, A..Z)",
+      "HI/UKA/ (256-shard Universal Knowledge Atlas, A..BC)",
+      "HI/INTEROP/ (Controlled UEO <-> UKA cross-system bridges)",
+      "CentralizedKnowledgeBase + HybridRetriever + 20 HI Specialists"
+    ]
+  },
+  "federationSummary": {
+    "totalRegisteredRegions": 27,
+    "coreRegionsCount": 27,
+    "discoveredRegionsCount": 0,
+    "totalUniqueConceptAndKnowledgeRecordsAcrossRegions": 12,
+    "totalUniqueEntitiesAcrossRegions": 13,
+    "totalTypedRelationshipsAcrossRegions": 1,
+    "totalCrossRegionInteropLinks": 4,
+    "strictIndependenceEnforced": true,
+    "zeroArtificialInflationVerified": true
+  },
+  "trillionScaleInfrastructureDesign": {
+    "architecturePattern": "Region-Federated + Hierarchical Temporal/Geographic Partitioning + 24-bit Consistent-Hash Ring + Content-Addressed Shards",
+    "localHardwareProfile": {
+      "cpuCores": 2,
+      "totalRamGB": 4,
+      "freeDiskGB": 755.29,
+      "maxLocalQuotaBytes": 4294967296
+    },
+    "distributedShardingStrategy": {
+      "hierarchicalPartitioning": "Region (HI-REG-01..27+) -> Temporal Era -> 12-bit Ring Prefix -> 24-bit Logical Partition",
+      "horizontalConsistentHashing": "FNV-1a 32-bit uniform bucket mapping (256 local .jsonl shards extensible to 16,777,216 cluster shards)",
+      "contentAddressedObjectStore": "SHA-256 content hashes deduplicate identical claims & enable immutable snapshot archival",
+      "tieredStorage": [
+        "hot_local_ssd",
+        "warm_institutional_cluster",
+        "cold_content_addressed_object_store"
+      ],
+      "capacityNote": "Trillion-record payloads are never loaded into single-node RAM. Local CPU node serves hot active shards and light metadata catalogs, while bulk billion/trillion capacity scales horizontally via object storage & distributed shard workers."
+    },
+    "memoryLayersImplemented": [
+      {
+        "id": "working_knowledge_memory",
+        "role": "Task-scoped bounded scratchpad holding only active retrieved shards and query decomposition state."
+      },
+      {
+        "id": "long_term_structured_knowledge",
+        "role": "Persistent sharded canonical concepts, definitions, properties, and hierarchies across Regions 01..27+."
+      },
+      {
+        "id": "episodic_research_memory",
+        "role": "Trace of verification passes, contradiction audits, and gap detections per inquiry."
+      },
+      {
+        "id": "source_provenance_memory",
+        "role": "Claim-level source citations, licences, independentGroupId anti-circular trees, and URLs."
+      },
+      {
+        "id": "mathematical_symbolic_memory",
+        "role": "Formal equations, axiomatic theorems, proofs, complexity bounds, and unit signatures."
+      },
+      {
+        "id": "entity_relationship_memory",
+        "role": "Universal entity registry (16 entity types) and basis-backed typed edges (16 relation types)."
+      },
+      {
+        "id": "historical_temporal_memory",
+        "role": "Dated eras, validFrom/validTo political borders, legal statuses, and archived superseded versions."
+      },
+      {
+        "id": "experimental_observation_memory",
+        "role": "External instrument/sensor datasets preserving calibration, SI units, error bars & directObservationByHI=false."
+      },
+      {
+        "id": "research_uncertainty_memory",
+        "role": "Disputed competing explanations, hypothesis status tracking, and HI-detected open frontier questions."
+      },
+      {
+        "id": "knowledge_evolution_memory",
+        "role": "Immutable changelog recording version transitions, retractions, and source freshness audits."
+      }
+    ],
+    "retrievalModesSupported": [
+      "exact",
+      "full_text",
+      "semantic",
+      "vector",
+      "graph_traversal",
+      "entity",
+      "mathematical",
+      "multilingual",
+      "temporal",
+      "geographic",
+      "evidence",
+      "research_paper",
+      "multimodal",
+      "cross_disciplinary"
+    ],
+    "acquisitionModalitiesSupported": [
+      "1. Textual documents (HTML, Markdown, PDF, TXT)",
+      "2. Tables and spreadsheets (CSV, TSV, statistical tables)",
+      "3. Scientific formulas (LaTeX, MathML)",
+      "4. Mathematical notation & formal proof trees",
+      "5. Images and scientific diagrams (SVG/PNG/TIFF metadata)",
+      "6. Audio archives & phonological recordings",
+      "7. Video lectures & consented procedural demonstrations",
+      "8. Structured databases (SQLite, SPARQL, REST/JSON)",
+      "9. Geospatial boundaries (GeoJSON, dated GIS polygons)",
+      "10. Scientific sensor/telescope calibrated measurements",
+      "11. Software documentation & ASTs (MIT/Apache/BSD repos)",
+      "12. Public peer-reviewed research datasets (Zenodo/NASA/CERN/WHO)"
+    ]
+  },
+  "regionDashboards": [
+    {
+      "generatedAt": "2026-11-23T11:04:23.441Z",
+      "regionId": "HI-REG-01",
+      "title": "REGION 01 — Mathematical Universe",
+      "storageRoot": "HI/FEDERATION/REGION_01_MATHEMATICAL_UNIVERSE",
+      "coupledLegacySystem": null,
+      "taxonomyStats": {
+        "totalNodes": 7,
+        "maxDepth": 1,
+        "populatedNodesCount": 1,
+        "uncoveredBranchesCount": 5,
+        "uncoveredBranchLabels": [
+          "1.2: Abstract Algebra, Rings, Fields, Lattices & Category Theory",
+          "1.3: Differential Geometry, Manifolds & Topology",
+          "1.4: Calculus, Real/Complex/Functional Analysis & PDEs",
+          "1.5: Probability, Statistics, Combinatorics, Hypergraphs & Logic",
+          "1.6: Optimization, Numerical Mathematics & Mathematical Physics"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 3,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 1,
+        "theories": 1,
+        "equations": 3,
+        "mathematicalProofs": 2,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 2,
+        "evidenceSupportedClaims": 2,
+        "relationships": 1,
+        "unresolvedQuestions": 1
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 2,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 1,
+        "knowledgeStatusDistribution": {
+          "established": 2,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-01 holds 2 canonical record(s) across 1/7 taxonomy nodes (5/6 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.441Z",
+      "regionId": "HI-REG-02",
+      "title": "REGION 02 — Physical Universe",
+      "storageRoot": "HI/FEDERATION/REGION_02_PHYSICAL_UNIVERSE",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 5,
+        "maxDepth": 0,
+        "populatedNodesCount": 1,
+        "uncoveredBranchesCount": 4,
+        "uncoveredBranchLabels": [
+          "2.1: Classical, Analytical & Continuum Mechanics",
+          "2.2: Quantum Mechanics, QFT, Particle & Nuclear Physics",
+          "2.3: Special & General Relativity & Cosmology",
+          "2.5: Electromagnetism, Optics, Acoustics & Plasma Physics"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 1,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 1,
+        "equations": 2,
+        "mathematicalProofs": 1,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 1,
+        "evidenceSupportedClaims": 1,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 1,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 1,
+        "knowledgeStatusDistribution": {
+          "established": 1,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-02 holds 1 canonical record(s) across 1/5 taxonomy nodes (4/5 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.442Z",
+      "regionId": "HI-REG-03",
+      "title": "REGION 03 — Chemical Universe",
+      "storageRoot": "HI/FEDERATION/REGION_03_CHEMICAL_UNIVERSE",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 4,
+        "maxDepth": 0,
+        "populatedNodesCount": 1,
+        "uncoveredBranchesCount": 3,
+        "uncoveredBranchLabels": [
+          "3.1: Molecular Structure, Bonding & Quantum/Computational Chemistry",
+          "3.3: Chemical Thermodynamics, Electrochemistry & Spectroscopy",
+          "3.4: Organic, Inorganic, Biochemistry & Materials Chemistry"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 1,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 1,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 1,
+        "evidenceSupportedClaims": 1,
+        "relationships": 0,
+        "unresolvedQuestions": 1
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 1,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 1,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 1,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-03 holds 1 canonical record(s) across 1/4 taxonomy nodes (3/4 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.442Z",
+      "regionId": "HI-REG-04",
+      "title": "REGION 04 — Biological Universe",
+      "storageRoot": "HI/FEDERATION/REGION_04_BIOLOGICAL_UNIVERSE",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 4,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 4,
+        "uncoveredBranchLabels": [
+          "4.1: Molecular Biology, Genetics, Genomics & Proteomics",
+          "4.2: Cellular Bioenergetics, Physiology & Developmental Biology",
+          "4.3: Evolutionary Biology, Microbiology, Botany & Zoology",
+          "4.4: Systems Biology, Bioinformatics & Synthetic Biology"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-04 holds 0 canonical record(s) across 0/4 taxonomy nodes (4/4 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.442Z",
+      "regionId": "HI-REG-05",
+      "title": "REGION 05 — Medical and Health Sciences",
+      "storageRoot": "HI/FEDERATION/REGION_05_MEDICAL_HEALTH",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 4,
+        "maxDepth": 0,
+        "populatedNodesCount": 1,
+        "uncoveredBranchesCount": 3,
+        "uncoveredBranchLabels": [
+          "5.1: Human Anatomy, Physiology & Homeostasis",
+          "5.2: Pathology, Immunology & Medical Microbiology",
+          "5.4: Diagnostics, Medical Imaging & Public Health"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 1,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 1,
+        "evidenceSupportedClaims": 1,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 1,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 1,
+        "knowledgeStatusDistribution": {
+          "established": 1,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-05 holds 1 canonical record(s) across 1/4 taxonomy nodes (3/4 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.442Z",
+      "regionId": "HI-REG-06",
+      "title": "REGION 06 — Earth and Environment",
+      "storageRoot": "HI/FEDERATION/REGION_06_EARTH_ENVIRONMENT",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 4,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 4,
+        "uncoveredBranchLabels": [
+          "6.1: Geology, Geophysics & Natural Hazards",
+          "6.2: Climatology, Meteorology & Atmospheric Processes",
+          "6.3: Oceanography, Hydrology & Cryosphere",
+          "6.4: Ecology, Biodiversity Conservation & Soil Science"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-06 holds 0 canonical record(s) across 0/4 taxonomy nodes (4/4 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.442Z",
+      "regionId": "HI-REG-07",
+      "title": "REGION 07 — Space and Astronomical Sciences",
+      "storageRoot": "HI/FEDERATION/REGION_07_SPACE_ASTRONOMY",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 3,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 3,
+        "uncoveredBranchLabels": [
+          "7.1: Stellar Evolution, Exoplanets & Planetary Science",
+          "7.2: Galactic Astronomy & Observational Cosmology",
+          "7.3: Orbital Mechanics & Space Exploration Missions"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-07 holds 0 canonical record(s) across 0/3 taxonomy nodes (3/3 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.442Z",
+      "regionId": "HI-REG-08",
+      "title": "REGION 08 — Universal Engineering Ontology (Preserves & Expands HI-UEO)",
+      "storageRoot": "HI/FEDERATION/REGION_08_ENGINEERING_ONTOLOGY",
+      "coupledLegacySystem": "HI-UEO",
+      "taxonomyStats": {
+        "totalNodes": 3,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 3,
+        "uncoveredBranchLabels": [
+          "8.1: Mechanical, Structural, Civil & Aerospace Systems",
+          "8.2: Electrical, Control, Robotics & Energy Engineering",
+          "8.3: Chemical, Materials, Biomedical, Manufacturing & Software Systems"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-08 holds 0 canonical record(s) across 0/3 taxonomy nodes (3/3 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.443Z",
+      "regionId": "HI-REG-09",
+      "title": "REGION 09 — Computer Science and Computational Universe",
+      "storageRoot": "HI/FEDERATION/REGION_09_COMPUTER_SCIENCE",
+      "coupledLegacySystem": "HI-UEO",
+      "taxonomyStats": {
+        "totalNodes": 3,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 3,
+        "uncoveredBranchLabels": [
+          "9.1: Algorithms, Complexity Classes & Data Structures",
+          "9.2: Distributed Systems, Databases, Networking & Security",
+          "9.3: Compilers, Programming Languages, OS & Parallel HPC Architecture"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-09 holds 0 canonical record(s) across 0/3 taxonomy nodes (3/3 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.443Z",
+      "regionId": "HI-REG-10",
+      "title": "REGION 10 — Artificial Intelligence and Intelligence Science",
+      "storageRoot": "HI/FEDERATION/REGION_10_AI_INTELLIGENCE_SCIENCE",
+      "coupledLegacySystem": "HI-UEO",
+      "taxonomyStats": {
+        "totalNodes": 3,
+        "maxDepth": 0,
+        "populatedNodesCount": 1,
+        "uncoveredBranchesCount": 2,
+        "uncoveredBranchLabels": [
+          "10.1: Sequence Architectures: Transformers, SSMs & Sparse MoE",
+          "10.2: Learning Theory, Optimization, RL & Self-Supervised Objectives"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 1,
+        "structures": 1,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 1,
+        "evidenceSupportedClaims": 1,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 1,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 1,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 1,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-10 holds 1 canonical record(s) across 1/3 taxonomy nodes (2/3 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.443Z",
+      "regionId": "HI-REG-11",
+      "title": "REGION 11 — Human Brain and Cognitive Sciences",
+      "storageRoot": "HI/FEDERATION/REGION_11_BRAIN_COGNITIVE",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 3,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 3,
+        "uncoveredBranchLabels": [
+          "11.1: Cellular & Systems Neurobiology",
+          "11.2: Perception, Memory, Attention & Decision Cognitive Models",
+          "11.3: Language Processing, Motor Control & Computational Neuroscience"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-11 holds 0 canonical record(s) across 0/3 taxonomy nodes (3/3 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.443Z",
+      "regionId": "HI-REG-12",
+      "title": "REGION 12 — Human History and Civilization",
+      "storageRoot": "HI/FEDERATION/REGION_12_HUMAN_HISTORY",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 3,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 3,
+        "uncoveredBranchLabels": [
+          "12.1: Prehistory, Bronze Age & Ancient Civilizations",
+          "12.2: Medieval, Early Modern & Silk Road Interactions",
+          "12.3: Modern Global, Economic, Technological & Migration History"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-12 holds 0 canonical record(s) across 0/3 taxonomy nodes (3/3 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.443Z",
+      "regionId": "HI-REG-13",
+      "title": "REGION 13 — Geography and Global Regions",
+      "storageRoot": "HI/FEDERATION/REGION_13_GEOGRAPHY_GLOBAL",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 3,
+        "maxDepth": 0,
+        "populatedNodesCount": 1,
+        "uncoveredBranchesCount": 2,
+        "uncoveredBranchLabels": [
+          "13.2: Sovereign Polities, States, Provinces, Cities & Territories (Dated)",
+          "13.3: Deserts, Forests, Islands & Cultural/Economic Regions"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 1,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 1,
+        "evidenceSupportedClaims": 1,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 1,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 1,
+        "knowledgeStatusDistribution": {
+          "established": 1,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-13 holds 1 canonical record(s) across 1/3 taxonomy nodes (2/3 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.443Z",
+      "regionId": "HI-REG-14",
+      "title": "REGION 14 — Human Cultures and Societies",
+      "storageRoot": "HI/FEDERATION/REGION_14_CULTURES_SOCIETIES",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 2,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 2,
+        "uncoveredBranchLabels": [
+          "14.1: Cultural & Social Anthropology, Heritage & Traditions",
+          "14.2: Sociology, Demography & Collective Social Dynamics"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-14 holds 0 canonical record(s) across 0/2 taxonomy nodes (2/2 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.443Z",
+      "regionId": "HI-REG-15",
+      "title": "REGION 15 — Languages and Communication",
+      "storageRoot": "HI/FEDERATION/REGION_15_LANGUAGES_COMMUNICATION",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 3,
+        "maxDepth": 0,
+        "populatedNodesCount": 1,
+        "uncoveredBranchesCount": 2,
+        "uncoveredBranchLabels": [
+          "15.1: Phonetics, Morphology, Syntax, Semantics & Pragmatics",
+          "15.3: Sign Languages, Multilingual Terminology & Translation Studies"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 1,
+        "uniqueEntities": 1,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 1,
+        "evidenceSupportedClaims": 1,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 1,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 1,
+        "knowledgeStatusDistribution": {
+          "established": 1,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-15 holds 1 canonical record(s) across 1/3 taxonomy nodes (2/3 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.444Z",
+      "regionId": "HI-REG-16",
+      "title": "REGION 16 — Philosophy, Logic and Epistemology",
+      "storageRoot": "HI/FEDERATION/REGION_16_PHILOSOPHY_LOGIC",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 3,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 3,
+        "uncoveredBranchLabels": [
+          "16.1: Formal Logic, Modal Systems & Argumentation",
+          "16.2: Epistemology & Philosophy of Science/Mathematics",
+          "16.3: Ethics, Metaphysics, Mind & Global Traditions"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-16 holds 0 canonical record(s) across 0/3 taxonomy nodes (3/3 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.444Z",
+      "regionId": "HI-REG-17",
+      "title": "REGION 17 — Economics, Business and Finance",
+      "storageRoot": "HI/FEDERATION/REGION_17_ECONOMICS_FINANCE",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 3,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 3,
+        "uncoveredBranchLabels": [
+          "17.1: Microeconomics, Game Theory & Market Equilibrium",
+          "17.2: Macroeconomics, Monetary Policy, Development & Economic History",
+          "17.3: Corporate Finance, Risk Management & Operations Research"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-17 holds 0 canonical record(s) across 0/3 taxonomy nodes (3/3 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.444Z",
+      "regionId": "HI-REG-18",
+      "title": "REGION 18 — Law, Governance and Political Science",
+      "storageRoot": "HI/FEDERATION/REGION_18_LAW_GOVERNANCE",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 2,
+        "maxDepth": 0,
+        "populatedNodesCount": 1,
+        "uncoveredBranchesCount": 1,
+        "uncoveredBranchLabels": [
+          "18.2: International Law, Treaties & Public Administration"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 1,
+        "uniqueEntities": 1,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 1,
+        "evidenceSupportedClaims": 1,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 1,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 1,
+        "knowledgeStatusDistribution": {
+          "established": 1,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-18 holds 1 canonical record(s) across 1/2 taxonomy nodes (1/2 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.444Z",
+      "regionId": "HI-REG-19",
+      "title": "REGION 19 — Arts, Literature and Creative Knowledge",
+      "storageRoot": "HI/FEDERATION/REGION_19_ARTS_LITERATURE",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 2,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 2,
+        "uncoveredBranchLabels": [
+          "19.1: World Literature, Poetics & Textual Criticism",
+          "19.2: Visual Arts, Musicology, Architecture & Design"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-19 holds 0 canonical record(s) across 0/2 taxonomy nodes (2/2 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.444Z",
+      "regionId": "HI-REG-20",
+      "title": "REGION 20 — Education and Human Learning",
+      "storageRoot": "HI/FEDERATION/REGION_20_EDUCATION_LEARNING",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 2,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 2,
+        "uncoveredBranchLabels": [
+          "20.1: Learning Sciences, Memory Retention & Mastery Pedagogy",
+          "20.2: Curriculum Architecture & Psychometric Assessment"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-20 holds 0 canonical record(s) across 0/2 taxonomy nodes (2/2 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.444Z",
+      "regionId": "HI-REG-21",
+      "title": "REGION 21 — Agriculture, Food and Natural Resources",
+      "storageRoot": "HI/FEDERATION/REGION_21_AGRICULTURE_RESOURCES",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 2,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 2,
+        "uncoveredBranchLabels": [
+          "21.1: Agronomy, Crop Genetics, Soil Health & Irrigation",
+          "21.2: Food Science, Forestry & Fisheries Management"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-21 holds 0 canonical record(s) across 0/2 taxonomy nodes (2/2 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.444Z",
+      "regionId": "HI-REG-22",
+      "title": "REGION 22 — Technology and Invention History",
+      "storageRoot": "HI/FEDERATION/REGION_22_TECHNOLOGY_HISTORY",
+      "coupledLegacySystem": "HI-UEO",
+      "taxonomyStats": {
+        "totalNodes": 2,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 2,
+        "uncoveredBranchLabels": [
+          "22.1: Industrial Revolutions, Historical Machines & Metrology",
+          "22.2: Documented Technological Failures & Root-Cause Archives"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-22 holds 0 canonical record(s) across 0/2 taxonomy nodes (2/2 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.444Z",
+      "regionId": "HI-REG-23",
+      "title": "REGION 23 — Observations and Empirical Data",
+      "storageRoot": "HI/FEDERATION/REGION_23_EMPIRICAL_OBSERVATIONS",
+      "coupledLegacySystem": null,
+      "taxonomyStats": {
+        "totalNodes": 2,
+        "maxDepth": 0,
+        "populatedNodesCount": 1,
+        "uncoveredBranchesCount": 1,
+        "uncoveredBranchLabels": [
+          "23.2: Laboratory Constants, Spectra & Biological Benchmark Datasets"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 1,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 1,
+        "experimentalRecords": 0,
+        "publications": 1,
+        "evidenceSupportedClaims": 1,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 1,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 1,
+        "knowledgeStatusDistribution": {
+          "established": 1,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-23 holds 1 canonical record(s) across 1/2 taxonomy nodes (1/2 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.445Z",
+      "regionId": "HI-REG-24",
+      "title": "REGION 24 — Scientific Knowledge and Research Evidence",
+      "storageRoot": "HI/FEDERATION/REGION_24_RESEARCH_EVIDENCE",
+      "coupledLegacySystem": null,
+      "taxonomyStats": {
+        "totalNodes": 2,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 2,
+        "uncoveredBranchLabels": [
+          "24.1: Reproducibility Studies, Meta-Analyses & Conflicting Evidence",
+          "24.2: Experimental Methodologies & Falsification Records"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-24 holds 0 canonical record(s) across 0/2 taxonomy nodes (2/2 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.445Z",
+      "regionId": "HI-REG-25",
+      "title": "REGION 25 — Procedural and Practical Knowledge",
+      "storageRoot": "HI/FEDERATION/REGION_25_PROCEDURAL_PRACTICAL",
+      "coupledLegacySystem": "HI-UEO",
+      "taxonomyStats": {
+        "totalNodes": 2,
+        "maxDepth": 0,
+        "populatedNodesCount": 0,
+        "uncoveredBranchesCount": 2,
+        "uncoveredBranchLabels": [
+          "25.1: Scientific Laboratory & Cleanroom Standard Protocols",
+          "25.2: Engineering Maintenance, Diagnostics & Manufacturing Workflows"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 0,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 0,
+        "evidenceSupportedClaims": 0,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 0,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 0,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-25 holds 0 canonical record(s) across 0/2 taxonomy nodes (2/2 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.445Z",
+      "regionId": "HI-REG-26",
+      "title": "REGION 26 — Interdisciplinary Knowledge",
+      "storageRoot": "HI/FEDERATION/REGION_26_INTERDISCIPLINARY",
+      "coupledLegacySystem": null,
+      "taxonomyStats": {
+        "totalNodes": 2,
+        "maxDepth": 0,
+        "populatedNodesCount": 1,
+        "uncoveredBranchesCount": 1,
+        "uncoveredBranchLabels": [
+          "26.2: Socio-Technical Bridges (Neuroeconomics, Comp Linguistics, Climate-Economy)"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 1,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 1,
+        "equations": 2,
+        "mathematicalProofs": 1,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 1,
+        "evidenceSupportedClaims": 1,
+        "relationships": 0,
+        "unresolvedQuestions": 0
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 1,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 1,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 1,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 0,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-26 holds 1 canonical record(s) across 1/2 taxonomy nodes (1/2 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    },
+    {
+      "generatedAt": "2026-11-23T11:04:23.445Z",
+      "regionId": "HI-REG-27",
+      "title": "REGION 27 — Unknown and Frontier Research",
+      "storageRoot": "HI/FEDERATION/REGION_27_UNKNOWN_FRONTIER",
+      "coupledLegacySystem": "HI-UKA",
+      "taxonomyStats": {
+        "totalNodes": 3,
+        "maxDepth": 0,
+        "populatedNodesCount": 1,
+        "uncoveredBranchesCount": 2,
+        "uncoveredBranchLabels": [
+          "27.2: Open Physical, Biological & Emerging Scientific Frontiers",
+          "27.3: HI-Detected Research Gaps & Emerging Knowledge Territories"
+        ]
+      },
+      "recordCountsByType": {
+        "uniqueConcepts": 0,
+        "uniqueEntities": 1,
+        "structures": 0,
+        "mechanisms": 0,
+        "algorithms": 0,
+        "theories": 0,
+        "equations": 0,
+        "mathematicalProofs": 0,
+        "scientificObservations": 0,
+        "experimentalRecords": 0,
+        "publications": 1,
+        "evidenceSupportedClaims": 1,
+        "relationships": 0,
+        "unresolvedQuestions": 3
+      },
+      "verificationAndQuality": {
+        "verifiedRecords": 1,
+        "recordsRequiringReview": 0,
+        "disputedRecords": 0,
+        "duplicateCandidatesBlocked": 0,
+        "missingFieldsCount": 0,
+        "safetyBlockedCount": 0,
+        "meanIndependentSourceGroups": 1,
+        "knowledgeStatusDistribution": {
+          "established": 0,
+          "strongly_supported": 0,
+          "provisional": 0,
+          "disputed": 0,
+          "hypothetical": 0,
+          "refuted": 0,
+          "obsolete": 0,
+          "unresolved": 1,
+          "unknown": 0
+        }
+      },
+      "honestAssessmentNote": "HI-REG-27 holds 1 canonical record(s) across 1/3 taxonomy nodes (2/3 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+    }
+  ],
+  "phasedImplementationPlan": [
+    {
+      "phase": "PHASE 1 — EXISTING VAULT AUDIT",
+      "title": "Full Codebase, Vault, UEO/UKA & Ask AI Audit",
+      "status": "completed_audit",
+      "summary": "Inspected 26 Vault docs, 32 KB entries, 33 UEO records, 55 UKA records, and verified Ask AI is Gemini-free."
+    },
+    {
+      "phase": "PHASE 2–4 — UNIVERSAL FEDERATED TAXONOMY, STANDARDIZATION & 27 REGIONS",
+      "title": "Independent 27-Region Federation + 8-Axis Tags + Controlled Interop",
+      "status": "implemented_architecture",
+      "summary": "Mounted 27 independent federated region repositories with 256-bucket sharding, 16+ entity/relation contracts, 18-metric audits, and cross-region interop links."
+    },
+    {
+      "phase": "PHASE 5–8 — ACQUISITION, CLAIM VERIFICATION, 14-MODE RETRIEVAL & MAINTENANCE",
+      "title": "Multi-Source Licence-Gated Connectors, Anti-Circular Verification & Hybrid Search",
+      "status": "operational_foundation",
+      "summary": "Active claim-level provenance, safety/privacy blocker, atomization context check, dated geographic/legal enforcement, and 14-mode federated hybrid search."
+    },
+    {
+      "phase": "PHASE 9–10 — DISTRIBUTED CLUSTER SCALING & UNIVERSAL COVERAGE EXPANSION",
+      "title": "Cluster Object-Store Migration Toward 1T+ Horizon",
+      "status": "gated_future_scale",
+      "summary": "Requires distributed object storage & operator budget/licensing approval before petabyte/terabyte bulk ingestion; model pretraining intentionally excluded."
+    }
+  ]
+}

@@ -1,0 +1,1312 @@
+{
+  "generatedAt": "2026-11-20T12:38:07.934Z",
+  "vaultRoot": "/app/applet/HI/KNOWLEDGE_VAULT",
+  "totalSourcesDiscovered": 35,
+  "totalSourcesVisited": 35,
+  "totalDocumentsIdentified": 84,
+  "totalDocumentsDownloaded": 26,
+  "totalDocumentsExtracted": 26,
+  "totalDocumentsSaved": 26,
+  "totalDocumentsVerified": 25,
+  "totalExtractedTextVolumeWords": 143713,
+  "totalStorageConsumedBytes": 2963922,
+  "totalStorageConsumedMB": 2.827,
+  "failedDownloads": 1,
+  "incompleteExtractions": 1,
+  "restrictedResources": 10,
+  "remainingDocuments": 58,
+  "populatedSubjectDirectories": 26,
+  "expectedSubjectDirectories": 27,
+  "measuredEligibleCoveragePct": 33.3,
+  "localSearchIndexStats": {
+    "totalChunks": 663,
+    "totalDocuments": 26,
+    "updatedAt": "2026-11-20T12:38:07.644Z"
+  },
+  "ocrAvailable": false,
+  "ocrNote": "Tesseract/OCR binary not installed on host; born-digital PDF/EPUB/HTML/XML/TXT/DOCX extraction is active, and image-only scanned PDFs are marked needs_ocr.",
+  "storageStats": {
+    "totalDocuments": 26,
+    "totalCatalogItems": 84,
+    "trainingPermittedDocs": 26,
+    "restrictedMetadataOnlyDocs": 0,
+    "totalWordsExtracted": 143713,
+    "totalBytesRawAndExtracted": 2963922,
+    "totalMB": 2.827,
+    "byCategory": {
+      "encyclopedic": {
+        "docs": 20,
+        "words": 140686,
+        "bytes": 2848958
+      },
+      "gov_intl_data": {
+        "docs": 3,
+        "words": 1063,
+        "bytes": 40528
+      },
+      "ai_ml_quantum": {
+        "docs": 2,
+        "words": 1512,
+        "bytes": 61359
+      },
+      "programming_tech": {
+        "docs": 1,
+        "words": 452,
+        "bytes": 13077
+      }
+    },
+    "bySubjectDirectory": {
+      "SCIENCE": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 11623,
+        "bytes": 234360
+      },
+      "PHYSICS": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 4750,
+        "bytes": 97340
+      },
+      "MATHEMATICS": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 5785,
+        "bytes": 113643
+      },
+      "CHEMISTRY": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 6484,
+        "bytes": 133004
+      },
+      "ENGINEERING": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 2058,
+        "bytes": 43921
+      },
+      "BIOLOGY": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 7359,
+        "bytes": 152646
+      },
+      "ARTIFICIAL_INTELLIGENCE": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 13316,
+        "bytes": 265719
+      },
+      "GEOGRAPHY": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 9240,
+        "bytes": 180104
+      },
+      "POLITICAL_SCIENCE": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 2381,
+        "bytes": 51317
+      },
+      "HISTORY": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 16131,
+        "bytes": 321543
+      },
+      "LAW": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 1522,
+        "bytes": 30533
+      },
+      "ECONOMICS": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 6764,
+        "bytes": 140297
+      },
+      "PHILOSOPHY": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 8037,
+        "bytes": 167317
+      },
+      "PSYCHOLOGY": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 4216,
+        "bytes": 88246
+      },
+      "AGRICULTURE": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 695,
+        "bytes": 15620
+      },
+      "LANGUAGES": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 5507,
+        "bytes": 115190
+      },
+      "TECHNOLOGY": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 4535,
+        "bytes": 92119
+      },
+      "ENVIRONMENT": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 9813,
+        "bytes": 194984
+      },
+      "ARTS_AND_CULTURE": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 16398,
+        "bytes": 322799
+      },
+      "OTHER_KNOWLEDGE": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 4072,
+        "bytes": 88256
+      },
+      "GOVERNMENT_DATA": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 67,
+        "bytes": 4200
+      },
+      "ASTRONOMY": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 955,
+        "bytes": 32599
+      },
+      "MEDICINE": {
+        "docs": 1,
+        "verified": 0,
+        "incomplete": 1,
+        "words": 41,
+        "bytes": 3729
+      },
+      "OPEN_SOURCE_LIBRARIES": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 782,
+        "bytes": 32653
+      },
+      "COMPUTER_SCIENCE": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 452,
+        "bytes": 13077
+      },
+      "QUANTUM_COMPUTING": {
+        "docs": 1,
+        "verified": 1,
+        "incomplete": 0,
+        "words": 730,
+        "bytes": 28706
+      }
+    }
+  },
+  "coverageRegistry": {
+    "generatedAt": "2026-11-20T12:38:07.934Z",
+    "vaultRoot": "/app/applet/HI/KNOWLEDGE_VAULT",
+    "totalKnownRepositories": 35,
+    "totalDiscoveredRepositories": 30,
+    "totalAccessibleDocuments": 78,
+    "totalAcquiredDocuments": 26,
+    "totalFailedAcquisitions": 6,
+    "totalRestrictedCollections": 10,
+    "totalRemainingUnprocessed": 52,
+    "measuredCoveragePct": 33.3,
+    "coverageMeasurementNote": "Measured coverage reflects verified acquired documents divided strictly by discovered eligible open-licensed catalog items (never fabricated). Restricted copyrighted portals are tracked separately.",
+    "domains": [
+      {
+        "knowledgeDomain": "ncert_education",
+        "knownRepositories": [
+          "NCERT Official Portal",
+          "NCERT Textbooks (Classes 1–12)",
+          "ePathshala & eResources",
+          "DIKSHA National Digital Infrastructure for Teachers",
+          "CIET-NCERT Digital Education",
+          "NPTEL & SWAYAM Engineering Lectures",
+          "NROER, Khan Academy & SWAYAM Educational Portals"
+        ],
+        "discoveredRepositories": [
+          "DIKSHA National Digital Infrastructure for Teachers",
+          "CIET-NCERT Digital Education",
+          "NPTEL & SWAYAM Engineering Lectures",
+          "NROER, Khan Academy & SWAYAM Educational Portals"
+        ],
+        "accessibleDocuments": 0,
+        "acquiredDocuments": 0,
+        "failedAcquisitions": 2,
+        "restrictedCollections": 7,
+        "remainingUnprocessedMaterials": 0,
+        "measuredCoveragePct": 0
+      },
+      {
+        "knowledgeDomain": "open_books",
+        "knownRepositories": [
+          "OpenStax Peer-Reviewed Textbooks",
+          "Wikibooks Open Textbooks",
+          "Project Gutenberg Public Domain Library",
+          "Open Textbook Library (UMN)",
+          "MIT OpenCourseWare",
+          "Open Book Publishers & OAPEN / DOAB",
+          "Noba Project Psychology",
+          "OER Commons Open Educational Resources"
+        ],
+        "discoveredRepositories": [
+          "OpenStax Peer-Reviewed Textbooks",
+          "Wikibooks Open Textbooks",
+          "Open Textbook Library (UMN)",
+          "MIT OpenCourseWare",
+          "Open Book Publishers & OAPEN / DOAB",
+          "Noba Project Psychology",
+          "OER Commons Open Educational Resources"
+        ],
+        "accessibleDocuments": 6,
+        "acquiredDocuments": 0,
+        "failedAcquisitions": 3,
+        "restrictedCollections": 2,
+        "remainingUnprocessedMaterials": 6,
+        "measuredCoveragePct": 0
+      },
+      {
+        "knowledgeDomain": "encyclopedic",
+        "knownRepositories": [
+          "Wikipedia (Preserved MediaWiki API + Full Article Extractor)",
+          "Wikidata & SPARQL Query Service",
+          "Wikisource & Wiktionary Open Corpus",
+          "Open Library & Internet Archive Metadata API",
+          "Encyclopaedia Britannica (Robots & Licence Check)",
+          "Internet Archive & Biodiversity Heritage Library"
+        ],
+        "discoveredRepositories": [
+          "Wikipedia (Preserved MediaWiki API + Full Article Extractor)",
+          "Wikidata & SPARQL Query Service",
+          "Wikisource & Wiktionary Open Corpus",
+          "Open Library & Internet Archive Metadata API",
+          "Internet Archive & Biodiversity Heritage Library"
+        ],
+        "accessibleDocuments": 39,
+        "acquiredDocuments": 20,
+        "failedAcquisitions": 1,
+        "restrictedCollections": 1,
+        "remainingUnprocessedMaterials": 19,
+        "measuredCoveragePct": 51.3
+      },
+      {
+        "knowledgeDomain": "scientific_research",
+        "knownRepositories": [
+          "arXiv e-Print API (Physics, CS, Math, Q-Bio)",
+          "Europe PMC Open Access Full-Text XML (incl. PLOS / PMC)",
+          "OpenAlex Scholarly Knowledge Index",
+          "Crossref, PubMed & Semantic Scholar APIs",
+          "DOAJ Directory of Open Access Journals",
+          "PLOS, Zenodo, CORE & Figshare Open Science Repositories"
+        ],
+        "discoveredRepositories": [
+          "arXiv e-Print API (Physics, CS, Math, Q-Bio)",
+          "Europe PMC Open Access Full-Text XML (incl. PLOS / PMC)",
+          "OpenAlex Scholarly Knowledge Index",
+          "Crossref, PubMed & Semantic Scholar APIs",
+          "DOAJ Directory of Open Access Journals",
+          "PLOS, Zenodo, CORE & Figshare Open Science Repositories"
+        ],
+        "accessibleDocuments": 10,
+        "acquiredDocuments": 0,
+        "failedAcquisitions": 0,
+        "restrictedCollections": 0,
+        "remainingUnprocessedMaterials": 10,
+        "measuredCoveragePct": 0
+      },
+      {
+        "knowledgeDomain": "programming_tech",
+        "knownRepositories": [
+          "Python 3 Official Documentation",
+          "MDN Web Docs, Rust Book & Go Docs",
+          "Stack Exchange Public Q&A API",
+          "ISO C++, Dev.Java, Go, Git SCM & GNU Official Documentation"
+        ],
+        "discoveredRepositories": [
+          "Python 3 Official Documentation",
+          "MDN Web Docs, Rust Book & Go Docs",
+          "Stack Exchange Public Q&A API",
+          "ISO C++, Dev.Java, Go, Git SCM & GNU Official Documentation"
+        ],
+        "accessibleDocuments": 7,
+        "acquiredDocuments": 1,
+        "failedAcquisitions": 0,
+        "restrictedCollections": 0,
+        "remainingUnprocessedMaterials": 6,
+        "measuredCoveragePct": 14.3
+      },
+      {
+        "knowledgeDomain": "ai_ml_quantum",
+        "knownRepositories": [
+          "GitHub Open-Source Repositories & AI/ML Docs API",
+          "PyTorch, TensorFlow, JAX, Keras, SciPy, SymPy, Pandas, Scikit-Learn, ONNX Docs",
+          "IBM Quantum (Qiskit), Google Cirq, NVIDIA CUDA-Q & PennyLane Docs"
+        ],
+        "discoveredRepositories": [
+          "GitHub Open-Source Repositories & AI/ML Docs API",
+          "PyTorch, TensorFlow, JAX, Keras, SciPy, SymPy, Pandas, Scikit-Learn, ONNX Docs",
+          "IBM Quantum (Qiskit), Google Cirq, NVIDIA CUDA-Q & PennyLane Docs"
+        ],
+        "accessibleDocuments": 11,
+        "acquiredDocuments": 2,
+        "failedAcquisitions": 0,
+        "restrictedCollections": 0,
+        "remainingUnprocessedMaterials": 9,
+        "measuredCoveragePct": 18.2
+      },
+      {
+        "knowledgeDomain": "gov_intl_data",
+        "knownRepositories": [
+          "NASA, World Bank, WHO & data.gov.in Open APIs"
+        ],
+        "discoveredRepositories": [
+          "NASA, World Bank, WHO & data.gov.in Open APIs"
+        ],
+        "accessibleDocuments": 5,
+        "acquiredDocuments": 3,
+        "failedAcquisitions": 0,
+        "restrictedCollections": 0,
+        "remainingUnprocessedMaterials": 2,
+        "measuredCoveragePct": 60
+      }
+    ],
+    "subjectsCovered": [
+      {
+        "subjectDir": "SCIENCE",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 11623,
+        "bytesStored": 234360
+      },
+      {
+        "subjectDir": "MATHEMATICS",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 5785,
+        "bytesStored": 113643
+      },
+      {
+        "subjectDir": "PHYSICS",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 4750,
+        "bytesStored": 97340
+      },
+      {
+        "subjectDir": "CHEMISTRY",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 6484,
+        "bytesStored": 133004
+      },
+      {
+        "subjectDir": "BIOLOGY",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 7359,
+        "bytesStored": 152646
+      },
+      {
+        "subjectDir": "MEDICINE",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 0,
+        "wordsExtracted": 41,
+        "bytesStored": 3729
+      },
+      {
+        "subjectDir": "ENGINEERING",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 2058,
+        "bytesStored": 43921
+      },
+      {
+        "subjectDir": "COMPUTER_SCIENCE",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 452,
+        "bytesStored": 13077
+      },
+      {
+        "subjectDir": "ARTIFICIAL_INTELLIGENCE",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 13316,
+        "bytesStored": 265719
+      },
+      {
+        "subjectDir": "QUANTUM_COMPUTING",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 730,
+        "bytesStored": 28706
+      },
+      {
+        "subjectDir": "HISTORY",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 16131,
+        "bytesStored": 321543
+      },
+      {
+        "subjectDir": "GEOGRAPHY",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 9240,
+        "bytesStored": 180104
+      },
+      {
+        "subjectDir": "POLITICAL_SCIENCE",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 2381,
+        "bytesStored": 51317
+      },
+      {
+        "subjectDir": "ECONOMICS",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 6764,
+        "bytesStored": 140297
+      },
+      {
+        "subjectDir": "LAW",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 1522,
+        "bytesStored": 30533
+      },
+      {
+        "subjectDir": "PHILOSOPHY",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 8037,
+        "bytesStored": 167317
+      },
+      {
+        "subjectDir": "PSYCHOLOGY",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 4216,
+        "bytesStored": 88246
+      },
+      {
+        "subjectDir": "LANGUAGES",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 5507,
+        "bytesStored": 115190
+      },
+      {
+        "subjectDir": "LITERATURE",
+        "acquiredDocuments": 0,
+        "verifiedDocuments": 0,
+        "wordsExtracted": 0,
+        "bytesStored": 0
+      },
+      {
+        "subjectDir": "AGRICULTURE",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 695,
+        "bytesStored": 15620
+      },
+      {
+        "subjectDir": "ASTRONOMY",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 955,
+        "bytesStored": 32599
+      },
+      {
+        "subjectDir": "ENVIRONMENT",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 9813,
+        "bytesStored": 194984
+      },
+      {
+        "subjectDir": "TECHNOLOGY",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 4535,
+        "bytesStored": 92119
+      },
+      {
+        "subjectDir": "ARTS_AND_CULTURE",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 16398,
+        "bytesStored": 322799
+      },
+      {
+        "subjectDir": "GOVERNMENT_DATA",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 67,
+        "bytesStored": 4200
+      },
+      {
+        "subjectDir": "OPEN_SOURCE_LIBRARIES",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 782,
+        "bytesStored": 32653
+      },
+      {
+        "subjectDir": "OTHER_KNOWLEDGE",
+        "acquiredDocuments": 1,
+        "verifiedDocuments": 1,
+        "wordsExtracted": 4072,
+        "bytesStored": 88256
+      }
+    ]
+  },
+  "sourcesSummary": [
+    {
+      "id": "ncert_official",
+      "name": "NCERT Official Portal",
+      "category": "ncert_education",
+      "licence": "Copyright NCERT (All Rights Reserved — Personal Study Only)",
+      "trainingPermitted": false,
+      "downloadStatus": "error",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 0,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "robotsAllowed": true,
+      "lastHttpStatus": 0
+    },
+    {
+      "id": "ncert_textbook_portal",
+      "name": "NCERT Textbooks (Classes 1–12)",
+      "category": "ncert_education",
+      "licence": "Copyright NCERT (Strictly No Commercial/Model Training Redistribution)",
+      "trainingPermitted": false,
+      "downloadStatus": "error",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 0,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "robotsAllowed": true,
+      "lastHttpStatus": 0
+    },
+    {
+      "id": "epathshala_portal",
+      "name": "ePathshala & eResources",
+      "category": "ncert_education",
+      "licence": "CIET/NCERT Educational Portal Terms",
+      "trainingPermitted": false,
+      "downloadStatus": "pending",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 0,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "robotsAllowed": true,
+      "lastHttpStatus": 0
+    },
+    {
+      "id": "diksha_gov",
+      "name": "DIKSHA National Digital Infrastructure for Teachers",
+      "category": "ncert_education",
+      "licence": "Mixed (CC-BY / NC / State Portal Terms per resource)",
+      "trainingPermitted": false,
+      "downloadStatus": "restricted",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 1,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "robotsAllowed": true,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "ciet_ncert",
+      "name": "CIET-NCERT Digital Education",
+      "category": "ncert_education",
+      "licence": "NCERT/CIET Portal Licence",
+      "trainingPermitted": false,
+      "downloadStatus": "restricted",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 1,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "robotsAllowed": true,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "nptel_swayam",
+      "name": "NPTEL & SWAYAM Engineering Lectures",
+      "category": "ncert_education",
+      "licence": "CC-BY-SA (Courseware) / Portal Terms",
+      "trainingPermitted": false,
+      "downloadStatus": "restricted",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 1,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "robotsAllowed": true,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "openstax_books",
+      "name": "OpenStax Peer-Reviewed Textbooks",
+      "category": "open_books",
+      "licence": "CC-BY 4.0",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 1,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "robotsAllowed": true,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "wikibooks_en",
+      "name": "Wikibooks Open Textbooks",
+      "category": "open_books",
+      "licence": "CC-BY-SA 4.0",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 4,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "project_gutenberg",
+      "name": "Project Gutenberg Public Domain Library",
+      "category": "open_books",
+      "licence": "Public Domain (US)",
+      "trainingPermitted": true,
+      "downloadStatus": "pending",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 0,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 0
+    },
+    {
+      "id": "open_textbook_library",
+      "name": "Open Textbook Library (UMN)",
+      "category": "open_books",
+      "licence": "CC-BY / CC-BY-SA (verified per title)",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 1,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "robotsAllowed": true,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "mit_ocw",
+      "name": "MIT OpenCourseWare",
+      "category": "open_books",
+      "licence": "CC-BY-NC-SA 4.0",
+      "trainingPermitted": false,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 1,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "robotsAllowed": true,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "open_book_publishers",
+      "name": "Open Book Publishers & OAPEN / DOAB",
+      "category": "open_books",
+      "licence": "CC-BY 4.0",
+      "trainingPermitted": true,
+      "downloadStatus": "pending",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 0,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "robotsAllowed": true,
+      "lastHttpStatus": 429
+    },
+    {
+      "id": "noba_psychology",
+      "name": "Noba Project Psychology",
+      "category": "open_books",
+      "licence": "CC-BY-NC-SA 4.0",
+      "trainingPermitted": false,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 1,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "robotsAllowed": true,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "oer_commons",
+      "name": "OER Commons Open Educational Resources",
+      "category": "open_books",
+      "licence": "Mixed Creative Commons (per item)",
+      "trainingPermitted": true,
+      "downloadStatus": "pending",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 0,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "robotsAllowed": true,
+      "lastHttpStatus": 403
+    },
+    {
+      "id": "wikipedia_api",
+      "name": "Wikipedia (Preserved MediaWiki API + Full Article Extractor)",
+      "category": "encyclopedic",
+      "licence": "CC-BY-SA 4.0",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "graphed",
+      "discoveredItemsCount": 31,
+      "acquiredDocsCount": 20,
+      "bytesStored": 935212,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "wikidata_sparql",
+      "name": "Wikidata & SPARQL Query Service",
+      "category": "encyclopedic",
+      "licence": "CC0 1.0 Public Domain",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 1,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "wikisource_wiktionary",
+      "name": "Wikisource & Wiktionary Open Corpus",
+      "category": "encyclopedic",
+      "licence": "CC-BY-SA 4.0 / Public Domain",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 5,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "openlibrary_archive",
+      "name": "Open Library & Internet Archive Metadata API",
+      "category": "encyclopedic",
+      "licence": "CC0 Metadata / Public Domain Items",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 1,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "britannica_check",
+      "name": "Encyclopaedia Britannica (Robots & Licence Check)",
+      "category": "encyclopedic",
+      "licence": "Proprietary Copyright Encyclopaedia Britannica Inc.",
+      "trainingPermitted": false,
+      "downloadStatus": "restricted",
+      "processingStatus": "blocked",
+      "discoveredItemsCount": 0,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "robotsAllowed": true
+    },
+    {
+      "id": "arxiv_api",
+      "name": "arXiv e-Print API (Physics, CS, Math, Q-Bio)",
+      "category": "scientific_research",
+      "licence": "arXiv Non-Exclusive / CC-BY (checked per paper)",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 5,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "europepmc_oa",
+      "name": "Europe PMC Open Access Full-Text XML (incl. PLOS / PMC)",
+      "category": "scientific_research",
+      "licence": "CC-BY / CC0 Open Access Subset (`isOpenAccess: Y`)",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 4,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "openalex_works",
+      "name": "OpenAlex Scholarly Knowledge Index",
+      "category": "scientific_research",
+      "licence": "CC0 Metadata & Abstracts",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 0,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 429
+    },
+    {
+      "id": "crossref_pubmed_semscho",
+      "name": "Crossref, PubMed & Semantic Scholar APIs",
+      "category": "scientific_research",
+      "licence": "CC0 / Public Domain Bibliographic Data",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 0,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 429
+    },
+    {
+      "id": "doaj_open_journals",
+      "name": "DOAJ Directory of Open Access Journals",
+      "category": "scientific_research",
+      "licence": "CC-BY / CC-BY-SA Open Journals",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 0,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 429
+    },
+    {
+      "id": "python_official_docs",
+      "name": "Python 3 Official Documentation",
+      "category": "programming_tech",
+      "licence": "PSF Zero-Clause BSD / Python Software Foundation License",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 2,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "mdn_rust_go_docs",
+      "name": "MDN Web Docs, Rust Book & Go Docs",
+      "category": "programming_tech",
+      "licence": "CC-BY-SA 2.5+ / MIT / BSD-3-Clause",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 2,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "github_open_docs",
+      "name": "GitHub Open-Source Repositories & AI/ML Docs API",
+      "category": "ai_ml_quantum",
+      "licence": "BSD-3-Clause / Apache-2.0 / MIT",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 2,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "stackexchange_api",
+      "name": "Stack Exchange Public Q&A API",
+      "category": "programming_tech",
+      "licence": "CC-BY-SA 4.0",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 1,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "gov_intl_open_data",
+      "name": "NASA, World Bank, WHO & data.gov.in Open APIs",
+      "category": "gov_intl_data",
+      "licence": "CC-BY 4.0 / US Government Public Domain",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "graphed",
+      "discoveredItemsCount": 5,
+      "acquiredDocsCount": 3,
+      "bytesStored": 15536,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "nroer_khan_swayam",
+      "name": "NROER, Khan Academy & SWAYAM Educational Portals",
+      "category": "ncert_education",
+      "licence": "CC-BY-SA (NROER) / Portal Terms (Khan Academy, SWAYAM)",
+      "trainingPermitted": false,
+      "downloadStatus": "restricted",
+      "processingStatus": "blocked",
+      "discoveredItemsCount": 1,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "robotsAllowed": true,
+      "lastHttpStatus": 0
+    },
+    {
+      "id": "archive_bhl_libraries",
+      "name": "Internet Archive & Biodiversity Heritage Library",
+      "category": "encyclopedic",
+      "licence": "Public Domain / CC0 / CC-BY (per item)",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 1,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "plos_zenodo_core_figshare",
+      "name": "PLOS, Zenodo, CORE & Figshare Open Science Repositories",
+      "category": "scientific_research",
+      "licence": "CC-BY 4.0 / CC0",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "pending",
+      "discoveredItemsCount": 1,
+      "acquiredDocsCount": 0,
+      "bytesStored": 0,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "ai_ml_frameworks_docs",
+      "name": "PyTorch, TensorFlow, JAX, Keras, SciPy, SymPy, Pandas, Scikit-Learn, ONNX Docs",
+      "category": "ai_ml_quantum",
+      "licence": "BSD-3-Clause / Apache-2.0 / MIT",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "graphed",
+      "discoveredItemsCount": 6,
+      "acquiredDocsCount": 1,
+      "bytesStored": 9911,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "quantum_sdk_docs",
+      "name": "IBM Quantum (Qiskit), Google Cirq, NVIDIA CUDA-Q & PennyLane Docs",
+      "category": "ai_ml_quantum",
+      "licence": "Apache-2.0",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "graphed",
+      "discoveredItemsCount": 3,
+      "acquiredDocsCount": 1,
+      "bytesStored": 8667,
+      "lastHttpStatus": 200
+    },
+    {
+      "id": "systems_cpp_java_git_gnu",
+      "name": "ISO C++, Dev.Java, Go, Git SCM & GNU Official Documentation",
+      "category": "programming_tech",
+      "licence": "GPL / MIT / BSD / CC-BY",
+      "trainingPermitted": true,
+      "downloadStatus": "completed",
+      "processingStatus": "graphed",
+      "discoveredItemsCount": 2,
+      "acquiredDocsCount": 1,
+      "bytesStored": 3808,
+      "lastHttpStatus": 200
+    }
+  ],
+  "knowledgeGraphSummary": {
+    "updatedAt": "2026-11-20T12:38:07.907Z",
+    "totalConcepts": 253,
+    "totalEdges": 801,
+    "crossSourceConceptCount": 32
+  },
+  "blockedOrFailedUrls": [
+    {
+      "url": "https://ncert.nic.in/textbook.php",
+      "sourceId": "ncert_official",
+      "reason": "fetch failed",
+      "httpStatus": 0,
+      "timestamp": "2026-11-20T12:35:59.075Z"
+    },
+    {
+      "url": "https://epathshala.nic.in/topics.php",
+      "sourceId": "epathshala_portal",
+      "reason": "The operation was aborted due to timeout",
+      "httpStatus": 0,
+      "timestamp": "2026-11-20T12:36:11.875Z"
+    },
+    {
+      "url": "https://gutendex.com/books/?search=science%20physics%20calculus",
+      "sourceId": "project_gutenberg",
+      "reason": "The operation was aborted due to timeout",
+      "httpStatus": 0,
+      "timestamp": "2026-11-20T12:36:24.140Z"
+    },
+    {
+      "url": "https://www.openbookpublishers.com/",
+      "sourceId": "open_book_publishers",
+      "reason": "HTTP 429",
+      "httpStatus": 429,
+      "timestamp": "2026-11-20T12:36:27.144Z"
+    },
+    {
+      "url": "https://www.oercommons.org/",
+      "sourceId": "oer_commons",
+      "reason": "HTTP 403",
+      "httpStatus": 403,
+      "timestamp": "2026-11-20T12:36:29.466Z"
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/On_the_Origin_of_Species_(1859)",
+      "sourceId": "wikisource_wiktionary",
+      "reason": "MediaWiki article \"On the Origin of Species (1859)\" has no plaintext extract.",
+      "timestamp": "2026-11-20T12:38:05.545Z"
+    }
+  ],
+  "jobSummary": {
+    "status": "completed",
+    "startedAt": "2026-11-20T12:37:03.884Z",
+    "activeWorkers": 0,
+    "queuedCount": 0,
+    "completedCount": 26,
+    "duplicateSkippedCount": 0,
+    "blockedByLicenceCount": 0,
+    "errorCount": 1,
+    "recentEvents": [
+      {
+        "timestamp": "2026-11-20T12:38:07.803Z",
+        "sourceId": "quantum_sdk_docs",
+        "message": "Acquired & extracted \"Key Features\" (730 words, complete, 0 eqs, 1 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:07.439Z",
+        "sourceId": "systems_cpp_java_git_gnu",
+        "message": "Acquired & extracted \"Git Distributed Version Control Core Reference\" (452 words, complete, 1 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:07.088Z",
+        "sourceId": "ai_ml_frameworks_docs",
+        "message": "Acquired & extracted \"pandas: A Powerful Python Data Analysis Toolkit\" (782 words, complete, 0 eqs, 2 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:06.690Z",
+        "sourceId": "gov_intl_open_data",
+        "message": "Acquired & extracted \"WHO Global Health Observatory Indicators (Open OData)\" (41 words, partial, 0 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:06.341Z",
+        "sourceId": "gov_intl_open_data",
+        "message": "Acquired & extracted \"NASA JWST & Planetary Science Archive Feed\" (955 words, complete, 0 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:05.920Z",
+        "sourceId": "gov_intl_open_data",
+        "message": "Acquired & extracted \"World Bank Open Macroeconomics Indicators (India Population)\" (67 words, complete, 0 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:05.549Z",
+        "sourceId": "wikisource_wiktionary",
+        "message": "Failed \"On the Origin of Species\": MediaWiki article \"On the Origin of Species (1859)\" has no plaintext extract.",
+        "level": "error"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:05.270Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Library and information science\" (4072 words, complete, 17 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:04.859Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"History of art\" (16398 words, complete, 31 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:04.424Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Climate change\" (9813 words, complete, 34 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:04.070Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Semiconductor\" (4535 words, complete, 13 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:03.596Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Linguistics\" (5507 words, complete, 27 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:03.166Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Agronomy\" (695 words, complete, 2 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:02.697Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Cognitive psychology\" (4216 words, complete, 15 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:02.370Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Epistemology\" (8037 words, complete, 14 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:01.943Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Macroeconomics\" (6764 words, complete, 27 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:01.447Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Constitutional law\" (1522 words, complete, 1 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:01.213Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"History of science\" (16131 words, complete, 40 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:00.850Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Political science\" (2381 words, complete, 9 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:00.585Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Plate tectonics\" (9240 words, complete, 20 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:38:00.389Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Artificial intelligence\" (13316 words, complete, 40 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:37:59.903Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Photosynthesis\" (7359 words, complete, 18 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:37:59.645Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Control engineering\" (2058 words, complete, 4 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:37:59.498Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Chemical reaction\" (6484 words, complete, 21 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:37:58.936Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Calculus\" (5785 words, complete, 31 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:37:58.839Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Thermodynamics\" (4750 words, complete, 12 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:37:58.587Z",
+        "sourceId": "wikipedia_api",
+        "message": "Acquired & extracted \"Scientific method\" (11623 words, complete, 33 eqs, 0 code blocks)",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:37:57.939Z",
+        "sourceId": "system",
+        "message": "Queued 27 tasks for parallel acquisition pool.",
+        "level": "info"
+      },
+      {
+        "timestamp": "2026-11-20T12:37:03.884Z",
+        "sourceId": "system",
+        "message": "Discovering resources across 35 repositories...",
+        "level": "info"
+      }
+    ],
+    "lastProcessedTitle": "Git Distributed Version Control Core Reference",
+    "finishedAt": "2026-11-20T12:38:07.803Z"
+  }
+}

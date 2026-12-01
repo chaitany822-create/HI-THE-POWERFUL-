@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-23",
+  "codeName": "OBSERVATIONS_EMPIRICAL_DATA",
+  "title": "REGION 23 — Observations and Empirical Data",
+  "idPrefix": "REG23-",
+  "coupledLegacySystem": null,
+  "recordsCount": 1,
+  "entitiesCount": 1,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 2,
+  "updatedAt": "2026-12-01T09:03:27.845Z"
+}

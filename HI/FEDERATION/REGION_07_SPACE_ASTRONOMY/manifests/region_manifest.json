@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-07",
+  "codeName": "SPACE_ASTRONOMICAL_SCIENCES",
+  "title": "REGION 07 — Space and Astronomical Sciences",
+  "idPrefix": "REG07-",
+  "coupledLegacySystem": "HI-UKA",
+  "recordsCount": 0,
+  "entitiesCount": 0,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 3,
+  "updatedAt": "2026-12-01T09:03:27.835Z"
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "recordId": "REG23-OBS-MAUNALOA-CO2",
+    "shardBucket": "shard_41",
+    "taxonomyNodeId": "reg23_n_23_1",
+    "exactName": "Mauna Loa Atmospheric CO2 Dry-Air Mole Fraction Reference Protocol",
+    "normalizedNameKey": "mauna loa atmospheric co2 dry-air mole fraction reference protocol",
+    "contentHashSha256": "903a98dd5cce76cddba6222c946d90952ec43a825f056a3b300c98c09cf813d9",
+    "informationType": "observation",
+    "knowledgeStatus": "established",
+    "subjects": [
+      "Empirical Data",
+      "Atmospheric Science",
+      "Climatology"
+    ],
+    "geoCountries": [],
+    "temporalEra": "contemporary",
+    "modalities": [
+      "sensor_data",
+      "temporal_data"
+    ],
+    "languages": [
+      "en"
+    ],
+    "independentSourceGroupsCount": 1,
+    "claimsCount": 1,
+    "mathematicalCount": 0,
+    "unresolvedQuestionsCount": 0,
+    "missingFieldsCount": 0,
+    "reviewRequired": false,
+    "safetyTier": "public_open",
+    "updatedAt": "2026-12-01T09:03:27.828Z"
+  }
+]

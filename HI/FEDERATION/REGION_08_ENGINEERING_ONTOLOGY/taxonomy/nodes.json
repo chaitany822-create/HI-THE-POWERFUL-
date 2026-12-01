@@ -1,0 +1,62 @@
+[
+  {
+    "nodeId": "reg08_n_8_1",
+    "regionId": "HI-REG-08",
+    "code": "8.1",
+    "name": "Mechanical, Structural, Civil & Aerospace Systems",
+    "parentId": null,
+    "depth": 0,
+    "description": "Continuum stress, CFD, truss resilience, propulsion & aerodynamics.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.181Z"
+  },
+  {
+    "nodeId": "reg08_n_8_2",
+    "regionId": "HI-REG-08",
+    "code": "8.2",
+    "name": "Electrical, Control, Robotics & Energy Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "VLSI, PID/LQR/MPC feedback, SLAM kinematics, power grids & fusion thermal loops.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.181Z"
+  },
+  {
+    "nodeId": "reg08_n_8_3",
+    "regionId": "HI-REG-08",
+    "code": "8.3",
+    "name": "Chemical, Materials, Biomedical, Manufacturing & Software Systems",
+    "parentId": null,
+    "depth": 0,
+    "description": "Reactors, metallurgy, imaging hardware, CNC/metrology, formal systems engineering.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.181Z"
+  }
+]

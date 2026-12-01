@@ -1,0 +1,42 @@
+{
+  "cycleNumber": 1,
+  "startedAt": "2026-11-28T08:44:49.060Z",
+  "finishedAt": "2026-11-28T08:45:07.428Z",
+  "durationSec": 18.37,
+  "stagesExecuted": [
+    "DATA_PREPARATION",
+    "PRETRAINING",
+    "CANDIDATE_CHECKPOINT",
+    "VALIDATION",
+    "EVALUATION",
+    "ERROR_ANALYSIS",
+    "ROLLBACK_TO_VERIFIED"
+  ],
+  "shardCursorStart": 0,
+  "shardCursorEnd": 8,
+  "replaySamplesMixed": 4,
+  "stepsCompleted": 4,
+  "ewcAnchorLambda": 0.0005,
+  "initialTrainLoss": 6.5458,
+  "finalTrainLoss": 7.3767,
+  "initialValLoss": 6.779,
+  "finalValLoss": 6.7476,
+  "perplexityAfter": 851.99,
+  "top1AccAfterPct": 1.51,
+  "maxGradNormObserved": 1.479,
+  "weightsFinite": true,
+  "coreRetentionLossBefore": 6.9827,
+  "coreRetentionLossAfter": 6.8386,
+  "forgettingDelta": -0.1441,
+  "approved": false,
+  "decisionReason": "ROLLED BACK to stage2-sft-awarpworm: finite=true, gradStable=true, val=6.7476 (ceiling=6.8590), forgettingDelta=-0.1441, probeCoherent=false (\",\").",
+  "checkpointId": "stage2-sft-awarpworm",
+  "rolledBackToCheckpoint": "stage2-sft-awarpworm",
+  "resourcesSnapshot": {
+    "cpuLoad1m": 0,
+    "freeMemoryMB": 2388,
+    "processRssMB": 357
+  },
+  "probeText": ",",
+  "probeCoherent": false
+}

@@ -1,0 +1,23 @@
+{
+  "docId": "online_2cbaf80a746c03",
+  "title": "Sine and cosine",
+  "subjectDirectory": "COMPUTER_SCIENCE",
+  "subject": "Solve cos(0) + sin(0)",
+  "language": "en",
+  "wordCount": 220,
+  "headings": [
+    "Sine and cosine"
+  ],
+  "definitions": [
+    "In mathematics, sine and cosine are trigonometric functions. The sine and cosine of an acute angle are defined in the context of a right triangle: the sine of an acute angle of a right triangle is the ratio of the length of the side opposite that angle to the length of the longest side of the triangle, the hypotenuse; the cosine is the ratio of the length of the adjacent side to that of the hypotenuse. For an angle θ, the sine and cosine functions are denoted as sin⁡(θ) and cos⁡(θ)."
+  ],
+  "equations": [],
+  "tables": [],
+  "codeBlocks": [],
+  "examples": [],
+  "references": [
+    "Sine and cosine — https://en.wikipedia.org/wiki/Sine_and_cosine",
+    "Euler's formula — https://en.wikipedia.org/wiki/Euler%27s_formula",
+    "Differentiation of trigonometric functions — https://en.wikipedia.org/wiki/Differentiation_of_trigonometric_functions"
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "nodeId": "reg26_n_26_1",
+    "regionId": "HI-REG-26",
+    "code": "26.1",
+    "name": "Quantitative Physical-Biological Bridges (Biophysics, Math Bio, Quantum Info)",
+    "parentId": null,
+    "depth": 0,
+    "description": "Reaction-diffusion morphogenesis, molecular biophysics, quantum Shannon bounds.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.200Z"
+  },
+  {
+    "nodeId": "reg26_n_26_2",
+    "regionId": "HI-REG-26",
+    "code": "26.2",
+    "name": "Socio-Technical Bridges (Neuroeconomics, Comp Linguistics, Climate-Economy)",
+    "parentId": null,
+    "depth": 0,
+    "description": "Integrated assessment models, distributional semantics, behavioral game theory.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.200Z"
+  }
+]

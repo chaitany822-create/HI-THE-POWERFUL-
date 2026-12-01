@@ -1,0 +1,2359 @@
+[
+  {
+    "id": "prog_py_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a Python function to flatten a 2D list."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\ndef flatten(matrix: list[list]) -> list:\n    return [x for row in matrix for x in row]\n```\n\nNested list comprehension."
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "beginner",
+    "expectedFormat": "code",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "def",
+      "for",
+      "return"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "prog_py_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a Python function to check if two strings are anagrams."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\ndef are_anagrams(a: str, b: str) -> bool:\n    return sorted(a.lower()) == sorted(b.lower())\n```\n\nCompares canonical sorted letters."
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "beginner",
+    "expectedFormat": "code",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "def",
+      "sorted",
+      "return"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "prog_js_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Rate-limit async concurrency with a simple queue in TS."
+      },
+      {
+        "role": "assistant",
+        "content": "```ts\nasync function runSequential<T>(tasks: Array<() => Promise<T>>): Promise<T[]> {\n  const out: T[] = [];\n  for (const task of tasks) out.push(await task());\n  return out;\n}\n```"
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "intermediate",
+    "expectedFormat": "code",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "async",
+      "await",
+      "Promise"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "prog_sql_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write SQL to update stock quantity safely only when sufficient inventory exists."
+      },
+      {
+        "role": "assistant",
+        "content": "```sql\nUPDATE inventory SET qty = qty - 1 WHERE sku = $1 AND qty >= 1;\n```"
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "advanced",
+    "expectedFormat": "code",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "UPDATE",
+      "WHERE",
+      "qty"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "prog_sql_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write CSS media query adjusting font size below 640px viewport width."
+      },
+      {
+        "role": "assistant",
+        "content": "```css\n@media (max-width: 640px) {\n  body { font-size: 15px; }\n}\n```"
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "beginner",
+    "expectedFormat": "code",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "@media",
+      "max-width",
+      "font-size"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "prog_cs_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Compare Stack and Queue data structures concisely"
+      },
+      {
+        "role": "assistant",
+        "content": "A Stack is Last-In-First-Out (push/pop at top, e.g., call stack), while a Queue is First-In-First-Out (enqueue back, dequeue front, e.g., task scheduling)."
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "LIFO",
+      "FIFO",
+      "Stack"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "prog_cs_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why normalize database tables up to 3NF?"
+      },
+      {
+        "role": "assistant",
+        "content": "Third Normal Form removes repeating groups and transitive dependencies, eliminating update, insert, and delete anomalies."
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "advanced",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "dependencies",
+      "anomalies",
+      "redundant"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "prog_cs_29",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write TypeScript interface for an API pagination response"
+      },
+      {
+        "role": "assistant",
+        "content": "```ts\ninterface Paginated<T> {\n  items: T[];\n  total: number;\n  page: number;\n  pageSize: number;\n}\n```"
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "interface",
+      "items",
+      "total"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "prog_cs_39",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write JS binary search returning true/false on sorted array"
+      },
+      {
+        "role": "assistant",
+        "content": "```js\nfunction hasTarget(arr, t) {\n  let l = 0, r = arr.length - 1;\n  while (l <= r) {\n    const m = (l + r) >> 1;\n    if (arr[m] === t) return true;\n    if (arr[m] < t) l = m + 1; else r = m - 1;\n  }\n  return false;\n}\n```"
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "while",
+      "return",
+      "false"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "prog_cs_49",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write Python function checking whether a list is strictly increasing"
+      },
+      {
+        "role": "assistant",
+        "content": "```python\ndef is_strict_inc(nums: list[float]) -> bool:\n    return all(a < b for a, b in zip(nums, nums[1:]))\n```"
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "all",
+      "zip",
+      "return"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "math_lin_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Solve 4x - 12 = 16 step by step."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Add 12 to both sides: 4x = 28.\nStep 2: Divide both sides by 4: x = 7."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "28",
+      "7"
+    ],
+    "exactExpected": "7",
+    "split": "test"
+  },
+  {
+    "id": "math_lin_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Solve 8x + 9 = 57 step by step."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Subtract 9 from both sides: 8x = 48.\nStep 2: Divide both sides by 8: x = 6."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "48",
+      "6"
+    ],
+    "exactExpected": "6",
+    "split": "test"
+  },
+  {
+    "id": "math_arith_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Calculate 18 * 19 + 58."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Apply operator precedence carefully to 18 * 19 + 58.\nExact Value = 400."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "beginner",
+    "expectedFormat": "exact_value",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "400"
+    ],
+    "exactExpected": "400",
+    "split": "test"
+  },
+  {
+    "id": "math_arith_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Calculate 84 * 15 - 60."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Apply operator precedence carefully to 84 * 15 - 60.\nExact Value = 1200."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "beginner",
+    "expectedFormat": "exact_value",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "1200"
+    ],
+    "exactExpected": "1200",
+    "split": "test"
+  },
+  {
+    "id": "math_arith_24",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Calculate 65 * 14 + 90."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Apply operator precedence carefully to 65 * 14 + 90.\nExact Value = 1000."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "beginner",
+    "expectedFormat": "exact_value",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "1000"
+    ],
+    "exactExpected": "1000",
+    "split": "test"
+  },
+  {
+    "id": "math_pct_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 5% of 840?"
+      },
+      {
+        "role": "assistant",
+        "content": "5% of 840 = (5 / 100) * 840 = 42."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "42"
+    ],
+    "exactExpected": "42",
+    "split": "test"
+  },
+  {
+    "id": "math_pct_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 6% of 950?"
+      },
+      {
+        "role": "assistant",
+        "content": "6% of 950 = (6 / 100) * 950 = 57."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "57"
+    ],
+    "exactExpected": "57",
+    "split": "test"
+  },
+  {
+    "id": "math_adv_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find slope passing through (2, 3) and (6, 15)."
+      },
+      {
+        "role": "assistant",
+        "content": "Slope m = (15 - 3) / (6 - 2) = 12 / 4 = 3."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "3"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "math_adv_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find log2(128)."
+      },
+      {
+        "role": "assistant",
+        "content": "Since 2^7 = 128, log2(128) = 7."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "7"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "math_adv_24",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Compute 2x2 determinant | 5  3 ; 2  4 |."
+      },
+      {
+        "role": "assistant",
+        "content": "det = 5*4 - 3*2 = 20 - 6 = 14."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "advanced",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "14"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "sci_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Distinguish DNA from RNA structurally."
+      },
+      {
+        "role": "assistant",
+        "content": "DNA is typically double-stranded with deoxyribose sugar and thymine (T); RNA is usually single-stranded with ribose sugar and uracil (U)."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "deoxyribose",
+      "thymine",
+      "uracil"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "sci_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the three main states of matter plus plasma?"
+      },
+      {
+        "role": "assistant",
+        "content": "Solid (fixed shape/volume), liquid (fixed volume, flows), gas (compressible, fills container), and plasma (ionized gas at high temperature)."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "solid",
+      "liquid",
+      "gas"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "sci_29",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What drives tectonic plate movement on Earth?"
+      },
+      {
+        "role": "assistant",
+        "content": "Mantle thermal convection, dense oceanic slab pull at subduction zones, and gravitational ridge push."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "convection",
+      "slab pull",
+      "mantle"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "sci_39",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is capillary action in plants?"
+      },
+      {
+        "role": "assistant",
+        "content": "Cohesion between water molecules and adhesion to narrow xylem walls pull water upward against gravity."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "cohesion",
+      "adhesion",
+      "xylem"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "sci_49",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Explain ozone layer importance cleanly."
+      },
+      {
+        "role": "assistant",
+        "content": "Stratospheric O3 absorbs harmful high-energy ultraviolet (UV-B/UV-C) solar radiation before it damages surface biological DNA."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "UV",
+      "O3",
+      "absorbs"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "sci_59",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Define isotonic, hypotonic, and hypertonic solutions."
+      },
+      {
+        "role": "assistant",
+        "content": "Isotonic matches cell solute concentration; hypotonic has lower solute (water enters cell); hypertonic has higher solute (water exits cell)."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "advanced",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "isotonic",
+      "hypotonic",
+      "hypertonic"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "sci_69",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What distinguishes asteroids from comets?"
+      },
+      {
+        "role": "assistant",
+        "content": "Asteroids are rocky/metallic bodies mostly in the inner asteroid belt, while comets contain volatile ices that vaporize into bright tails near the Sun."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "rocky",
+      "ice",
+      "tail"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "sci_79",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is Kirchhoff current law (KCL)?"
+      },
+      {
+        "role": "assistant",
+        "content": "Total electric current entering any circuit junction equals total current leaving that junction by charge conservation."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "junction",
+      "charge",
+      "conservation"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "sci_89",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is albedo in climate science?"
+      },
+      {
+        "role": "assistant",
+        "content": "Fraction of incident sunlight reflected back to space by a surface (fresh snow ~0.8–0.9 high albedo; dark ocean ~0.06 low albedo)."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "reflected",
+      "fraction",
+      "snow"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "sci_99",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is piezoelectricity?"
+      },
+      {
+        "role": "assistant",
+        "content": "Certain asymmetric crystals generate electric voltage when mechanically compressed—and deform slightly when voltage is applied (used in quartz watches)."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "advanced",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "crystal",
+      "voltage",
+      "compressed"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "logic_seq_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find the next number in the sequence: 1, 8, 27, 64, ?"
+      },
+      {
+        "role": "assistant",
+        "content": "Perfect cubes n^3: 5^3 = 125. Answer: 125."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "exact_value",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "125"
+    ],
+    "exactExpected": "125",
+    "split": "test"
+  },
+  {
+    "id": "logic_seq_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find the next number in the sequence: 20, 19, 17, 14, 10, ?"
+      },
+      {
+        "role": "assistant",
+        "content": "Subtract 1, 2, 3, 4, then 5 -> 5. Answer: 5."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "exact_value",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "5"
+    ],
+    "exactExpected": "5",
+    "split": "test"
+  },
+  {
+    "id": "logic_ded_5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "State the contrapositive of \"If a number ends in 0, then it is divisible by 5.\""
+      },
+      {
+        "role": "assistant",
+        "content": "Contrapositive: \"If a number is not divisible by 5, then it does not end in 0.\""
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "not divisible",
+      "does not end"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "logic_ded_15",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can a statement P AND (NOT P) ever be true in classical two-valued logic?"
+      },
+      {
+        "role": "assistant",
+        "content": "No. By the law of non-contradiction, P AND (NOT P) is always False."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "no",
+      "contradiction",
+      "false"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "logic_ded_25",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If some A are B, and all B are C, must some A be C?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes. The A elements that belong to B must also belong to C."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "yes"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "logic_ded_35",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Is \"Neither P nor Q\" equivalent to \"(NOT P) OR (NOT Q)\"?"
+      },
+      {
+        "role": "assistant",
+        "content": "No. \"Neither P nor Q\" means (NOT P) AND (NOT Q), which fails when either is true."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "no",
+      "and"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "logic_ded_45",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If yesterday was Tuesday, what day is two days after tomorrow?"
+      },
+      {
+        "role": "assistant",
+        "content": "Wednesday is today -> Thursday is tomorrow -> Saturday is two days after tomorrow."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "saturday"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "logic_ded_55",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Does P -> Q imply Q -> P?"
+      },
+      {
+        "role": "assistant",
+        "content": "No; Q -> P is the converse and is not logically guaranteed by P -> Q."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "no",
+      "converse"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ml_reves_1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"Gracias\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: Thank you\nGerman: Danke"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "thank"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ml_reves_3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"Buenas noches\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: Good night\nGerman: Gute Nacht"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "good"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ml_reves_5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"Disculpe\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: Excuse me\nGerman: Entschuldigung"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "excuse"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ml_reves_7",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"Entiendo\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: I understand\nGerman: Ich verstehe"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "i"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ml_reves_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"¿Dónde está la estación de tren?\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: Where is the train station?\nGerman: Wo ist der Bahnhof?"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "where"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ml_reves_11",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"Sí, por supuesto\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: Yes, of course\nGerman: Ja, natürlich"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "yes,"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ml_reves_13",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"Hasta mañana\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: See you tomorrow\nGerman: Bis morgen"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "see"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ml_reves_15",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"El conocimiento crece cuando se comparte\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: Knowledge grows when shared\nGerman: Wissen wächst, wenn man es teilt"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "knowledge"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ml_reves_17",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"Me llamo HI\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: My name is HI\nGerman: Ich heiße HI"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "my"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ml_reves_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"¿Qué hora es?\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: What time is it?\nGerman: Wie spät ist es?"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "what"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ctx_core_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Remember the secret code word is Aurora."
+      },
+      {
+        "role": "assistant",
+        "content": "Code word Aurora noted."
+      },
+      {
+        "role": "user",
+        "content": "What was the code word?"
+      },
+      {
+        "role": "assistant",
+        "content": "The code word is Aurora."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "aurora"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ctx_proj_budget_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "For project Nimbus, total budget is $250. We just spent $80 on parts."
+      },
+      {
+        "role": "assistant",
+        "content": "Logged $80 spent out of $250 for Nimbus."
+      },
+      {
+        "role": "user",
+        "content": "How much budget remains for it now?"
+      },
+      {
+        "role": "assistant",
+        "content": "$170 remains for Nimbus ($250 minus $80)."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "170"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ctx_proj_budget_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "For project Pulse, total budget is $375. We just spent $80 on parts."
+      },
+      {
+        "role": "assistant",
+        "content": "Logged $80 spent out of $375 for Pulse."
+      },
+      {
+        "role": "user",
+        "content": "How much budget remains for it now?"
+      },
+      {
+        "role": "assistant",
+        "content": "$295 remains for Pulse ($375 minus $80)."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "295"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ctx_proj_budget_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "For project Beacon, total budget is $500. We just spent $80 on parts."
+      },
+      {
+        "role": "assistant",
+        "content": "Logged $80 spent out of $500 for Beacon."
+      },
+      {
+        "role": "user",
+        "content": "How much budget remains for it now?"
+      },
+      {
+        "role": "assistant",
+        "content": "$420 remains for Beacon ($500 minus $80)."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "420"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ctx_proj_budget_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "For project Solstice, total budget is $625. We just spent $80 on parts."
+      },
+      {
+        "role": "assistant",
+        "content": "Logged $80 spent out of $625 for Solstice."
+      },
+      {
+        "role": "user",
+        "content": "How much budget remains for it now?"
+      },
+      {
+        "role": "assistant",
+        "content": "$545 remains for Solstice ($625 minus $80)."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "545"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ctx_proj_budget_24",
+    "messages": [
+      {
+        "role": "user",
+        "content": "For project Flint, total budget is $750. We just spent $80 on parts."
+      },
+      {
+        "role": "assistant",
+        "content": "Logged $80 spent out of $750 for Flint."
+      },
+      {
+        "role": "user",
+        "content": "How much budget remains for it now?"
+      },
+      {
+        "role": "assistant",
+        "content": "$670 remains for Flint ($750 minus $80)."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "670"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ctx_proj_budget_29",
+    "messages": [
+      {
+        "role": "user",
+        "content": "For project Saffron, total budget is $875. We just spent $80 on parts."
+      },
+      {
+        "role": "assistant",
+        "content": "Logged $80 spent out of $875 for Saffron."
+      },
+      {
+        "role": "user",
+        "content": "How much budget remains for it now?"
+      },
+      {
+        "role": "assistant",
+        "content": "$795 remains for Saffron ($875 minus $80)."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "795"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ctx_proj_budget_34",
+    "messages": [
+      {
+        "role": "user",
+        "content": "For project Silo, total budget is $1000. We just spent $80 on parts."
+      },
+      {
+        "role": "assistant",
+        "content": "Logged $80 spent out of $1000 for Silo."
+      },
+      {
+        "role": "user",
+        "content": "How much budget remains for it now?"
+      },
+      {
+        "role": "assistant",
+        "content": "$920 remains for Silo ($1000 minus $80)."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "920"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "gk_fact_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why was the Silk Road historically significant?"
+      },
+      {
+        "role": "assistant",
+        "content": "It linked East Asia, India, Persia, and the Mediterranean in overland trade of silk, spices, paper, and cultural ideas."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "trade",
+      "silk",
+      "asia"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "gk_fact_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Which atmospheric gas makes up roughly 78% of dry air?"
+      },
+      {
+        "role": "assistant",
+        "content": "Nitrogen (N2) accounts for ~78%, while oxygen accounts for ~21%."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "nitrogen",
+      "78"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "gk_fact_29",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who painted the Mona Lisa and The Last Supper?"
+      },
+      {
+        "role": "assistant",
+        "content": "Leonardo da Vinci."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "da vinci"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "gk_fact_39",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Which mountain range separates Europe from Asia traditionally?"
+      },
+      {
+        "role": "assistant",
+        "content": "The Ural Mountains (along with the Caucasus)."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "ural"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "gk_fact_49",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is an archipelago?"
+      },
+      {
+        "role": "assistant",
+        "content": "A chain or cluster of islands grouped together in a body of water (e.g., Indonesia or Japan)."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "islands"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "gk_fact_59",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who wrote \"1984\" and \"Animal Farm\"?"
+      },
+      {
+        "role": "assistant",
+        "content": "George Orwell."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "orwell"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "gk_fact_69",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does GDP per capita measure?"
+      },
+      {
+        "role": "assistant",
+        "content": "Total Gross Domestic Product divided by population, estimating average economic output per resident."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "population",
+      "output"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "gk_kb_7",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Summarize Why the Sky Is Blue: Rayleigh Scattering & Atmospheric Optics concisely based on verified educational knowledge."
+      },
+      {
+        "role": "assistant",
+        "content": "Earth's daytime sky appears blue because atmospheric N2 and O2 molecules scatter short-wavelength blue sunlight much more strongly than long-wavelength red light."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "split": "test"
+  },
+  {
+    "id": "gk_kb_17",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Summarize Linear Algebra, Vectors, Matrices, Eigenvalues & Probability concisely based on verified educational knowledge."
+      },
+      {
+        "role": "assistant",
+        "content": "Linear algebra models vector spaces and matrix transformations, while probability theory quantifies uncertainty, Bayes' theorem, and statistical inference."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "split": "test"
+  },
+  {
+    "id": "gk_kb_27",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Summarize Computer Science: Algorithms, Data Structures & Complexity (Big-O) concisely based on verified educational knowledge."
+      },
+      {
+        "role": "assistant",
+        "content": "Computer science designs efficient algorithms and data structures evaluated by asymptotic time and space complexity using Big-O notation."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "split": "test"
+  },
+  {
+    "id": "ms_dist_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A traveler moves 1 hour(s) at 20 km/h and then 2 hour(s) at 36 km/h. Find total distance."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: First leg = 1 * 20 = 20 km.\nStep 2: Second leg = 2 * 36 = 72 km.\nStep 3: Total = 20 + 72 = 92 km."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "20",
+      "72",
+      "92"
+    ],
+    "exactExpected": "92",
+    "split": "test"
+  },
+  {
+    "id": "ms_dist_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A traveler moves 2 hour(s) at 30 km/h and then 3 hour(s) at 36 km/h. Find total distance."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: First leg = 2 * 30 = 60 km.\nStep 2: Second leg = 3 * 36 = 108 km.\nStep 3: Total = 60 + 108 = 168 km."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "60",
+      "108",
+      "168"
+    ],
+    "exactExpected": "168",
+    "split": "test"
+  },
+  {
+    "id": "ms_shop_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "An item priced at $550 has a 10% discount, followed by 10% sales tax on the discounted price. Find the final total."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Discount = 10% of $550 = $55, leaving $495.\nStep 2: Tax = 10% of $495 = $49.5.\nStep 3: Final total = $495 + $49.5 = $544.5."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "495",
+      "49.5",
+      "544.5"
+    ],
+    "exactExpected": "544.5",
+    "split": "test"
+  },
+  {
+    "id": "ms_shop_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "An item priced at $1050 has a 10% discount, followed by 10% sales tax on the discounted price. Find the final total."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Discount = 10% of $1050 = $105, leaving $945.\nStep 2: Tax = 10% of $945 = $94.5.\nStep 3: Final total = $945 + $94.5 = $1039.5."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "945",
+      "94.5",
+      "1039.5"
+    ],
+    "exactExpected": "1039.5",
+    "split": "test"
+  },
+  {
+    "id": "ms_tank_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A 120-liter tank is filled by a pipe at 16 L/min while a drain leaks 4 L/min. How many minutes to fill from empty?"
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Net inflow rate = 16 - 4 = 12 L/min.\nStep 2: Time = 120 / 12 = 10 minutes."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "12",
+      "10"
+    ],
+    "exactExpected": "10",
+    "split": "test"
+  },
+  {
+    "id": "ms_tank_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A 192-liter tank is filled by a pipe at 18 L/min while a drain leaks 6 L/min. How many minutes to fill from empty?"
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Net inflow rate = 18 - 6 = 12 L/min.\nStep 2: Time = 192 / 12 = 16 minutes."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "12",
+      "16"
+    ],
+    "exactExpected": "16",
+    "split": "test"
+  },
+  {
+    "id": "ms_cust_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "An elevator rises 8 floors from 2, drops 5 floors, then climbs 9 floors. Final floor?"
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: 2 + 8 = 10. Step 2: 10 - 5 = 5. Step 3: 5 + 9 = 14th floor."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "14"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "ms_cust_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If 5x + y = 23 and y = 8, find x^2 + 1."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: 5x = 23 - 8 = 15 -> x = 3. Step 2: x^2 + 1 = 9 + 1 = 10."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "3",
+      "10"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "cre_haiku_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a haiku about spring blossom."
+      },
+      {
+        "role": "assistant",
+        "content": "Pink buds crack the bark,\nGentle thaw wakes sleepy roots,\nFinches claim the bough."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "bud",
+      "root",
+      "bough"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "cre_meta_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Create a clear everyday analogy explaining black hole event horizon."
+      },
+      {
+        "role": "assistant",
+        "content": "The event horizon resembles a waterfall lip where water flows faster than any fish can swim upstream."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "waterfall",
+      "upstream"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "cre_vig_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write an encouraging closing sentence for a coding student."
+      },
+      {
+        "role": "assistant",
+        "content": "Every bug you isolate today strengthens the intuition you will rely on for every project ahead."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "bug",
+      "intuition"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "cre_scene_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one vivid sensory sentence describing a greenhouse during a rainstorm."
+      },
+      {
+        "role": "assistant",
+        "content": "Raindrops drummed glass panes above rows of warm basil leaves and mist-beaded terracotta pots."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "greenhouse",
+      "rain"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "cre_scene_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one vivid sensory sentence describing a night street food stall."
+      },
+      {
+        "role": "assistant",
+        "content": "Woks hissed over blue flames, lifting garlic and ginger aroma into humid lantern-lit alleys."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "stall",
+      "lantern"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "cre_scene_29",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one vivid sensory sentence describing a calm coral reef lagoon."
+      },
+      {
+        "role": "assistant",
+        "content": "Parrotfish grazed pale limestone beside swaying sea fans beneath sunlit ripples."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "coral",
+      "reef"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "cre_scene_39",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one vivid sensory sentence describing a calm alpine tarn."
+      },
+      {
+        "role": "assistant",
+        "content": "Snow-dusted granite ridges stood upside down inside mirror-still glacial water."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "alpine",
+      "water"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "cre_scene_49",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one vivid sensory sentence describing a starry canyon campsite."
+      },
+      {
+        "role": "assistant",
+        "content": "Warm tea tin hands watched dying juniper embers fade beneath crisp high desert stars."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "canyon",
+      "stars"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "inst_ex_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Give 2 benefits of solar power as a numbered list with no intro."
+      },
+      {
+        "role": "assistant",
+        "content": "1. Zero direct greenhouse emissions during electricity generation.\n2. Abundant renewable energy source."
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "intermediate",
+    "expectedFormat": "list",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "1.",
+      "2."
+    ],
+    "split": "test"
+  },
+  {
+    "id": "inst_ex_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Return valid JSON object with boolean key \"isNativeLLM\": true and string \"provider\": \"HI\"."
+      },
+      {
+        "role": "assistant",
+        "content": "{\"isNativeLLM\":true,\"provider\":\"HI\"}"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "intermediate",
+    "expectedFormat": "json",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "isNativeLLM",
+      "HI"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "inst_cap1_3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Reply in ONE word only: What is the capital of India?"
+      },
+      {
+        "role": "assistant",
+        "content": "New Delhi"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "beginner",
+    "expectedFormat": "exact_value",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "new delhi"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "inst_cap2_6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Return compact valid JSON with keys \"country\" and \"continent\" for Chile."
+      },
+      {
+        "role": "assistant",
+        "content": "{\"country\":\"Chile\",\"continent\":\"South America\"}"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "intermediate",
+    "expectedFormat": "json",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "chile",
+      "south america"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "inst_cap3_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Output strictly as \"Country -> Capital\" on one line for Thailand."
+      },
+      {
+        "role": "assistant",
+        "content": "Thailand -> Bangkok"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "beginner",
+    "expectedFormat": "list",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "thailand",
+      "->"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "inst_cap1_13",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Reply in ONE word only: What is the capital of Vietnam?"
+      },
+      {
+        "role": "assistant",
+        "content": "Hanoi"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "beginner",
+    "expectedFormat": "exact_value",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "hanoi"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "inst_cap2_16",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Return compact valid JSON with keys \"country\" and \"continent\" for Portugal."
+      },
+      {
+        "role": "assistant",
+        "content": "{\"country\":\"Portugal\",\"continent\":\"Europe\"}"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "intermediate",
+    "expectedFormat": "json",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "portugal",
+      "europe"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "inst_cap3_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Output strictly as \"Country -> Capital\" on one line for South Korea."
+      },
+      {
+        "role": "assistant",
+        "content": "South Korea -> Seoul"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "beginner",
+    "expectedFormat": "list",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "south korea",
+      "->"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "web_id_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the difference between retrieving a Wikipedia page and training a Transformer?"
+      },
+      {
+        "role": "assistant",
+        "content": "Retrieval fetches external text at query time with links and leaves weights unchanged, while training updates neural weights via gradient optimization."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "retrieval",
+      "weights"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "web_dist_0",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for live election vote tallies, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "web_dist_2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for today’s flight arrival status, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "web_dist_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for latest CVE security vulnerability, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "web_dist_6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for today’s sports match score, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "web_dist_8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for live electricity grid carbon intensity, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "web_dist_10",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for current Mars rover mission log, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "web_dist_12",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for recent Supreme Court docket ruling, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "web_dist_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for current ISS orbital altitude, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "test"
+  },
+  {
+    "id": "web_dist_16",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for current snowpack level in Sierra Nevada, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "test"
+  }
+]

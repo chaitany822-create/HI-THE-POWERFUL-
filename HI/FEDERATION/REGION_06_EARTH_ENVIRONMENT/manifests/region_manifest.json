@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-06",
+  "codeName": "EARTH_AND_ENVIRONMENT",
+  "title": "REGION 06 — Earth and Environment",
+  "idPrefix": "REG06-",
+  "coupledLegacySystem": "HI-UKA",
+  "recordsCount": 0,
+  "entitiesCount": 0,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 4,
+  "updatedAt": "2026-12-01T09:03:27.834Z"
+}

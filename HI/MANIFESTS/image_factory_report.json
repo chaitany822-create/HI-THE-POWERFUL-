@@ -1,0 +1,70 @@
+{
+  "executedAt": "2026-11-28T08:45:10.894Z",
+  "systemName": "HI Universal Image Intelligence & Image Factory",
+  "geminiInvokedInOfflineBenchmark": false,
+  "localDiffusionEnvironment": {
+    "localSdxlWeightsPresent": false,
+    "sdWebUiConfigured": false,
+    "sdWebUiUrl": null,
+    "hfTokenConfigured": false,
+    "nativeCpuMicroDiffLoaded": true,
+    "localWeightFilesFound": [],
+    "deviceNote": "Host is CPU-only (0 GPUs, no local SDXL safetensors on disk, no SD_WEBUI_URL). Open-domain diffusion requires either SD_WEBUI_URL or an online non-Gemini diffusion endpoint; unavailable requests fail explicitly without substituting spheres."
+  },
+  "queueState": {
+    "activeJobs": 0,
+    "pendingJobs": 0,
+    "maxConcurrent": 2,
+    "maxPending": 16,
+    "completedJobs": 0,
+    "rejectedJobs": 0
+  },
+  "totalCases": 6,
+  "passedCount": 6,
+  "failedCount": 0,
+  "passRatePercent": 100,
+  "semanticAlignmentBenchmark": {
+    "promptAdherenceRatePct": 100,
+    "antiSphereGateActive": true,
+    "explicitUnavailabilityOnMissingLocalSdxl": true
+  },
+  "elapsedMs": 3386,
+  "cases": [
+    {
+      "caseId": "IF_BM_01_REQUEST_UNDERSTANDING_AND_RESTRAINT",
+      "domain": "Universal Visual Request Classifier & Gemini Isolation",
+      "passed": true,
+      "metricsSummary": "math=unnecessary, greet=greeting_emblem, optics=hi_physical_raytracer_3d, car=hi_generative_diffusion_t2i, diag=optics_snell_lens"
+    },
+    {
+      "caseId": "IF_BM_02_PHYSICAL_3D_AND_FRACTAL_RENDERS",
+      "domain": "Pure-TS 3D PBR Optics, Water Terrain, Astrophysics & Fractals",
+      "passed": true,
+      "metricsSummary": "optics_glass_still_life:100, alpine_landscape_water:84, cosmic_astrophysics:100, mathematical_fractal:100, greeting_contextual_emblem:100"
+    },
+    {
+      "caseId": "IF_BM_03_PNG_CODEC_SUPERRES_INPAINT_OUTPAINT",
+      "domain": "PNG Codec + Linear Lanczos-3 Super-Res + Geodesic Inpaint + Outpaint",
+      "passed": true,
+      "metricsSummary": "2x=896x672, outpaint=597x370, inpaintScore=100"
+    },
+    {
+      "caseId": "IF_BM_04_NINE_SCIENTIFIC_DIAGRAM_CLASSES",
+      "domain": "Scientific & Mathematical Parametric SVG Synthesis",
+      "passed": true,
+      "metricsSummary": "verified=9/9"
+    },
+    {
+      "caseId": "IF_BM_05_SEMANTIC_ROUTING_AND_ANTI_SPHERE_GATE",
+      "domain": "8-Domain Semantic Parsing + Strict Output Validation Gate",
+      "passed": true,
+      "metricsSummary": "routedToT2I=8/8, spheresRejected=8/8, compositionPlans=8/8"
+    },
+    {
+      "caseId": "IF_BM_06_ATTRIBUTE_MATERIAL_SPATIAL_AND_RESOURCE_QUEUE",
+      "domain": "Semantic Attribute/Material/Spatial Preservation & Local Diffusion Check",
+      "passed": true,
+      "metricsSummary": "materials=4, spatial=1, localSdxl=false"
+    }
+  ]
+}

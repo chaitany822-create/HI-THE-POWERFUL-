@@ -1,0 +1,36 @@
+{
+  "docId": "vault_india_science_technology_and_space",
+  "title": "Science, Mathematics, Atomic Energy & Space Achievements of India",
+  "subjectDirectory": "MATHEMATICS",
+  "subject": "India Knowledge Vault",
+  "language": "en",
+  "wordCount": 310,
+  "headings": [
+    "Science, Mathematics, Atomic Energy & Space Research",
+    "Ancient Mathematics & Astronomy",
+    "Modern Scientific Foundations",
+    "Atomic Energy Programme",
+    "Space Research (ISRO)",
+    "Information Technology & Digital Public Infrastructure"
+  ],
+  "definitions": [
+    "The Raman Effect is the inelastic scattering of photons by matter discovered by Sir C.V. Raman in 1928, proving the quantum nature of molecular vibrations.",
+    "ISRO (Indian Space Research Organisation) is the national space agency of India, established in 1969 under the Department of Space.",
+    "Chandrayaan-3 was India’s historic lunar mission that achieved the world’s first soft landing near the lunar South Pole on 23 August 2023 with the Vikram lander and Pragyan rover."
+  ],
+  "equations": [
+    "Brahmagupta’s identity: (a² + nb²)(c² + nd²) = (ac - nbd)² + n(ad + bc)²",
+    "pi ~ 3.1416 (Aryabhata, 499 CE)"
+  ],
+  "tables": [],
+  "codeBlocks": [],
+  "examples": [
+    "Chandrayaan-3 Vikram Lander",
+    "Mars Orbiter Mission Mangalyaan",
+    "Aryabhata satellite 1975",
+    "UPI real-time digital payment architecture"
+  ],
+  "references": [
+    "https://www.isro.gov.in/"
+  ]
+}

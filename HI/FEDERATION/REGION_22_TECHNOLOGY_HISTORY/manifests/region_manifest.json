@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-22",
+  "codeName": "TECHNOLOGY_INVENTION_HISTORY",
+  "title": "REGION 22 — Technology and Invention History",
+  "idPrefix": "REG22-",
+  "coupledLegacySystem": "HI-UEO",
+  "recordsCount": 0,
+  "entitiesCount": 0,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 2,
+  "updatedAt": "2026-12-01T09:03:27.843Z"
+}

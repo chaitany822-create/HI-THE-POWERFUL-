@@ -1,0 +1,54 @@
+{
+  "generatedAt": "2026-11-23T11:04:23.443Z",
+  "regionId": "HI-REG-14",
+  "title": "REGION 14 — Human Cultures and Societies",
+  "storageRoot": "HI/FEDERATION/REGION_14_CULTURES_SOCIETIES",
+  "coupledLegacySystem": "HI-UKA",
+  "taxonomyStats": {
+    "totalNodes": 2,
+    "maxDepth": 0,
+    "populatedNodesCount": 0,
+    "uncoveredBranchesCount": 2,
+    "uncoveredBranchLabels": [
+      "14.1: Cultural & Social Anthropology, Heritage & Traditions",
+      "14.2: Sociology, Demography & Collective Social Dynamics"
+    ]
+  },
+  "recordCountsByType": {
+    "uniqueConcepts": 0,
+    "uniqueEntities": 0,
+    "structures": 0,
+    "mechanisms": 0,
+    "algorithms": 0,
+    "theories": 0,
+    "equations": 0,
+    "mathematicalProofs": 0,
+    "scientificObservations": 0,
+    "experimentalRecords": 0,
+    "publications": 0,
+    "evidenceSupportedClaims": 0,
+    "relationships": 0,
+    "unresolvedQuestions": 0
+  },
+  "verificationAndQuality": {
+    "verifiedRecords": 0,
+    "recordsRequiringReview": 0,
+    "disputedRecords": 0,
+    "duplicateCandidatesBlocked": 0,
+    "missingFieldsCount": 0,
+    "safetyBlockedCount": 0,
+    "meanIndependentSourceGroups": 0,
+    "knowledgeStatusDistribution": {
+      "established": 0,
+      "strongly_supported": 0,
+      "provisional": 0,
+      "disputed": 0,
+      "hypothetical": 0,
+      "refuted": 0,
+      "obsolete": 0,
+      "unresolved": 0,
+      "unknown": 0
+    }
+  },
+  "honestAssessmentNote": "HI-REG-14 holds 0 canonical record(s) across 0/2 taxonomy nodes (2/2 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+}

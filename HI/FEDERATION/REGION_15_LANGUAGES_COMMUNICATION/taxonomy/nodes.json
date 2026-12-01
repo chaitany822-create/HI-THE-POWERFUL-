@@ -1,0 +1,62 @@
+[
+  {
+    "nodeId": "reg15_n_15_1",
+    "regionId": "HI-REG-15",
+    "code": "15.1",
+    "name": "Phonetics, Morphology, Syntax, Semantics & Pragmatics",
+    "parentId": null,
+    "depth": 0,
+    "description": "Universal & family-specific grammatical structures and typology.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.188Z"
+  },
+  {
+    "nodeId": "reg15_n_15_2",
+    "regionId": "HI-REG-15",
+    "code": "15.2",
+    "name": "Indic, Classical & Global Language Families (en, hi, gu, sa, ...)",
+    "parentId": null,
+    "depth": 0,
+    "description": "Indo-Aryan, Dravidian, Sino-Tibetan, Indo-European writing systems & dialects.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.188Z"
+  },
+  {
+    "nodeId": "reg15_n_15_3",
+    "regionId": "HI-REG-15",
+    "code": "15.3",
+    "name": "Sign Languages, Multilingual Terminology & Translation Studies",
+    "parentId": null,
+    "depth": 0,
+    "description": "Visual-manual grammars, orthography history & cross-lingual alignment.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.188Z"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "nodeId": "reg02_n_2_1",
+    "regionId": "HI-REG-02",
+    "code": "2.1",
+    "name": "Classical, Analytical & Continuum Mechanics",
+    "parentId": null,
+    "depth": 0,
+    "description": "Newtonian, Lagrangian, Hamiltonian systems, fluid mechanics & chaos.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.175Z"
+  },
+  {
+    "nodeId": "reg02_n_2_2",
+    "regionId": "HI-REG-02",
+    "code": "2.2",
+    "name": "Quantum Mechanics, QFT, Particle & Nuclear Physics",
+    "parentId": null,
+    "depth": 0,
+    "description": "Wavefunctions, gauge symmetries, QED/QCD, scattering amplitudes & Standard Model.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.175Z"
+  },
+  {
+    "nodeId": "reg02_n_2_3",
+    "regionId": "HI-REG-02",
+    "code": "2.3",
+    "name": "Special & General Relativity & Cosmology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Lorentzian spacetime curvature, gravitational waves, black holes & relativistic cosmology.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.175Z"
+  },
+  {
+    "nodeId": "reg02_n_2_4",
+    "regionId": "HI-REG-02",
+    "code": "2.4",
+    "name": "Thermodynamics, Statistical Mechanics & Condensed Matter",
+    "parentId": null,
+    "depth": 0,
+    "description": "Entropy, partition functions, phase transitions, superconductivity & topological phases.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.175Z"
+  },
+  {
+    "nodeId": "reg02_n_2_5",
+    "regionId": "HI-REG-02",
+    "code": "2.5",
+    "name": "Electromagnetism, Optics, Acoustics & Plasma Physics",
+    "parentId": null,
+    "depth": 0,
+    "description": "Maxwell fields, wave propagation, coherence, magnetohydrodynamics.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.175Z"
+  }
+]

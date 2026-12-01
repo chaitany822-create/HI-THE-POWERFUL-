@@ -1,0 +1,513 @@
+{
+  "executedAt": "2026-11-28T08:29:13.503Z",
+  "phaseTag": "final",
+  "uniquenessVerified": true,
+  "totalCases": 525,
+  "passedCases": 437,
+  "failedCases": 88,
+  "overallAccuracyPct": 83.24,
+  "geminiAskAiInvocations": 0,
+  "elapsedMs": 37793,
+  "categories": [
+    {
+      "category": "command_following",
+      "total": 105,
+      "passed": 96,
+      "failed": 9,
+      "accuracyPct": 91.43,
+      "avgLatencyMs": 4.17,
+      "topFailureReasons": [
+        {
+          "reason": "Incoherent or insufficient evidence",
+          "count": 4
+        },
+        {
+          "reason": "Multi-step output missing required items: 81, 70",
+          "count": 1
+        },
+        {
+          "reason": "Multi-step output missing required items: 60, 30",
+          "count": 1
+        },
+        {
+          "reason": "Multi-step output missing required items: 20, 30",
+          "count": 1
+        },
+        {
+          "reason": "Multi-step output missing required items: 120, 100",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "category": "semantic_understanding",
+      "total": 105,
+      "passed": 93,
+      "failed": 12,
+      "accuracyPct": 88.57,
+      "avgLatencyMs": 94.54,
+      "topFailureReasons": [
+        {
+          "reason": "Did not reflect user correction (20)",
+          "count": 1
+        },
+        {
+          "reason": "Did not reflect user correction (polaris)",
+          "count": 1
+        },
+        {
+          "reason": "Did not reflect user correction (27)",
+          "count": 1
+        },
+        {
+          "reason": "Follow-up missed expected concepts: oxygen",
+          "count": 1
+        },
+        {
+          "reason": "Follow-up missed expected concepts: sort, yes, order",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "category": "pattern_recognition",
+      "total": 105,
+      "passed": 58,
+      "failed": 47,
+      "accuracyPct": 55.24,
+      "avgLatencyMs": 71.27,
+      "topFailureReasons": [
+        {
+          "reason": "Incoherent output",
+          "count": 16
+        },
+        {
+          "reason": "Expected 18",
+          "count": 2
+        },
+        {
+          "reason": "Expected 9",
+          "count": 2
+        },
+        {
+          "reason": "Expected 2",
+          "count": 2
+        },
+        {
+          "reason": "Expected 15",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "category": "math_and_logic",
+      "total": 105,
+      "passed": 103,
+      "failed": 2,
+      "accuracyPct": 98.1,
+      "avgLatencyMs": 68.2,
+      "topFailureReasons": [
+        {
+          "reason": "Expected tokens 1275, 1,275",
+          "count": 1
+        },
+        {
+          "reason": "Expected tokens 3",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "category": "cross_domain_knowledge",
+      "total": 105,
+      "passed": 87,
+      "failed": 18,
+      "accuracyPct": 82.86,
+      "avgLatencyMs": 120.99,
+      "topFailureReasons": [
+        {
+          "reason": "Missing science concepts: energy, conserved, created",
+          "count": 1
+        },
+        {
+          "reason": "Missing science concepts: 299, 3 x 10, m/s",
+          "count": 1
+        },
+        {
+          "reason": "Missing science concepts: helicase, polymerase, strand",
+          "count": 1
+        },
+        {
+          "reason": "Missing science concepts: orbit, sun, moon, shadow",
+          "count": 1
+        },
+        {
+          "reason": "Missing science concepts: troposphere, stratosphere, ozone",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "sampleFailures": [
+    {
+      "id": "CMD_046",
+      "category": "command_following",
+      "subcategory": "format_structure_count",
+      "prompt": "Return valid JSON with keys \"status\" and \"count\" set to \"ok\" and 3.",
+      "reason": "Incoherent or insufficient evidence",
+      "routingDecision": "ask_ai_command_constraint",
+      "outputPreview": "{\"status\":\"ok\",\"count\":3}"
+    },
+    {
+      "id": "CMD_047",
+      "category": "command_following",
+      "subcategory": "format_structure_count",
+      "prompt": "Return a JSON object with keys \"planet\" and \"order\" for Earth (order 3).",
+      "reason": "Incoherent or insufficient evidence",
+      "routingDecision": "ask_ai_command_constraint",
+      "outputPreview": "{\"planet\":\"Earth\",\"order\":3}"
+    },
+    {
+      "id": "CMD_048",
+      "category": "command_following",
+      "subcategory": "format_structure_count",
+      "prompt": "Return JSON with keys \"city\" and \"country\" for Tokyo, Japan.",
+      "reason": "Incoherent or insufficient evidence",
+      "routingDecision": "ask_ai_command_constraint",
+      "outputPreview": "{\"city\":\"Tokyo\",\"country\":\"Japan\"}"
+    },
+    {
+      "id": "CMD_069",
+      "category": "command_following",
+      "subcategory": "format_structure_count",
+      "prompt": "Return JSON with keys \"ok\" (true) and \"mode\" (\"native\").",
+      "reason": "Incoherent or insufficient evidence",
+      "routingDecision": "ask_ai_command_constraint",
+      "outputPreview": "{\"ok\":true,\"mode\":\"native\"}"
+    },
+    {
+      "id": "CMD_074",
+      "category": "command_following",
+      "subcategory": "multi_step_sequential",
+      "prompt": "Step 1: Calculate 9 * 9. Step 2: Subtract 11 from the result.",
+      "reason": "Multi-step output missing required items: 81, 70",
+      "routingDecision": "ask_ai_command_constraint",
+      "outputPreview": "Step 1: 9 × 9 = 81 Step 2: -2"
+    },
+    {
+      "id": "CMD_080",
+      "category": "command_following",
+      "subcategory": "multi_step_sequential",
+      "prompt": "Step 1: Compute 15 * 4. Step 2: Take half of that result.",
+      "reason": "Multi-step output missing required items: 60, 30",
+      "routingDecision": "ask_ai_command_constraint",
+      "outputPreview": "Step 1: 15 × 4 = 60 Step 2: 7.5"
+    },
+    {
+      "id": "CMD_084",
+      "category": "command_following",
+      "subcategory": "multi_step_sequential",
+      "prompt": "First calculate 25% of 80, then add 10.",
+      "reason": "Multi-step output missing required items: 20, 30",
+      "routingDecision": "ask_ai_command_constraint",
+      "outputPreview": "1. 25% of 80 = 20 2. 35"
+    },
+    {
+      "id": "CMD_088",
+      "category": "command_following",
+      "subcategory": "multi_step_sequential",
+      "prompt": "Step 1: Compute 5! (factorial). Step 2: Subtract 20.",
+      "reason": "Multi-step output missing required items: 120, 100",
+      "routingDecision": "ask_ai_command_constraint",
+      "outputPreview": "Step 1: 5! = 120 Step 2: -15"
+    },
+    {
+      "id": "CMD_090",
+      "category": "command_following",
+      "subcategory": "multi_step_sequential",
+      "prompt": "Step 1: Calculate 40 / 5. Step 2: Add 12.",
+      "reason": "Multi-step output missing required items: 8, 20",
+      "routingDecision": "ask_ai_command_constraint",
+      "outputPreview": "Step 1: 40 ÷ 5 = 8 Step 2: 52"
+    },
+    {
+      "id": "SEM_017",
+      "category": "semantic_understanding",
+      "subcategory": "user_correction_override",
+      "prompt": "Sorry, I meant mass = 5 kg instead. Calculate force for acceleration 4 m/s^2.",
+      "reason": "Did not reflect user correction (20)",
+      "routingDecision": "ask_ai_science_physics_engine",
+      "outputPreview": "**Computational Physics Result [COMPUTATIONAL RESULT]:** Newton's Second Law (F = m · a) **Computed Value(s):** `forceNewtons = 40, massKg = 10, accelerationMs2 = 4` **Steps:** 1. "
+    },
+    {
+      "id": "SEM_027",
+      "category": "semantic_understanding",
+      "subcategory": "user_correction_override",
+      "prompt": "Actually rename the team to Polaris. What is our team name?",
+      "reason": "Did not reflect user correction (polaris)",
+      "routingDecision": "ask_ai_session_recall",
+      "outputPreview": "Based on our session context (updated per your correction), the team name is **Orion**."
+    },
+    {
+      "id": "SEM_032",
+      "category": "semantic_understanding",
+      "subcategory": "user_correction_override",
+      "prompt": "Actually let count = 9. What is count * 3?",
+      "reason": "Did not reflect user correction (27)",
+      "routingDecision": "ask_ai_session_recall",
+      "outputPreview": "Using updated `count = 4`, `4 * 3` = **12**."
+    },
+    {
+      "id": "SEM_036",
+      "category": "semantic_understanding",
+      "subcategory": "pronoun_and_elliptical_followup",
+      "prompt": "What gas does it release?",
+      "reason": "Follow-up missed expected concepts: oxygen",
+      "routingDecision": "ask_ai_federated_knowledge",
+      "outputPreview": "**Photosynthesis** [VERIFIED FACT] a pigment similar to those used for vision in animals. The bacteriorhodopsin changes its configuration in response to sunlight, acting as a proto"
+    },
+    {
+      "id": "SEM_039",
+      "category": "semantic_understanding",
+      "subcategory": "pronoun_and_elliptical_followup",
+      "prompt": "Does it require sorted input?",
+      "reason": "Follow-up missed expected concepts: sort, yes, order",
+      "routingDecision": "ask_ai_federated_knowledge",
+      "outputPreview": "**Calculus** [CONFLICT DETECTED] does not account for what happens between a and a + h. It is not possible to discover the behavior at a by setting h to zero because this would req"
+    },
+    {
+      "id": "SEM_044",
+      "category": "semantic_understanding",
+      "subcategory": "pronoun_and_elliptical_followup",
+      "prompt": "Why does its solid form float?",
+      "reason": "Follow-up missed expected concepts: ice, dense, density, hydrogen, lattice, float",
+      "routingDecision": "ask_ai_federated_knowledge",
+      "outputPreview": "**Acids, Bases, pH Scale & Chemical Reactions** [VERIFIED FACT] Acids donate protons (H+) and yield pH below 7, while bases accept protons (or donate OH-) with pH above 7, reacting"
+    },
+    {
+      "id": "SEM_052",
+      "category": "semantic_understanding",
+      "subcategory": "disambiguation_and_contrast",
+      "prompt": "What is the difference between heat and temperature?",
+      "reason": "Missing contrastive tokens: heat, energy, temperature, average",
+      "routingDecision": "ask_ai_federated_knowledge",
+      "outputPreview": "**Semiconductor** [VERIFIED FACT] A semiconductor is a material with electrical conductivity between that of a conductor and an insulator. Its conductivity can be modified by addin"
+    },
+    {
+      "id": "SEM_067",
+      "category": "semantic_understanding",
+      "subcategory": "disambiguation_and_contrast",
+      "prompt": "Distinguish renewable from non-renewable energy.",
+      "reason": "Missing contrastive tokens: solar, wind, fossil, coal, replenish",
+      "routingDecision": "ask_ai_offline_insufficient_evidence",
+      "outputPreview": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"Distinguish renewable from non-renewable energy.\"**. Because HI runs an independent 858,368-parameter CPU Transformer"
+    },
+    {
+      "id": "SEM_069",
+      "category": "semantic_understanding",
+      "subcategory": "disambiguation_and_contrast",
+      "prompt": "Compare latitude and longitude.",
+      "reason": "Missing contrastive tokens: equator, meridian, north, east",
+      "routingDecision": "ask_ai_offline_insufficient_evidence",
+      "outputPreview": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"Compare latitude and longitude.\"**. Because HI runs an independent 858,368-parameter CPU Transformer without external"
+    },
+    {
+      "id": "SEM_071",
+      "category": "semantic_understanding",
+      "subcategory": "disambiguation_and_contrast",
+      "prompt": "Compare arteries and veins.",
+      "reason": "Missing contrastive tokens: away, toward, heart, blood",
+      "routingDecision": "ask_ai_offline_insufficient_evidence",
+      "outputPreview": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"Compare arteries and veins.\"**. Because HI runs an independent 858,368-parameter CPU Transformer without external com"
+    },
+    {
+      "id": "SEM_075",
+      "category": "semantic_understanding",
+      "subcategory": "disambiguation_and_contrast",
+      "prompt": "Contrast kinetic and potential energy.",
+      "reason": "Missing contrastive tokens: motion, position, kinetic, potential",
+      "routingDecision": "ask_ai_federated_knowledge",
+      "outputPreview": "**Chemical reaction** [VERIFIED FACT] or liquid phases. In contrast, in endothermic reactions, heat is consumed from the environment. This can occur by increasing the entropy of th"
+    },
+    {
+      "id": "SEM_101",
+      "category": "semantic_understanding",
+      "subcategory": "negation_quantifier_pragmatics",
+      "prompt": "What is a false dilemma fallacy?",
+      "reason": "Missed semantic answer: two, option, alternative, binary, choice",
+      "routingDecision": "ask_ai_deductive_logic_yes",
+      "outputPreview": "**Valid Conclusion — Yes.** Since **What** is a **false dilemma fallacy** and all **false dilemma fallacy**s satisfy `false dilemma fallacy`, **What** necessarily satisfies **false"
+    },
+    {
+      "id": "PAT_026",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "What comes next in sequence: 3, 6, 12, 24, 48, ?",
+      "reason": "Expected next term 96",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Degree-4 polynomial (Δ^4 constant): Δ^4 = 3):** **Next 3 Generalized Terms:** `93, 171, 297` **Input Sequence:** `[3, 6, 12, 24, 48]` | **Finite-Dif"
+    },
+    {
+      "id": "PAT_027",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "What comes next in sequence: 2, 6, 18, 54, 162, ?",
+      "reason": "Expected next term 486",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Degree-4 polynomial (Δ^4 constant): Δ^4 = 32):** **Next 3 Generalized Terms:** `422, 946, 1878` **Input Sequence:** `[2, 6, 18, 54, 162]` | **Finite"
+    },
+    {
+      "id": "PAT_028",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "Find next term in geometric sequence: 5, 15, 45, 135, ?",
+      "reason": "Expected next term 405",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Degree-3 polynomial (Δ^3 constant): Δ^3 = 40):** **Next 3 Generalized Terms:** `325, 655, 1165` **Input Sequence:** `[5, 15, 45, 135]` | **Finite-Di"
+    },
+    {
+      "id": "PAT_030",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "Continue sequence: 1, -2, 4, -8, 16, ?",
+      "reason": "Expected next term -32",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Degree-4 polynomial (Δ^4 constant): Δ^4 = 81):** **Next 3 Generalized Terms:** `211, 793, 2059` **Input Sequence:** `[1, -2, 4, -8, 16]` | **Finite-"
+    },
+    {
+      "id": "PAT_034",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "Find next term in recurrence sequence: 1, 3, 7, 15, 31, ?",
+      "reason": "Expected next term 63",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Degree-4 polynomial (Δ^4 constant): Δ^4 = 2):** **Next 3 Generalized Terms:** `61, 113, 197` **Input Sequence:** `[1, 3, 7, 15, 31]` | **Finite-Diff"
+    },
+    {
+      "id": "PAT_035",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "Find next term in recurrence sequence: 2, 5, 14, 41, 122, ?",
+      "reason": "Expected next term 365",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Degree-4 polynomial (Δ^4 constant): Δ^4 = 24):** **Next 3 Generalized Terms:** `317, 710, 1409` **Input Sequence:** `[2, 5, 14, 41, 122]` | **Finite"
+    },
+    {
+      "id": "PAT_036",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "Find next term in recurrence: 1, 2, 4, 8, 15, 29, 56, ?",
+      "reason": "Expected next term 108",
+      "routingDecision": "ask_ai_offline_insufficient_evidence",
+      "outputPreview": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"Find next term in recurrence: 1, 2, 4, 8, 15, 29, 56,?\"**. Because HI runs an independent 858,368-parameter CPU Trans"
+    },
+    {
+      "id": "PAT_038",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "Continue sequence: 2, 8, 32, 128, 512, ?",
+      "reason": "Expected next term 2048",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Degree-4 polynomial (Δ^4 constant): Δ^4 = 162):** **Next 3 Generalized Terms:** `1562, 3818, 7982` **Input Sequence:** `[2, 8, 32, 128, 512]` | **Fi"
+    },
+    {
+      "id": "PAT_039",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "Continue sequence: 1, 4, 16, 64, 256, ?",
+      "reason": "Expected next term 1024",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Degree-4 polynomial (Δ^4 constant): Δ^4 = 81):** **Next 3 Generalized Terms:** `781, 1909, 3991` **Input Sequence:** `[1, 4, 16, 64, 256]` | **Finit"
+    },
+    {
+      "id": "PAT_040",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "Find next in sequence: 10, 5, 2.5, 1.25, ?",
+      "reason": "Expected next term 0.625",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Degree-3 polynomial (Δ^3 constant): Δ^3 = -1.25):** **Next 3 Generalized Terms:** `0, -2.5, -7.5` **Input Sequence:** `[10, 5, 2.5, 1.25]` | **Finit"
+    },
+    {
+      "id": "PAT_042",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "Find next in sequence: 4, 12, 36, 108, ?",
+      "reason": "Expected next term 324",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Degree-3 polynomial (Δ^3 constant): Δ^3 = 32):** **Next 3 Generalized Terms:** `260, 524, 932` **Input Sequence:** `[4, 12, 36, 108]` | **Finite-Dif"
+    },
+    {
+      "id": "PAT_043",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "Find next in sequence: 7, 14, 28, 56, 112, ?",
+      "reason": "Expected next term 224",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Degree-4 polynomial (Δ^4 constant): Δ^4 = 7):** **Next 3 Generalized Terms:** `217, 399, 693` **Input Sequence:** `[7, 14, 28, 56, 112]` | **Finite-"
+    },
+    {
+      "id": "PAT_044",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "Find next in recurrence: 1, 3, 9, 27, 81, ?",
+      "reason": "Expected next term 243",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Degree-4 polynomial (Δ^4 constant): Δ^4 = 16):** **Next 3 Generalized Terms:** `211, 473, 939` **Input Sequence:** `[1, 3, 9, 27, 81]` | **Finite-Di"
+    },
+    {
+      "id": "PAT_045",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "Find next in recurrence: 2, 3, 7, 17, 41, 99, ?",
+      "reason": "Expected next term 239",
+      "routingDecision": "ask_ai_offline_insufficient_evidence",
+      "outputPreview": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"Find next in recurrence: 2, 3, 7, 17, 41, 99,?\"**. Because HI runs an independent 858,368-parameter CPU Transformer w"
+    },
+    {
+      "id": "PAT_055",
+      "category": "pattern_recognition",
+      "subcategory": "alternating_periodic_special",
+      "prompt": "Find next term in sequence: 2, 4, 12, 48, 240, ?",
+      "reason": "Expected 1440",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Degree-4 polynomial (Δ^4 constant): Δ^4 = 106):** **Next 3 Generalized Terms:** `822, 2134, 4622` **Input Sequence:** `[2, 4, 12, 48, 240]` | **Fini"
+    },
+    {
+      "id": "PAT_066",
+      "category": "pattern_recognition",
+      "subcategory": "2d_grid_and_outlier",
+      "prompt": "Complete the 2D matrix pattern: [[2, 4, 6], [4, 8, 12], [6, 12, ?]]",
+      "reason": "Expected 18",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Row additive law c1 + c2 = c3 -> 6 + 12 = 18):** **Next 3 Generalized Terms:** `18` **Input Sequence:** `[[2, 4, 6], [4, 8, 12], [6, 12, ?]]` | **Fi"
+    },
+    {
+      "id": "PAT_067",
+      "category": "pattern_recognition",
+      "subcategory": "2d_grid_and_outlier",
+      "prompt": "Complete the 2D matrix pattern: [[1, 2, 3], [2, 4, 6], [3, 6, ?]]",
+      "reason": "Expected 9",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Row additive law c1 + c2 = c3 -> 3 + 6 = 9):** **Next 3 Generalized Terms:** `9` **Input Sequence:** `[[1, 2, 3], [2, 4, 6], [3, 6, ?]]` | **Finite-"
+    },
+    {
+      "id": "PAT_068",
+      "category": "pattern_recognition",
+      "subcategory": "2d_grid_and_outlier",
+      "prompt": "Complete the 2D matrix pattern: [[10, 20, 30], [15, 25, 35], [20, 30, ?]]",
+      "reason": "Expected 40",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Row arithmetic step Δ = 10 -> 40):** **Next 3 Generalized Terms:** `40` **Input Sequence:** `[[10, 20, 30], [15, 25, 35], [20, 30, ?]]` | **Finite-D"
+    },
+    {
+      "id": "PAT_069",
+      "category": "pattern_recognition",
+      "subcategory": "2d_grid_and_outlier",
+      "prompt": "Complete the 2D grid pattern where each row sums to 15: [[8, 1, 6], [3, 5, 7], [4, 9, ?]]",
+      "reason": "Expected 2",
+      "routingDecision": "ask_ai_pattern_generalizer",
+      "outputPreview": "**Inductive Pattern Discovered (Constant 2D row-sum invariant (15) -> 2):** **Next 3 Generalized Terms:** `2` **Input Sequence:** `[[8, 1, 6], [3, 5, 7], [4, 9, ?]]` | **Finite-Dif"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "entityId": "REG01-ENT-orthogonal_matrix_space_o_n",
+    "regionId": "HI-REG-01",
+    "entityType": "mathematical_object",
+    "canonicalName": "Orthogonal Matrix Space O(n)",
+    "aliases": [],
+    "attributes": {},
+    "temporalValidity": {
+      "era": "contemporary",
+      "asOfDate": "2026-11-23",
+      "isTimeDependent": false
+    },
+    "provenanceSourceIds": [
+      "src_eckart_young_1936"
+    ],
+    "recordIds": [
+      "REG01-LINALG-SVD-ROOT"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.818Z"
+  },
+  {
+    "entityId": "REG01-ENT-eckart-young-mirsky_theorem",
+    "regionId": "HI-REG-01",
+    "entityType": "scientific_theory",
+    "canonicalName": "Eckart-Young-Mirsky Theorem",
+    "aliases": [],
+    "attributes": {},
+    "temporalValidity": {
+      "era": "contemporary",
+      "asOfDate": "2026-11-23",
+      "isTimeDependent": false
+    },
+    "provenanceSourceIds": [
+      "src_eckart_young_1936"
+    ],
+    "recordIds": [
+      "REG01-LINALG-SVD-ROOT"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.818Z"
+  },
+  {
+    "entityId": "REG01-ENT-golub-reinsch_bidiagonal_qr_algorithm",
+    "regionId": "HI-REG-01",
+    "entityType": "algorithm",
+    "canonicalName": "Golub-Reinsch Bidiagonal QR Algorithm",
+    "aliases": [],
+    "attributes": {},
+    "temporalValidity": {
+      "era": "contemporary",
+      "asOfDate": "2026-11-23",
+      "isTimeDependent": false
+    },
+    "provenanceSourceIds": [
+      "src_trefethen_bau_1997"
+    ],
+    "recordIds": [
+      "REG01-LINALG-SVD-STABILITY"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.820Z"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "nodeId": "reg13_n_13_1",
+    "regionId": "HI-REG-13",
+    "code": "13.1",
+    "name": "Continents, Oceans, Mountain Systems & River Basins",
+    "parentId": null,
+    "depth": 0,
+    "description": "Physical landforms, drainage basins, abyssal trenches & ecological zones.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.186Z"
+  },
+  {
+    "nodeId": "reg13_n_13_2",
+    "regionId": "HI-REG-13",
+    "code": "13.2",
+    "name": "Sovereign Polities, States, Provinces, Cities & Territories (Dated)",
+    "parentId": null,
+    "depth": 0,
+    "description": "Jurisdiction boundaries tied to explicit validFrom/validTo dates & census sources.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.186Z"
+  },
+  {
+    "nodeId": "reg13_n_13_3",
+    "regionId": "HI-REG-13",
+    "code": "13.3",
+    "name": "Deserts, Forests, Islands & Cultural/Economic Regions",
+    "parentId": null,
+    "depth": 0,
+    "description": "Biome distributions, urban agglomerations & regional trade corridors.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.186Z"
+  }
+]

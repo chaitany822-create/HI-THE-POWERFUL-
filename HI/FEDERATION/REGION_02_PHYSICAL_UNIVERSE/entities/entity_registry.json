@@ -1,0 +1,22 @@
+[
+  {
+    "entityId": "REG02-ENT-carnot_reversible_cycle",
+    "regionId": "HI-REG-02",
+    "entityType": "scientific_theory",
+    "canonicalName": "Carnot Reversible Cycle",
+    "aliases": [],
+    "attributes": {},
+    "temporalValidity": {
+      "era": "contemporary",
+      "asOfDate": "2026-11-23",
+      "isTimeDependent": false
+    },
+    "provenanceSourceIds": [
+      "src_clausius_carnot"
+    ],
+    "recordIds": [
+      "REG02-PHY-CARNOT-SECONDLAW"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.821Z"
+  }
+]

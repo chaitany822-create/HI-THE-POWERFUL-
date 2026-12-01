@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-27",
+  "codeName": "UNKNOWN_FRONTIER_RESEARCH",
+  "title": "REGION 27 — Unknown and Frontier Research",
+  "idPrefix": "REG27-",
+  "coupledLegacySystem": "HI-UKA",
+  "recordsCount": 1,
+  "entitiesCount": 1,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 3,
+  "updatedAt": "2026-12-01T09:03:27.848Z"
+}

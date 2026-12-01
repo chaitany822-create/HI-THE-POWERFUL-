@@ -1,0 +1,1 @@
+{"edgeId":"REG01-EDGE-EC47BE9B7F","regionId":"HI-REG-01","fromRecordId":"REG01-LINALG-SVD-STABILITY","toRegionId":"HI-REG-01","toRecordId":"REG01-LINALG-SVD-ROOT","relationType":"part_of","basis":"Formal backward error analysis decomposition of canonical matrix factorization SVD.","confidence":0.99,"evidenceStatus":"formal_proof","createdAt":"2026-11-23T09:59:52.610Z"}

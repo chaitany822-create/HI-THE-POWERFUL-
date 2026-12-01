@@ -1,0 +1,42 @@
+[
+  {
+    "nodeId": "reg21_n_21_1",
+    "regionId": "HI-REG-21",
+    "code": "21.1",
+    "name": "Agronomy, Crop Genetics, Soil Health & Irrigation",
+    "parentId": null,
+    "depth": 0,
+    "description": "Nitrogen fixation, drought tolerance, precision irrigation & soil carbon.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.194Z"
+  },
+  {
+    "nodeId": "reg21_n_21_2",
+    "regionId": "HI-REG-21",
+    "code": "21.2",
+    "name": "Food Science, Forestry & Fisheries Management",
+    "parentId": null,
+    "depth": 0,
+    "description": "Post-harvest preservation, sustainable timber yields, marine stock recovery.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.194Z"
+  }
+]

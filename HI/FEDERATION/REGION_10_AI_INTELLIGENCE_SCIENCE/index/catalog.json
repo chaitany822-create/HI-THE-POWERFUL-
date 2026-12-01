@@ -1,0 +1,34 @@
+[
+  {
+    "recordId": "REG10-AI-SCALING-NEUROSYM",
+    "shardBucket": "shard_82",
+    "taxonomyNodeId": "reg10_n_10_3",
+    "exactName": "Neuro-Symbolic Arithmetic & Epistemic Verification Separation",
+    "normalizedNameKey": "neuro-symbolic arithmetic epistemic verification separation",
+    "contentHashSha256": "12f044d835cd843bc23534ff199365fe5d1c5791292b7def10af62631a1f96f0",
+    "informationType": "structure",
+    "knowledgeStatus": "strongly_supported",
+    "subjects": [
+      "Artificial Intelligence",
+      "Neuro-Symbolic Systems",
+      "Formal Verification"
+    ],
+    "geoCountries": [],
+    "temporalEra": "contemporary",
+    "modalities": [
+      "text",
+      "mathematical_notation"
+    ],
+    "languages": [
+      "en"
+    ],
+    "independentSourceGroupsCount": 1,
+    "claimsCount": 1,
+    "mathematicalCount": 0,
+    "unresolvedQuestionsCount": 0,
+    "missingFieldsCount": 0,
+    "reviewRequired": false,
+    "safetyTier": "public_open",
+    "updatedAt": "2026-12-01T09:03:27.825Z"
+  }
+]

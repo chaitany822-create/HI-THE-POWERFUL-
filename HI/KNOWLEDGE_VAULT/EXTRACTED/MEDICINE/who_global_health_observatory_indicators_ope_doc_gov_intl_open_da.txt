@@ -1,0 +1,23 @@
+TITLE: WHO Global Health Observatory Indicators (Open OData)
+SOURCE: NASA, World Bank, WHO & data.gov.in Open APIs (https://ghoapi.azureedge.net/api/Indicator?$top=12)
+SUBJECT DIRECTORY: MEDICINE | SUBJECT: MEDICINE
+AUTHOR: NASA, World Bank, WHO & data.gov.in Open APIs | PUBLISHED: 2024-2026
+LICENCE: CC-BY-IGO (WHO) | COMPLETENESS: partial | WORDS: 41
+========================================================================
+
+@odata.context: https://ghoapi.azureedge.net/api/$metadata#Indicator
+IndicatorCode: ABORTION_ADMISSIONS
+IndicatorName: Abortion admissions per 1000 women of reproductive age
+Language: EN
+IndicatorCode: Adult_curr_cig_smoking
+IndicatorName: Archived, see TOBACCO_INDICATOR
+IndicatorCode: Adult_curr_e-cig
+IndicatorCode: Adult_curr_smokeless
+IndicatorCode: Adult_curr_tob_smoking
+IndicatorCode: Adult_curr_tob_use
+IndicatorCode: Adult_daily_cig_smoking
+IndicatorCode: Adult_daily_e-cig
+IndicatorCode: Adult_daily_smokeless
+IndicatorCode: Adult_daily_tob_smoking
+IndicatorCode: Adult_daily_tob_use
+IndicatorCode: Adult_nonsmoked_age_grp

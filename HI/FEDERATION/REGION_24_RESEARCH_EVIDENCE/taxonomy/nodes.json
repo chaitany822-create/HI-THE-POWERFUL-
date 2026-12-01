@@ -1,0 +1,42 @@
+[
+  {
+    "nodeId": "reg24_n_24_1",
+    "regionId": "HI-REG-24",
+    "code": "24.1",
+    "name": "Reproducibility Studies, Meta-Analyses & Conflicting Evidence",
+    "parentId": null,
+    "depth": 0,
+    "description": "Cross-lab replication indices, statistical power, heterogeneity diagnostics.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.198Z"
+  },
+  {
+    "nodeId": "reg24_n_24_2",
+    "regionId": "HI-REG-24",
+    "code": "24.2",
+    "name": "Experimental Methodologies & Falsification Records",
+    "parentId": null,
+    "depth": 0,
+    "description": "Randomized designs, double-blind controls, pre-registered null results.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.198Z"
+  }
+]

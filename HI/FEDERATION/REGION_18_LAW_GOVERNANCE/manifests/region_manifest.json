@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-18",
+  "codeName": "LAW_GOVERNANCE_POLITICAL_SCIENCE",
+  "title": "REGION 18 — Law, Governance and Political Science",
+  "idPrefix": "REG18-",
+  "coupledLegacySystem": "HI-UKA",
+  "recordsCount": 1,
+  "entitiesCount": 1,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 2,
+  "updatedAt": "2026-12-01T09:03:27.841Z"
+}

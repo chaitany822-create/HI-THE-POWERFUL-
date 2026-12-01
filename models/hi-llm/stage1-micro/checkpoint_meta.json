@@ -1,0 +1,27 @@
+{
+  "stage": "Stage1_Micro",
+  "trainedAt": "2026-11-13T11:29:15.676969+00:00",
+  "durationSeconds": 69.34,
+  "pretrainSteps": 70,
+  "sftSteps": 35,
+  "tokensProcessed": 165371,
+  "examplesProcessed": 665,
+  "baselineMetrics": {
+    "valCrossEntropy": 8.3397,
+    "perplexity": 4186.69,
+    "bitsPerByte": 3.5232,
+    "top1AccuracyPct": 0.62,
+    "top5AccuracyPct": 0.66,
+    "evaluatedTokens": 10240
+  },
+  "finalMetrics": {
+    "valCrossEntropy": 6.5017,
+    "perplexity": 666.306,
+    "bitsPerByte": 2.7468,
+    "top1AccuracyPct": 8.92,
+    "top5AccuracyPct": 20.18,
+    "evaluatedTokens": 10240
+  },
+  "sftValLossBefore": 8.3467,
+  "sftValLossAfter": 6.8207
+}

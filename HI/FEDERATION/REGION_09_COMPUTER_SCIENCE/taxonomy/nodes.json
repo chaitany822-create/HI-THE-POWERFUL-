@@ -1,0 +1,62 @@
+[
+  {
+    "nodeId": "reg09_n_9_1",
+    "regionId": "HI-REG-09",
+    "code": "9.1",
+    "name": "Algorithms, Complexity Classes & Data Structures",
+    "parentId": null,
+    "depth": 0,
+    "description": "Graph, string, randomized, streaming & distributed data structures.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.182Z"
+  },
+  {
+    "nodeId": "reg09_n_9_2",
+    "regionId": "HI-REG-09",
+    "code": "9.2",
+    "name": "Distributed Systems, Databases, Networking & Security",
+    "parentId": null,
+    "depth": 0,
+    "description": "PBFT/Raft consensus, B-Trees/LSM-Trees, TCP/QUIC, cryptography & formal verification.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.182Z"
+  },
+  {
+    "nodeId": "reg09_n_9_3",
+    "regionId": "HI-REG-09",
+    "code": "9.3",
+    "name": "Compilers, Programming Languages, OS & Parallel HPC Architecture",
+    "parentId": null,
+    "depth": 0,
+    "description": "SSA optimization, type systems, virtual memory, SIMD/GPU & memory consistency.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.182Z"
+  }
+]

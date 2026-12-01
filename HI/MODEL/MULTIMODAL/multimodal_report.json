@@ -1,0 +1,63 @@
+{
+  "trainedAt": "2026-11-21T14:42:46.805Z",
+  "modelName": "HI-Multimodal-CLIP48",
+  "jointDim": 48,
+  "totalParameters": 9216,
+  "pairedConceptsCount": 8,
+  "epochsCompleted": 40,
+  "beforeAlignment": {
+    "meanPairedCosine": 0.8197,
+    "meanUnpairedCosine": -0.0875,
+    "contrastiveMargin": 0.9072,
+    "top1RetrievalPct": 100,
+    "top3RetrievalPct": 100
+  },
+  "afterAlignment": {
+    "meanPairedCosine": 0.8449,
+    "meanUnpairedCosine": -0.0892,
+    "contrastiveMargin": 0.9341,
+    "top1RetrievalPct": 100,
+    "top3RetrievalPct": 100
+  },
+  "heldOutUnseenAlignment": {
+    "unseenPairsCount": 4,
+    "meanPairedCosine": 0.7434,
+    "meanUnpairedCosine": -0.175,
+    "contrastiveMargin": 0.9185,
+    "top1RetrievalPct": 100,
+    "top3RetrievalPct": 100
+  },
+  "temporalUnderstanding": {
+    "forwardVsReversedDistinguished": true,
+    "forwardReversedCosine": -0.0865,
+    "temporalOrderDelta": 1.0865
+  },
+  "spatialReasoning": {
+    "testsTotal": 6,
+    "testsPassed": 6,
+    "accuracyPct": 100
+  },
+  "modalityVerification": {
+    "allPassed": true,
+    "checksPassed": 5,
+    "checksTotal": 5
+  },
+  "diagramGeneration": {
+    "diagramsVerified": 5,
+    "sampleSvgBytes": 1690
+  },
+  "audioSynthesis": {
+    "sampleRateHz": 8000,
+    "samplesGenerated": 4000,
+    "peakAmplitude": 0.4353,
+    "rmsEnergy": 0.1447,
+    "clipped": false
+  },
+  "microDiffStatus": {
+    "trained": true,
+    "checkpointExists": true,
+    "parameters": 450496,
+    "validationColorAccuracy": 0.2678
+  },
+  "checkpointPath": "/app/applet/HI/MODEL/MULTIMODAL/mm_checkpoint.json"
+}

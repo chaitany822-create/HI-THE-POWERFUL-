@@ -1,0 +1,100 @@
+{
+  "exactTotal": 1000,
+  "trainCount": 800,
+  "valCount": 100,
+  "testCount": 100,
+  "categoryReport": [
+    {
+      "id": "programming",
+      "label": "Programming and code generation",
+      "total": 100,
+      "train": 80,
+      "val": 10,
+      "test": 10
+    },
+    {
+      "id": "mathematics",
+      "label": "Mathematical intelligence",
+      "total": 100,
+      "train": 80,
+      "val": 10,
+      "test": 10
+    },
+    {
+      "id": "science",
+      "label": "Scientific knowledge",
+      "total": 100,
+      "train": 80,
+      "val": 10,
+      "test": 10
+    },
+    {
+      "id": "logic",
+      "label": "Logical reasoning",
+      "total": 80,
+      "train": 64,
+      "val": 8,
+      "test": 8
+    },
+    {
+      "id": "multilingual",
+      "label": "Multilingual translation",
+      "total": 100,
+      "train": 80,
+      "val": 10,
+      "test": 10
+    },
+    {
+      "id": "context_memory",
+      "label": "Context and memory understanding",
+      "total": 80,
+      "train": 64,
+      "val": 8,
+      "test": 8
+    },
+    {
+      "id": "general_knowledge",
+      "label": "General knowledge and information",
+      "total": 100,
+      "train": 80,
+      "val": 10,
+      "test": 10
+    },
+    {
+      "id": "multistep_reasoning",
+      "label": "Multi-step reasoning",
+      "total": 80,
+      "train": 64,
+      "val": 8,
+      "test": 8
+    },
+    {
+      "id": "creative_generation",
+      "label": "Creative generation",
+      "total": 80,
+      "train": 64,
+      "val": 8,
+      "test": 8
+    },
+    {
+      "id": "instruction_following",
+      "label": "Instruction following",
+      "total": 80,
+      "train": 64,
+      "val": 8,
+      "test": 8
+    },
+    {
+      "id": "web_retrieval",
+      "label": "Web information and retrieval understanding",
+      "total": 100,
+      "train": 80,
+      "val": 10,
+      "test": 10
+    }
+  ],
+  "duplicatesDetected": 0,
+  "crossSplitLeakage": 0,
+  "mathItemsVerified": 75,
+  "jsonItemsVerified": 24
+}

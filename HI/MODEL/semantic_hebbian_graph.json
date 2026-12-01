@@ -1,0 +1,169 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-11-28T08:45:48.227Z",
+  "totalPlasticityUpdates": 1850,
+  "edges": [
+    {
+      "from": "cue_linear_algebra",
+      "to": "hub_spectral_decomposition",
+      "weight": 0.92,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "cue_linear_algebra",
+      "to": "eng_math_symbolic",
+      "weight": 0.99988,
+      "plasticityUpdates": 356
+    },
+    {
+      "from": "cue_algebra_calc",
+      "to": "eng_math_symbolic",
+      "weight": 0.99988,
+      "plasticityUpdates": 356
+    },
+    {
+      "from": "cue_statistics",
+      "to": "eng_math_symbolic",
+      "weight": 0.99988,
+      "plasticityUpdates": 356
+    },
+    {
+      "from": "cue_sequence_pattern",
+      "to": "eng_pattern_inducer",
+      "weight": 0.99988,
+      "plasticityUpdates": 470
+    },
+    {
+      "from": "cue_sequence_pattern",
+      "to": "eng_math_symbolic",
+      "weight": 0.45,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "cue_physics",
+      "to": "eng_science_physics",
+      "weight": 0.99928,
+      "plasticityUpdates": 105
+    },
+    {
+      "from": "cue_physics",
+      "to": "hub_entropy_free_energy",
+      "weight": 0.65,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "cue_physics",
+      "to": "hub_dynamical_systems",
+      "weight": 0.72,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "cue_chemistry",
+      "to": "eng_science_physics",
+      "weight": 0.78,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "cue_chemistry",
+      "to": "hub_entropy_free_energy",
+      "weight": 0.85,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "cue_chemistry",
+      "to": "eng_federated_kb",
+      "weight": 0.88,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "cue_biology",
+      "to": "hub_dynamical_systems",
+      "weight": 0.68,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "cue_biology",
+      "to": "eng_federated_kb",
+      "weight": 0.92,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "cue_logic",
+      "to": "eng_logic_causal",
+      "weight": 0.99988,
+      "plasticityUpdates": 169
+    },
+    {
+      "from": "cue_logic",
+      "to": "hub_epistemic_limits",
+      "weight": 0.78,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "cue_causal",
+      "to": "eng_logic_causal",
+      "weight": 0.98661,
+      "plasticityUpdates": 38
+    },
+    {
+      "from": "cue_causal",
+      "to": "hub_dynamical_systems",
+      "weight": 0.62,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "cue_multilingual",
+      "to": "eng_multilingual_lex",
+      "weight": 0.95,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "cue_multilingual",
+      "to": "eng_federated_kb",
+      "weight": 0.65,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "cue_frontier",
+      "to": "hub_epistemic_limits",
+      "weight": 0.92,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "cue_frontier",
+      "to": "eng_federated_kb",
+      "weight": 0.95,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "hub_spectral_decomposition",
+      "to": "eng_math_symbolic",
+      "weight": 0.75,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "hub_spectral_decomposition",
+      "to": "eng_federated_kb",
+      "weight": 0.86,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "hub_entropy_free_energy",
+      "to": "eng_federated_kb",
+      "weight": 0.88,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "hub_dynamical_systems",
+      "to": "eng_federated_kb",
+      "weight": 0.82,
+      "plasticityUpdates": 0
+    },
+    {
+      "from": "hub_epistemic_limits",
+      "to": "eng_federated_kb",
+      "weight": 0.85,
+      "plasticityUpdates": 0
+    }
+  ]
+}

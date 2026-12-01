@@ -1,0 +1,82 @@
+[
+  {
+    "nodeId": "reg06_n_6_1",
+    "regionId": "HI-REG-06",
+    "code": "6.1",
+    "name": "Geology, Geophysics & Natural Hazards",
+    "parentId": null,
+    "depth": 0,
+    "description": "Plate tectonics, seismology, mineralogy, stratigraphy, volcanology.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.180Z"
+  },
+  {
+    "nodeId": "reg06_n_6_2",
+    "regionId": "HI-REG-06",
+    "code": "6.2",
+    "name": "Climatology, Meteorology & Atmospheric Processes",
+    "parentId": null,
+    "depth": 0,
+    "description": "Radiative balance, ENSO/monsoon circulation, severe weather thermodynamics.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.180Z"
+  },
+  {
+    "nodeId": "reg06_n_6_3",
+    "regionId": "HI-REG-06",
+    "code": "6.3",
+    "name": "Oceanography, Hydrology & Cryosphere",
+    "parentId": null,
+    "depth": 0,
+    "description": "Thermohaline overturning, watershed aquifers, sea-level budgets.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.180Z"
+  },
+  {
+    "nodeId": "reg06_n_6_4",
+    "regionId": "HI-REG-06",
+    "code": "6.4",
+    "name": "Ecology, Biodiversity Conservation & Soil Science",
+    "parentId": null,
+    "depth": 0,
+    "description": "Biogeochemical cycles, trophic networks, restoration ecology.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.180Z"
+  }
+]

@@ -1,0 +1,920 @@
+{
+  "status": "completed",
+  "builtFromScratch": true,
+  "externalLLMDependencies": "None (Zero Ollama, Llama, Qwen, Mistral, DeepSeek, Gemini, or OpenAI)",
+  "hardware": {
+    "cpuCores": 2,
+    "gpu": "None (CPU x86_64)",
+    "memoryLimitGB": 4.0
+  },
+  "tokenizer": {
+    "path": "/app/applet/models/hi-llm/hi_tokenizer.json",
+    "type": "Custom Byte-Level BPE (trained from scratch)",
+    "vocabSize": 4096,
+    "learnedMerges": 3833,
+    "trainSeconds": 6.81,
+    "zeroUnkRoundtripVerified": true,
+    "sampleTokens": [
+      {
+        "id": "263",
+        "token": "' t'"
+      },
+      {
+        "id": "264",
+        "token": "'he'"
+      },
+      {
+        "id": "265",
+        "token": "' a'"
+      },
+      {
+        "id": "266",
+        "token": "'in'"
+      },
+      {
+        "id": "267",
+        "token": "' s'"
+      },
+      {
+        "id": "268",
+        "token": "' the'"
+      },
+      {
+        "id": "269",
+        "token": "' w'"
+      },
+      {
+        "id": "270",
+        "token": "'nd'"
+      },
+      {
+        "id": "271",
+        "token": "'er'"
+      },
+      {
+        "id": "272",
+        "token": "'re'"
+      },
+      {
+        "id": "273",
+        "token": "'on'"
+      },
+      {
+        "id": "274",
+        "token": "'ed'"
+      },
+      {
+        "id": "275",
+        "token": "' b'"
+      },
+      {
+        "id": "276",
+        "token": "' f'"
+      },
+      {
+        "id": "277",
+        "token": "' and'"
+      },
+      {
+        "id": "278",
+        "token": "'it'"
+      },
+      {
+        "id": "279",
+        "token": "' c'"
+      },
+      {
+        "id": "280",
+        "token": "' to'"
+      }
+    ]
+  },
+  "datasets": [
+    {
+      "name": "roneneldan/TinyStories",
+      "license": "CDLA-Sharing-1.0",
+      "samples": "2297"
+    },
+    {
+      "name": "Salesforce/wikitext-2-raw-v1",
+      "license": "CC-BY-SA-3.0",
+      "samples": "598"
+    },
+    {
+      "name": "databricks/databricks-dolly-15k",
+      "license": "CC-BY-SA-3.0",
+      "samples": "1153"
+    },
+    {
+      "name": "tatsu-lab/alpaca",
+      "license": "CC-BY-4.0",
+      "samples": "1879"
+    },
+    {
+      "name": "openai/gsm8k",
+      "license": "MIT",
+      "samples": "589"
+    },
+    {
+      "name": "python_code_instructions_18k",
+      "license": "Apache-2.0",
+      "samples": "723"
+    },
+    {
+      "name": "HI-18-Domain-Knowledge-and-Humanoid-Dialogue-v2",
+      "license": "Apache-2.0",
+      "samples": "164"
+    }
+  ],
+  "datasetSplitCounts": {
+    "pretrainTrainDocs": 7077,
+    "pretrainValDocs": 180,
+    "sftTrainExamples": 4590,
+    "sftValExamples": 120
+  },
+  "totalTrainingSeconds": 1274.6,
+  "completedAt": "2026-11-13T11:49:08.924009+00:00",
+  "stages": [
+    {
+      "stage": "Stage1_Micro",
+      "architecture": {
+        "modelName": "HI-Micro-1.5M",
+        "architecture": "Decoder-Only Pre-Norm Causal Transformer (RoPE + RMSNorm + SwiGLU)",
+        "vocabSize": 4096,
+        "dModel": 128,
+        "layers": 4,
+        "attentionHeads": 4,
+        "headDim": 32,
+        "feedForwardDim": 352,
+        "contextLength": 256,
+        "tiedEmbeddings": true,
+        "totalParameters": 1328256,
+        "approxMemoryMB_fp32": 5.07
+      },
+      "checkpointPath": "/app/applet/models/hi-llm/stage1-micro",
+      "intermediateCheckpoints": [
+        "/app/applet/models/hi-llm/stage1-micro"
+      ],
+      "verifiedLoadable": true,
+      "durationSeconds": 69.34,
+      "pretrainStepsCompleted": 70,
+      "sftStepsCompleted": 35,
+      "tokensProcessed": 165371,
+      "examplesProcessed": 665,
+      "avgTrainTokensPerSec": 2384.9,
+      "baselineMetrics": {
+        "valCrossEntropy": 8.3397,
+        "perplexity": 4186.69,
+        "bitsPerByte": 3.5232,
+        "top1AccuracyPct": 0.62,
+        "top5AccuracyPct": 0.66,
+        "evaluatedTokens": 10240
+      },
+      "finalMetrics": {
+        "valCrossEntropy": 6.5017,
+        "perplexity": 666.306,
+        "bitsPerByte": 2.7468,
+        "top1AccuracyPct": 8.92,
+        "top5AccuracyPct": 20.18,
+        "evaluatedTokens": 10240
+      },
+      "sftValLossBefore": 8.3467,
+      "sftValLossAfter": 6.8207,
+      "generationBenchmark": {
+        "tokensPerSec": 175.38,
+        "avgFirstTokenMs": 12.7,
+        "meanDistinctBigram": 0.8638,
+        "zeroRoboticScorePct": 100.0,
+        "topicRelevancePct": 12.5,
+        "rssMemoryMB": 864.0,
+        "promptResults": [
+          {
+            "suite": "Conversational",
+            "category": "Greeting",
+            "prompt": "Hello! How are you?",
+            "output": "of the the the big was a the but on was a the the the the the a he the the the and to.",
+            "tokensGenerated": 26,
+            "latencyMs": 174.6,
+            "distinctBigramRatio": 0.6087,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": false
+          },
+          {
+            "suite": "Conversational",
+            "category": "Clarification",
+            "prompt": "Can you fix my script?",
+            "output": "in the the the the a the and the the a time of the the the the a the the was so a a the, a very for and the the the the the the the the there to the be the the that a\nContext.",
+            "tokensGenerated": 49,
+            "latencyMs": 252.7,
+            "distinctBigramRatio": 0.5778,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": false
+          },
+          {
+            "suite": "Knowledge",
+            "category": "Science",
+            "prompt": "Why is the sky blue?",
+            "output": "= in to a the the the his a that a time.",
+            "tokensGenerated": 13,
+            "latencyMs": 78.2,
+            "distinctBigramRatio": 0.9091,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": false
+          },
+          {
+            "suite": "Knowledge",
+            "category": "Science",
+            "prompt": "What is photosynthesis?",
+            "output": "Answer:",
+            "tokensGenerated": 5,
+            "latencyMs": 37.2,
+            "distinctBigramRatio": 1.0,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": false
+          },
+          {
+            "suite": "Knowledge",
+            "category": "Arithmetic",
+            "prompt": "What is 14 + 27?",
+            "output": "_s of the the a a\n\n\nTheThe\n\n#:Answer\n\n\nAnswer:\ndef.\n \n\n\n\n\n\n\n\n\nAnswer,, the the the the the but to the was to and she the little the the be",
+            "tokensGenerated": 56,
+            "latencyMs": 298.0,
+            "distinctBigramRatio": 0.8148,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": false
+          },
+          {
+            "suite": "Knowledge",
+            "category": "Coding",
+            "prompt": "Write a Python function to reverse a string.",
+            "output": ".",
+            "tokensGenerated": 1,
+            "latencyMs": 20.3,
+            "distinctBigramRatio": 1.0,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": false
+          },
+          {
+            "suite": "Accuracy",
+            "category": "Uncertainty",
+            "prompt": "What will the exact stock price of Acme Corp be next Friday?",
+            "output": "Answer:",
+            "tokensGenerated": 5,
+            "latencyMs": 40.1,
+            "distinctBigramRatio": 1.0,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": false
+          },
+          {
+            "suite": "Responsiveness",
+            "category": "Narrative Completion",
+            "prompt": "Once upon a time, a curious little fox walked into the quiet forest and",
+            "output": ", was a and.\n\n The\n\n\n\nTheAnswer in the, so with the",
+            "tokensGenerated": 20,
+            "latencyMs": 96.7,
+            "distinctBigramRatio": 1.0,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": true
+          }
+        ],
+        "multiTurnProbe": {
+          "historyTurns": 3,
+          "promptTokensUsed": 144,
+          "output": "the the that a the, and the time and their the the little for the a big the to the the very a to a\nThe. She they the to was he it a the a was that a a the the the a a the the time,",
+          "retainedContextRelevant": false
+        }
+      },
+      "lossCurve": [
+        {
+          "phase": "pretrain",
+          "step": 1,
+          "trainLoss": 8.3329,
+          "valLoss": 8.3125,
+          "valPpl": 4074.514,
+          "lr": 0.00015,
+          "gradNorm": 1.066,
+          "tokensProcessed": 2040,
+          "tokensPerSec": 385.2,
+          "rssMB": 855.1
+        },
+        {
+          "phase": "pretrain",
+          "step": 20,
+          "trainLoss": 7.1177,
+          "valLoss": 7.0543,
+          "valPpl": 1157.773,
+          "lr": 0.00112,
+          "gradNorm": 0.647,
+          "tokensProcessed": 40800,
+          "tokensPerSec": 2078.2,
+          "rssMB": 860.4
+        },
+        {
+          "phase": "pretrain",
+          "step": 40,
+          "trainLoss": 6.5888,
+          "valLoss": 6.7384,
+          "valPpl": 844.225,
+          "lr": 0.000672,
+          "gradNorm": 0.657,
+          "tokensProcessed": 81600,
+          "tokensPerSec": 2270.1,
+          "rssMB": 907.5
+        },
+        {
+          "phase": "pretrain",
+          "step": 60,
+          "trainLoss": 6.7311,
+          "valLoss": 6.5971,
+          "valPpl": 732.963,
+          "lr": 0.000224,
+          "gradNorm": 0.676,
+          "tokensProcessed": 122400,
+          "tokensPerSec": 2379.8,
+          "rssMB": 925.1
+        },
+        {
+          "phase": "pretrain",
+          "step": 70,
+          "trainLoss": 6.5152,
+          "valLoss": 6.5586,
+          "valPpl": 705.292,
+          "lr": 0.000145,
+          "gradNorm": 0.583,
+          "tokensProcessed": 142800,
+          "tokensPerSec": 2419.4,
+          "rssMB": 898.1
+        },
+        {
+          "phase": "sft",
+          "step": 71,
+          "trainLoss": 7.1563,
+          "valLoss": 6.9765,
+          "lr": 9e-05,
+          "gradNorm": 1.888,
+          "tokensProcessed": 143305,
+          "rssMB": 859.9
+        },
+        {
+          "phase": "sft",
+          "step": 90,
+          "trainLoss": 6.8228,
+          "valLoss": 6.8305,
+          "lr": 0.000336,
+          "gradNorm": 1.058,
+          "tokensProcessed": 155457,
+          "rssMB": 859.9
+        },
+        {
+          "phase": "sft",
+          "step": 105,
+          "trainLoss": 6.741,
+          "valLoss": 6.8194,
+          "lr": 5.5e-05,
+          "gradNorm": 1.466,
+          "tokensProcessed": 165371,
+          "rssMB": 859.9
+        }
+      ]
+    },
+    {
+      "stage": "Stage2_Core_Hydrogen",
+      "architecture": {
+        "modelName": "HI-Core-6M-Hydrogen",
+        "architecture": "Decoder-Only Pre-Norm Causal Transformer (RoPE + RMSNorm + SwiGLU)",
+        "vocabSize": 4096,
+        "dModel": 256,
+        "layers": 6,
+        "attentionHeads": 8,
+        "headDim": 32,
+        "feedForwardDim": 704,
+        "contextLength": 256,
+        "tiedEmbeddings": true,
+        "totalParameters": 5868800,
+        "approxMemoryMB_fp32": 22.39
+      },
+      "checkpointPath": "/app/applet/models/hi-llm/active",
+      "intermediateCheckpoints": [
+        "/app/applet/models/hi-llm/checkpoints/stage2_core_hydrogen-pt-step-120",
+        "/app/applet/models/hi-llm/checkpoints/stage2_core_hydrogen-sft-step-100",
+        "/app/applet/models/hi-llm/checkpoints/stage2_core_hydrogen-sft-step-200",
+        "/app/applet/models/hi-llm/checkpoints/stage2_core_hydrogen-sft-step-300",
+        "/app/applet/models/hi-llm/checkpoints/stage2_core_hydrogen-sft-step-400",
+        "/app/applet/models/hi-llm/checkpoints/stage2_core_hydrogen-sft-step-500",
+        "/app/applet/models/hi-llm/active"
+      ],
+      "verifiedLoadable": true,
+      "durationSeconds": 1179.47,
+      "pretrainStepsCompleted": 193,
+      "sftStepsCompleted": 506,
+      "tokensProcessed": 908524,
+      "examplesProcessed": 3834,
+      "avgTrainTokensPerSec": 770.3,
+      "baselineMetrics": {
+        "valCrossEntropy": 8.3636,
+        "perplexity": 4288.176,
+        "bitsPerByte": 3.5333,
+        "top1AccuracyPct": 0.62,
+        "top5AccuracyPct": 0.71,
+        "evaluatedTokens": 10240
+      },
+      "finalMetrics": {
+        "valCrossEntropy": 4.9288,
+        "perplexity": 138.21,
+        "bitsPerByte": 2.0822,
+        "top1AccuracyPct": 20.95,
+        "top5AccuracyPct": 37.97,
+        "evaluatedTokens": 10240
+      },
+      "sftValLossBefore": 8.3616,
+      "sftValLossAfter": 5.3242,
+      "generationBenchmark": {
+        "tokensPerSec": 94.29,
+        "avgFirstTokenMs": 37.5,
+        "meanDistinctBigram": 0.9713,
+        "zeroRoboticScorePct": 100.0,
+        "topicRelevancePct": 37.5,
+        "rssMemoryMB": 1249.4,
+        "promptResults": [
+          {
+            "suite": "Conversational",
+            "category": "Greeting",
+            "prompt": "Hello! How are you?",
+            "output": "1 * 4 = <<3*2=12=6>>8+10*4=6>>1>>5+1.\nFinal Answer: 2",
+            "tokensGenerated": 32,
+            "latencyMs": 419.4,
+            "distinctBigramRatio": 1.0,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": false
+          },
+          {
+            "suite": "Conversational",
+            "category": "Clarification",
+            "prompt": "Can you fix my script?",
+            "output": "Dride to be used to the best time.",
+            "tokensGenerated": 11,
+            "latencyMs": 138.5,
+            "distinctBigramRatio": 1.0,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": false
+          },
+          {
+            "suite": "Knowledge",
+            "category": "Science",
+            "prompt": "Why is the sky blue?",
+            "output": "Son was very happy that the other other day, they had a big mel and said, \"The next day, I can be a little girl?\"",
+            "tokensGenerated": 32,
+            "latencyMs": 361.3,
+            "distinctBigramRatio": 1.0,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": false
+          },
+          {
+            "suite": "Knowledge",
+            "category": "Science",
+            "prompt": "What is photosynthesis?",
+            "output": "The most used in a small tel of the maca are not be analyers to be on a sinies, and the world of the number of the firing, and a total of the first, with the park with a list of the first-",
+            "tokensGenerated": 56,
+            "latencyMs": 583.9,
+            "distinctBigramRatio": 0.9048,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": false
+          },
+          {
+            "suite": "Knowledge",
+            "category": "Arithmetic",
+            "prompt": "What is 14 + 27?",
+            "output": "63 * 2 equals 45.",
+            "tokensGenerated": 9,
+            "latencyMs": 122.1,
+            "distinctBigramRatio": 1.0,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": true
+          },
+          {
+            "suite": "Knowledge",
+            "category": "Coding",
+            "prompt": "Write a Python function to reverse a string.",
+            "output": "def print(list(1):\n    return i in range(num):\n        if x = []\n\nprint(m:\n        return len(n]",
+            "tokensGenerated": 32,
+            "latencyMs": 324.1,
+            "distinctBigramRatio": 1.0,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": true
+          },
+          {
+            "suite": "Accuracy",
+            "category": "Uncertainty",
+            "prompt": "What will the exact stock price of Acme Corp be next Friday?",
+            "output": "The Letgo has a platic in a secter of the two of Hy of the Muma of the Non.",
+            "tokensGenerated": 31,
+            "latencyMs": 320.4,
+            "distinctBigramRatio": 0.8889,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": false
+          },
+          {
+            "suite": "Responsiveness",
+            "category": "Narrative Completion",
+            "prompt": "Once upon a time, a curious little fox walked into the quiet forest and",
+            "output": "was so happy. She loved to her to be fun.\n\nThey started to be very much that he had to have his friends. She went to play with the world. He ran to go to the bird in the ball. \n\n\"I smiled, \"The little",
+            "tokensGenerated": 56,
+            "latencyMs": 477.1,
+            "distinctBigramRatio": 0.9767,
+            "zeroRoboticCliche": true,
+            "keywordRelevant": true
+          }
+        ],
+        "multiTurnProbe": {
+          "historyTurns": 3,
+          "promptTokensUsed": 144,
+          "output": "The Gel was a mot of the second of the Han has a fulan is to the Ron that are the Roy. The Fer should be the Ran is analy of the Pe and Dengaan",
+          "retainedContextRelevant": false
+        }
+      },
+      "lossCurve": [
+        {
+          "phase": "pretrain",
+          "step": 1,
+          "trainLoss": 8.3544,
+          "valLoss": 8.3495,
+          "valPpl": 4227.861,
+          "lr": 1.1e-05,
+          "gradNorm": 3.937,
+          "tokensProcessed": 3060,
+          "tokensPerSec": 246.5,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "pretrain",
+          "step": 20,
+          "trainLoss": 7.549,
+          "valLoss": 7.6341,
+          "valPpl": 2067.459,
+          "lr": 0.000227,
+          "gradNorm": 1.528,
+          "tokensProcessed": 61200,
+          "tokensPerSec": 720.3,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "pretrain",
+          "step": 40,
+          "trainLoss": 6.8167,
+          "valLoss": 6.7566,
+          "valPpl": 859.732,
+          "lr": 0.000453,
+          "gradNorm": 1.034,
+          "tokensProcessed": 122400,
+          "tokensPerSec": 757.9,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "pretrain",
+          "step": 60,
+          "trainLoss": 6.0708,
+          "valLoss": 6.3167,
+          "valPpl": 553.727,
+          "lr": 0.00068,
+          "gradNorm": 0.759,
+          "tokensProcessed": 183600,
+          "tokensPerSec": 775.1,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "pretrain",
+          "step": 80,
+          "trainLoss": 5.8715,
+          "valLoss": 5.9543,
+          "valPpl": 385.41,
+          "lr": 0.00085,
+          "gradNorm": 0.876,
+          "tokensProcessed": 244800,
+          "tokensPerSec": 782.0,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "pretrain",
+          "step": 100,
+          "trainLoss": 5.753,
+          "valLoss": 5.6581,
+          "valPpl": 286.612,
+          "lr": 0.000848,
+          "gradNorm": 0.939,
+          "tokensProcessed": 306000,
+          "tokensPerSec": 790.8,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "pretrain",
+          "step": 120,
+          "trainLoss": 5.4268,
+          "valLoss": 5.4547,
+          "valPpl": 233.849,
+          "lr": 0.000845,
+          "gradNorm": 0.862,
+          "tokensProcessed": 367200,
+          "tokensPerSec": 797.1,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "pretrain",
+          "step": 140,
+          "trainLoss": 5.1068,
+          "valLoss": 5.2988,
+          "valPpl": 200.095,
+          "lr": 0.000839,
+          "gradNorm": 0.838,
+          "tokensProcessed": 428400,
+          "tokensPerSec": 800.5,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "pretrain",
+          "step": 160,
+          "trainLoss": 4.706,
+          "valLoss": 5.184,
+          "valPpl": 178.395,
+          "lr": 0.000831,
+          "gradNorm": 0.785,
+          "tokensProcessed": 489600,
+          "tokensPerSec": 805.6,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "pretrain",
+          "step": 180,
+          "trainLoss": 4.9389,
+          "valLoss": 5.0766,
+          "valPpl": 160.228,
+          "lr": 0.000821,
+          "gradNorm": 0.926,
+          "tokensProcessed": 550800,
+          "tokensPerSec": 808.2,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 194,
+          "trainLoss": 6.1158,
+          "valLoss": 5.7794,
+          "lr": 7e-06,
+          "gradNorm": 2.571,
+          "tokensProcessed": 591280,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 213,
+          "trainLoss": 6.0041,
+          "valLoss": 5.6463,
+          "lr": 0.000139,
+          "gradNorm": 3.507,
+          "tokensProcessed": 603525,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 233,
+          "trainLoss": 5.7804,
+          "valLoss": 5.6014,
+          "lr": 0.000278,
+          "gradNorm": 4.22,
+          "tokensProcessed": 615897,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 253,
+          "trainLoss": 5.4657,
+          "valLoss": 5.6007,
+          "lr": 0.000382,
+          "gradNorm": 3.928,
+          "tokensProcessed": 628357,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 273,
+          "trainLoss": 5.0857,
+          "valLoss": 5.5644,
+          "lr": 0.000381,
+          "gradNorm": 3.204,
+          "tokensProcessed": 640697,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 293,
+          "trainLoss": 4.8407,
+          "valLoss": 5.6286,
+          "lr": 0.000376,
+          "gradNorm": 2.81,
+          "tokensProcessed": 653217,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 313,
+          "trainLoss": 5.9528,
+          "valLoss": 5.6565,
+          "lr": 0.000368,
+          "gradNorm": 1.954,
+          "tokensProcessed": 665578,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 333,
+          "trainLoss": 5.7385,
+          "valLoss": 5.6454,
+          "lr": 0.000359,
+          "gradNorm": 3.675,
+          "tokensProcessed": 678059,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 353,
+          "trainLoss": 5.177,
+          "valLoss": 5.6727,
+          "lr": 0.000346,
+          "gradNorm": 3.188,
+          "tokensProcessed": 690064,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 373,
+          "trainLoss": 5.6687,
+          "valLoss": 5.6053,
+          "lr": 0.000332,
+          "gradNorm": 2.666,
+          "tokensProcessed": 702242,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 393,
+          "trainLoss": 6.0246,
+          "valLoss": 5.5696,
+          "lr": 0.000315,
+          "gradNorm": 1.843,
+          "tokensProcessed": 715246,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 413,
+          "trainLoss": 4.1356,
+          "valLoss": 5.604,
+          "lr": 0.000297,
+          "gradNorm": 1.93,
+          "tokensProcessed": 728070,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 433,
+          "trainLoss": 4.9749,
+          "valLoss": 5.6031,
+          "lr": 0.000278,
+          "gradNorm": 3.08,
+          "tokensProcessed": 741127,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 453,
+          "trainLoss": 4.8509,
+          "valLoss": 5.5586,
+          "lr": 0.000257,
+          "gradNorm": 2.567,
+          "tokensProcessed": 752951,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 473,
+          "trainLoss": 4.8748,
+          "valLoss": 5.5075,
+          "lr": 0.000236,
+          "gradNorm": 2.353,
+          "tokensProcessed": 765453,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 493,
+          "trainLoss": 5.372,
+          "valLoss": 5.5207,
+          "lr": 0.000214,
+          "gradNorm": 5.356,
+          "tokensProcessed": 778159,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 513,
+          "trainLoss": 5.9951,
+          "valLoss": 5.5136,
+          "lr": 0.000192,
+          "gradNorm": 3.621,
+          "tokensProcessed": 790834,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 533,
+          "trainLoss": 5.0874,
+          "valLoss": 5.4865,
+          "lr": 0.000171,
+          "gradNorm": 1.975,
+          "tokensProcessed": 803233,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 553,
+          "trainLoss": 5.1642,
+          "valLoss": 5.4496,
+          "lr": 0.00015,
+          "gradNorm": 2.699,
+          "tokensProcessed": 816217,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 573,
+          "trainLoss": 3.6057,
+          "valLoss": 5.4068,
+          "lr": 0.00013,
+          "gradNorm": 2.58,
+          "tokensProcessed": 828647,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 593,
+          "trainLoss": 4.3486,
+          "valLoss": 5.398,
+          "lr": 0.000111,
+          "gradNorm": 2.294,
+          "tokensProcessed": 841156,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 613,
+          "trainLoss": 5.1363,
+          "valLoss": 5.3771,
+          "lr": 9.4e-05,
+          "gradNorm": 2.955,
+          "tokensProcessed": 853979,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 633,
+          "trainLoss": 4.5018,
+          "valLoss": 5.3767,
+          "lr": 7.9e-05,
+          "gradNorm": 2.689,
+          "tokensProcessed": 866392,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 653,
+          "trainLoss": 5.9013,
+          "valLoss": 5.361,
+          "lr": 6.6e-05,
+          "gradNorm": 4.047,
+          "tokensProcessed": 878735,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 673,
+          "trainLoss": 5.3105,
+          "valLoss": 5.3583,
+          "lr": 5.5e-05,
+          "gradNorm": 3.717,
+          "tokensProcessed": 891542,
+          "rssMB": 1358.8
+        },
+        {
+          "phase": "sft",
+          "step": 693,
+          "trainLoss": 6.3259,
+          "valLoss": 5.3443,
+          "lr": 4.7e-05,
+          "gradNorm": 2.126,
+          "tokensProcessed": 904559,
+          "rssMB": 1358.8
+        }
+      ]
+    }
+  ],
+  "activeModelDir": "/app/applet/models/hi-llm/active"
+}

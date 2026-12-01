@@ -1,0 +1,55 @@
+{
+  "vocabSize": 1536,
+  "learnedMerges": 1273,
+  "durationMs": 11289,
+  "roundTrip": {
+    "allPassed": true,
+    "totalTested": 6,
+    "passedCount": 6,
+    "checks": [
+      {
+        "label": "English",
+        "inputLength": 78,
+        "tokenCount": 20,
+        "compressionRatio": 3.9,
+        "exactMatch": true
+      },
+      {
+        "label": "Hindi",
+        "inputLength": 62,
+        "tokenCount": 83,
+        "compressionRatio": 2,
+        "exactMatch": true
+      },
+      {
+        "label": "Gujarati",
+        "inputLength": 68,
+        "tokenCount": 91,
+        "compressionRatio": 2.04,
+        "exactMatch": true
+      },
+      {
+        "label": "Mathematics",
+        "inputLength": 73,
+        "tokenCount": 95,
+        "compressionRatio": 1.15,
+        "exactMatch": true
+      },
+      {
+        "label": "Programming",
+        "inputLength": 79,
+        "tokenCount": 36,
+        "compressionRatio": 2.19,
+        "exactMatch": true
+      },
+      {
+        "label": "Numbers & Symbols",
+        "inputLength": 61,
+        "tokenCount": 52,
+        "compressionRatio": 1.23,
+        "exactMatch": true
+      }
+    ]
+  },
+  "corpusDocuments": 2664
+}

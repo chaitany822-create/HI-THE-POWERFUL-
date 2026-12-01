@@ -1,0 +1,12 @@
+TITLE: Cell (biology)
+SOURCE: HI Live Online Research (Wikipedia (en.wikipedia.org)) (https://en.wikipedia.org/wiki/Cell_(biology))
+SUBJECT DIRECTORY: COMPUTER_SCIENCE | SUBJECT: Compare prokaryotic and eukaryotic cell structures
+AUTHOR: Wikipedia (en.wikipedia.org) | PUBLISHED: 2026-11-25
+LICENCE: Reference attribution preserved (live online snapshot) | COMPLETENESS: complete | WORDS: 90
+========================================================================
+
+[Wikipedia (en.wikipedia.org) (2026-11-25)] Cell (biology): Cell (biology). Eukaryotic cells possess a membrane-bound nucleus, and prokaryotic cells lack a nucleus but have a nucleoid region. Prokaryotes are single-celled organisms. (URL: https://en.wikipedia.org/wiki/Cell_(biology))
+
+[Wikipedia (en.wikipedia.org) (2026-11-25)] Eukaryotic chromosome structure: Eukaryotic chromosome structure. information. Compared to prokaryotic chromosomes, eukaryotic chromosomes are much larger in size and are linear chromosomes. Eukaryotic chromosomes are. (URL: https://en.wikipedia.org/wiki/Eukaryotic_chromosome_structure)
+
+[Wikipedia (en.wikipedia.org) (2026-11-25)] Eukaryotic ribosome: Eukaryotic ribosome. anticodon and mRNA, while the large subunit catalyzes peptide bond formation. Compared to their prokaryotic homologs, many of the eukaryotic ribosomal. (URL: https://en.wikipedia.org/wiki/Eukaryotic_ribosome)

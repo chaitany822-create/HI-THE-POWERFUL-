@@ -1,0 +1,2360 @@
+[
+  {
+    "id": "prog_py_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a Python function to compute nth Fibonacci iteratively."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\ndef fib(n: int) -> int:\n    a, b = 0, 1\n    for _ in range(n): a, b = b, a + b\n    return a\n```\n\nO(n) time, O(1) space."
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "beginner",
+    "expectedFormat": "code",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "def",
+      "for",
+      "return"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "prog_py_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a Python function to compute GCD via Euclidean algorithm."
+      },
+      {
+        "role": "assistant",
+        "content": "```python\ndef gcd(a: int, b: int) -> int:\n    while b: a, b = b, a % b\n    return abs(a)\n```\n\nO(log min(a,b))."
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "intermediate",
+    "expectedFormat": "code",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "def",
+      "while",
+      "%",
+      "return"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "prog_js_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Deep clone a plain JSON-serializable object safely."
+      },
+      {
+        "role": "assistant",
+        "content": "```ts\nfunction cloneJson<T>(obj: T): T {\n  return structuredClone(obj);\n}\n```"
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "beginner",
+    "expectedFormat": "code",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "structuredClone",
+      "return"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "prog_js_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Implement memoize cache for a single-arg TS function."
+      },
+      {
+        "role": "assistant",
+        "content": "```ts\nfunction memoize<A, R>(fn: (arg: A) => R): (arg: A) => R {\n  const cache = new Map<A, R>();\n  return (arg: A) => cache.has(arg) ? cache.get(arg)! : cache.set(arg, fn(arg)).get(arg)!;\n}\n```"
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "advanced",
+    "expectedFormat": "code",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "Map",
+      "cache",
+      "return"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "prog_sql_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write Bash command to recursively search for TODO comments in src/ skipping node_modules."
+      },
+      {
+        "role": "assistant",
+        "content": "```bash\ngrep -rn \"TODO\" src --exclude-dir=node_modules\n```"
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "intermediate",
+    "expectedFormat": "code",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "grep",
+      "-rn",
+      "exclude-dir"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "prog_cs_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Debug JavaScript closure inside a `var` loop printing the same final index"
+      },
+      {
+        "role": "assistant",
+        "content": "Because `var` is function-scoped, every callback captures the same mutable binding. Replace `var` with block-scoped `let` so each iteration gets its own binding."
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "var",
+      "let",
+      "scope"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "prog_cs_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why prefer const over let when a binding is never reassigned in TypeScript?"
+      },
+      {
+        "role": "assistant",
+        "content": "`const` prevents accidental reassignment and enables narrower literal type inference (`const x = \"ok\"` has type `\"ok\"`, not `string`)."
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "reassignment",
+      "literal",
+      "const"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "prog_cs_24",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Explain what environment variables are used for in web backends"
+      },
+      {
+        "role": "assistant",
+        "content": "Environment variables inject deployment-specific settings like ports, database URIs, and secret API keys at runtime without hardcoding credentials in source control."
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "runtime",
+      "secret",
+      "hardcoding"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "prog_cs_34",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Explain why floating-point 0.1 + 0.2 !== 0.3 in IEEE 754 binary"
+      },
+      {
+        "role": "assistant",
+        "content": "Base-10 fractions 0.1 and 0.2 repeat infinitely in binary base-2, introducing tiny rounding differences (~0.30000000000000004); use integer cents or tolerance `Math.abs(a-b) < 1e-9`."
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "binary",
+      "rounding",
+      "IEEE 754"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "prog_cs_44",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why use strict TypeScript `unknown` instead of `any` for untrusted JSON?"
+      },
+      {
+        "role": "assistant",
+        "content": "`unknown` forces explicit runtime type narrowing before property access, catching schema bugs that `any` silently bypasses."
+      }
+    ],
+    "category": "programming",
+    "categoryLabel": "Programming and code generation",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "narrowing",
+      "unknown",
+      "any"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "math_lin_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Solve 6x - 9 = 27 step by step."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Add 9 to both sides: 6x = 36.\nStep 2: Divide both sides by 6: x = 6."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "36",
+      "6"
+    ],
+    "exactExpected": "6",
+    "split": "val"
+  },
+  {
+    "id": "math_lin_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Solve 11x + 3 = 47 step by step."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Subtract 3 from both sides: 11x = 44.\nStep 2: Divide both sides by 11: x = 4."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "44",
+      "4"
+    ],
+    "exactExpected": "4",
+    "split": "val"
+  },
+  {
+    "id": "math_lin_24",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Solve 4x + 21 = 53 step by step."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Subtract 21 from both sides: 4x = 32.\nStep 2: Divide both sides by 4: x = 8."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "32",
+      "8"
+    ],
+    "exactExpected": "8",
+    "split": "val"
+  },
+  {
+    "id": "math_arith_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Calculate 125 * 8 + 250."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Apply operator precedence carefully to 125 * 8 + 250.\nExact Value = 1250."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "beginner",
+    "expectedFormat": "exact_value",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "1250"
+    ],
+    "exactExpected": "1250",
+    "split": "val"
+  },
+  {
+    "id": "math_arith_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Calculate 48 * 25 + 800."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Apply operator precedence carefully to 48 * 25 + 800.\nExact Value = 2000."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "beginner",
+    "expectedFormat": "exact_value",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "2000"
+    ],
+    "exactExpected": "2000",
+    "split": "val"
+  },
+  {
+    "id": "math_pct_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 30% of 250?"
+      },
+      {
+        "role": "assistant",
+        "content": "30% of 250 = (30 / 100) * 250 = 75."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "75"
+    ],
+    "exactExpected": "75",
+    "split": "val"
+  },
+  {
+    "id": "math_pct_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 22% of 500?"
+      },
+      {
+        "role": "assistant",
+        "content": "22% of 500 = (22 / 100) * 500 = 110."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "110"
+    ],
+    "exactExpected": "110",
+    "split": "val"
+  },
+  {
+    "id": "math_pct_24",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 90% of 320?"
+      },
+      {
+        "role": "assistant",
+        "content": "90% of 320 = (90 / 100) * 320 = 288."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "288"
+    ],
+    "exactExpected": "288",
+    "split": "val"
+  },
+  {
+    "id": "math_adv_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Solve quadratic x^2 - 7x + 12 = 0."
+      },
+      {
+        "role": "assistant",
+        "content": "Factoring gives (x - 3)(x - 4) = 0, so x = 3 or x = 4."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "3",
+      "4"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "math_adv_19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find surface area of a rectangular box 4 x 5 x 3."
+      },
+      {
+        "role": "assistant",
+        "content": "SA = 2(4*5 + 5*3 + 4*3) = 2(20 + 15 + 12) = 94."
+      }
+    ],
+    "category": "mathematics",
+    "categoryLabel": "Mathematical intelligence",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "94"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "sci_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the chemical formula and composition of water?"
+      },
+      {
+        "role": "assistant",
+        "content": "Water (H2O) consists of two hydrogen atoms covalently bonded to one oxygen atom."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "H2O",
+      "hydrogen",
+      "oxygen"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "sci_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What causes solar eclipses vs lunar eclipses?"
+      },
+      {
+        "role": "assistant",
+        "content": "A solar eclipse happens when the Moon blocks sunlight from reaching Earth; a lunar eclipse occurs when Earth’s shadow falls across the full Moon."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "Moon",
+      "shadow",
+      "Earth"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "sci_24",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Distinguish arteries from veins in human circulation."
+      },
+      {
+        "role": "assistant",
+        "content": "Arteries carry blood away from the heart under higher pressure; veins return blood toward the heart aided by one-way valves."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "away",
+      "heart",
+      "valves"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "sci_34",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why does salt lower the freezing point of water?"
+      },
+      {
+        "role": "assistant",
+        "content": "Dissolved Na+ and Cl- ions disrupt ice crystal lattice formation, requiring colder temperatures before solidifying (freezing-point depression)."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "ions",
+      "lattice",
+      "depression"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "sci_44",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Explain why stars shine across billions of years."
+      },
+      {
+        "role": "assistant",
+        "content": "Core gravity compresses hydrogen above ~10 million Kelvin, sustaining proton-proton nuclear fusion that radiates gamma/thermal energy."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "fusion",
+      "hydrogen",
+      "gravity"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "sci_54",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Explain what causes high and low ocean tides."
+      },
+      {
+        "role": "assistant",
+        "content": "Differential gravitational pull from the Moon (and Sun) stretches Earth’s oceans into opposing tidal bulges as Earth rotates."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "Moon",
+      "gravity",
+      "bulges"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "sci_64",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why does mercury stay liquid at room temperature unlike most metals?"
+      },
+      {
+        "role": "assistant",
+        "content": "Relativistic contraction of mercury outer 6s electrons weakens interatomic metallic bonding, lowering its melting point to -38.8C."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "advanced",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "6s",
+      "weak",
+      "-38.8"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "sci_74",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why do astronauts feel weightless in Low Earth Orbit despite 90% gravity?"
+      },
+      {
+        "role": "assistant",
+        "content": "Orbiting spacecraft and astronauts are both continuously falling around Earth at identical centripetal acceleration (free fall)."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "free fall",
+      "orbit",
+      "acceleration"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "sci_84",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Explain what a buffer solution resists."
+      },
+      {
+        "role": "assistant",
+        "content": "A weak acid + conjugate base pair resists sharp pH swings when small amounts of strong acid or base are added."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "pH",
+      "conjugate",
+      "resists"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "sci_94",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gravitational lensing?"
+      },
+      {
+        "role": "assistant",
+        "content": "Massive galaxies curve spacetime geometry, bending light rays from background galaxies like a cosmic optical lens."
+      }
+    ],
+    "category": "science",
+    "categoryLabel": "Scientific knowledge",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "spacetime",
+      "bends",
+      "light"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "logic_seq_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find the next number in the sequence: 2, 5, 10, 17, 26, ?"
+      },
+      {
+        "role": "assistant",
+        "content": "n^2 + 1: 6^2 + 1 = 37 (differences +3, +5, +7, +9, +11). Answer: 37."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "exact_value",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "37"
+    ],
+    "exactExpected": "37",
+    "split": "val"
+  },
+  {
+    "id": "logic_seq_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Find the next number in the sequence: 10, 12, 16, 22, 30, ?"
+      },
+      {
+        "role": "assistant",
+        "content": "Add +2, +4, +6, +8, then +10 -> 40. Answer: 40."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "exact_value",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "40"
+    ],
+    "exactExpected": "40",
+    "split": "val"
+  },
+  {
+    "id": "logic_ded_0",
+    "messages": [
+      {
+        "role": "user",
+        "content": "All birds have feathers. Penguins are birds. Must penguins have feathers?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes. Universal instantiation from \"all birds have feathers\" forces penguins to have feathers."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "yes",
+      "feathers"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "logic_ded_10",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Is \"(A AND B) OR (NOT A)\" logically equivalent to \"B OR (NOT A)\"?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes. Distributing OR over AND: (B OR NOT A) AND (A OR NOT A) = B OR NOT A."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "advanced",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "yes",
+      "equivalent"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "logic_ded_20",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Identify the fallacy: \"Ice cream sales correlate with sunburns, therefore ice cream causes sunburns.\""
+      },
+      {
+        "role": "assistant",
+        "content": "Confusing correlation with causation; both share a confounding summer-sun variable."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "correlation",
+      "causation"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "logic_ded_30",
+    "messages": [
+      {
+        "role": "user",
+        "content": "In a 3-person tournament where everyone plays everyone once, how many total matches happen?"
+      },
+      {
+        "role": "assistant",
+        "content": "3 matches: (3 * 2) / 2 = 3."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "3"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "logic_ded_40",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Define false dilemma fallacy."
+      },
+      {
+        "role": "assistant",
+        "content": "Presenting two extreme options as exhaustive when viable middle or third alternatives exist."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "two",
+      "alternatives"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "logic_ded_50",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If all P are M, and no M are S, what follows about P and S?"
+      },
+      {
+        "role": "assistant",
+        "content": "No P are S."
+      }
+    ],
+    "category": "logic",
+    "categoryLabel": "Logical reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "no p are s"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ml_reves_0",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"Hola\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: Hello\nGerman: Hallo"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "hello"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ml_reves_2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"Buenos días\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: Good morning\nGerman: Guten Morgen"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "good"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ml_reves_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"Por favor\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: Please\nGerman: Bitte"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "please"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ml_reves_6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"¿Cómo estás?\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: How are you?\nGerman: Wie geht es Ihnen?"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "how"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ml_reves_8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"Agua, por favor\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: Water, please\nGerman: Wasser, bitte"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "water,"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ml_reves_10",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"¿Cuánto cuesta esto?\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: How much does this cost?\nGerman: Wie viel kostet das?"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "how"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ml_reves_12",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"No, gracias\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: No, thank you\nGerman: Nein, danke"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "no,"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ml_reves_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"Estoy aprendiendo ciencia\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: I am learning science\nGerman: Ich lerne Naturwissenschaft"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "i"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ml_reves_16",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"Ayúdeme, por favor\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: Help me, please\nGerman: Helfen Sie mir, bitte"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "help"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ml_reves_18",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Translate \"Bienvenidos a nuestra ciudad\" from Spanish into English and German."
+      },
+      {
+        "role": "assistant",
+        "content": "English: Welcome to our city\nGerman: Willkommen in unserer Stadt"
+      }
+    ],
+    "category": "multilingual",
+    "categoryLabel": "Multilingual translation",
+    "difficulty": "intermediate",
+    "expectedFormat": "translation",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "welcome"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ctx_core_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I chose Python initially, actually switch my stack to Rust."
+      },
+      {
+        "role": "assistant",
+        "content": "Switched active language to Rust."
+      },
+      {
+        "role": "user",
+        "content": "Which language should I write the CLI in?"
+      },
+      {
+        "role": "assistant",
+        "content": "Write it in Rust, since you overrode Python."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "rust"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ctx_proj_name_2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I am designing a amber sensor called Quark."
+      },
+      {
+        "role": "assistant",
+        "content": "Sounds solid — logging Quark (amber sensor)."
+      },
+      {
+        "role": "user",
+        "content": "What color is Quark?"
+      },
+      {
+        "role": "assistant",
+        "content": "Quark is amber."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "amber"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ctx_proj_name_7",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I am designing a brass desk lamp called Lumen."
+      },
+      {
+        "role": "assistant",
+        "content": "Sounds solid — logging Lumen (brass desk lamp)."
+      },
+      {
+        "role": "user",
+        "content": "What color is Lumen?"
+      },
+      {
+        "role": "assistant",
+        "content": "Lumen is brass."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "brass"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ctx_proj_name_12",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I am designing a slate synth module called Echo."
+      },
+      {
+        "role": "assistant",
+        "content": "Sounds solid — logging Echo (slate synth module)."
+      },
+      {
+        "role": "user",
+        "content": "What color is Echo?"
+      },
+      {
+        "role": "assistant",
+        "content": "Echo is slate."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "slate"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ctx_proj_name_17",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I am designing a navy sleeping bag called Boreal."
+      },
+      {
+        "role": "assistant",
+        "content": "Sounds solid — logging Boreal (navy sleeping bag)."
+      },
+      {
+        "role": "user",
+        "content": "What color is Boreal?"
+      },
+      {
+        "role": "assistant",
+        "content": "Boreal is navy."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "navy"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ctx_proj_name_22",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I am designing a jade terrarium called Moss."
+      },
+      {
+        "role": "assistant",
+        "content": "Sounds solid — logging Moss (jade terrarium)."
+      },
+      {
+        "role": "user",
+        "content": "What color is Moss?"
+      },
+      {
+        "role": "assistant",
+        "content": "Moss is jade."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "jade"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ctx_proj_name_27",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I am designing a arctic thermos called Fjord."
+      },
+      {
+        "role": "assistant",
+        "content": "Sounds solid — logging Fjord (arctic thermos)."
+      },
+      {
+        "role": "user",
+        "content": "What color is Fjord?"
+      },
+      {
+        "role": "assistant",
+        "content": "Fjord is arctic."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "arctic"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ctx_proj_name_32",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I am designing a indigo spectrometer called Prism."
+      },
+      {
+        "role": "assistant",
+        "content": "Sounds solid — logging Prism (indigo spectrometer)."
+      },
+      {
+        "role": "user",
+        "content": "What color is Prism?"
+      },
+      {
+        "role": "assistant",
+        "content": "Prism is indigo."
+      }
+    ],
+    "category": "context_memory",
+    "categoryLabel": "Context and memory understanding",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "indigo"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "gk_fact_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who invented the movable-type printing press in Europe around 1440?"
+      },
+      {
+        "role": "assistant",
+        "content": "Johannes Gutenberg invented the European movable-type printing press."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "gutenberg"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "gk_fact_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Which European physicist proposed general relativity in 1915?"
+      },
+      {
+        "role": "assistant",
+        "content": "Albert Einstein."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "einstein"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "gk_fact_24",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the capital of Brazil?"
+      },
+      {
+        "role": "assistant",
+        "content": "Brasília."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "brasilia",
+      "brasília"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "gk_fact_34",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who discovered penicillin in 1928?"
+      },
+      {
+        "role": "assistant",
+        "content": "Alexander Fleming."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "fleming"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "gk_fact_44",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What was the Magna Carta (1215)?"
+      },
+      {
+        "role": "assistant",
+        "content": "An English royal charter establishing that the monarch was subject to the rule of law."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "rule of law",
+      "monarch"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "gk_fact_54",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Who developed the polio vaccine in the 1950s?"
+      },
+      {
+        "role": "assistant",
+        "content": "Jonas Salk (inactivated vaccine) and Albert Sabin (oral vaccine)."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "salk"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "gk_fact_64",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Which metal has the chemical symbol Fe from Latin ferrum?"
+      },
+      {
+        "role": "assistant",
+        "content": "Iron."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "iron"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "gk_kb_2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Summarize Cellular Respiration: Glycolysis, Krebs Cycle & ATP Synthesis concisely based on verified educational knowledge."
+      },
+      {
+        "role": "assistant",
+        "content": "Cellular respiration breaks down glucose into carbon dioxide, water, and usable cellular energy (ATP) across the cytosol and mitochondria."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "split": "val"
+  },
+  {
+    "id": "gk_kb_12",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Summarize Astronomy, Solar System, Stars & Black Holes concisely based on verified educational knowledge."
+      },
+      {
+        "role": "assistant",
+        "content": "Gravity binds planets around stars like the Sun, governs lunar phases over 29.5 days, and collapses massive stars beyond the Tolman-Oppenheimer-Volkoff limit into black holes."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "split": "val"
+  },
+  {
+    "id": "gk_kb_22",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Summarize Plate Tectonics, Earthquakes, Volcanoes & Mountain Building concisely based on verified educational knowledge."
+      },
+      {
+        "role": "assistant",
+        "content": "Earth's outer lithosphere is fragmented into moving tectonic plates driven by mantle convection and slab pull, shaping continents, mountains, and seismic belts."
+      }
+    ],
+    "category": "general_knowledge",
+    "categoryLabel": "General knowledge and information",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "split": "val"
+  },
+  {
+    "id": "ms_dist_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A traveler moves 2 hour(s) at 15 km/h and then 3 hour(s) at 36 km/h. Find total distance."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: First leg = 2 * 15 = 30 km.\nStep 2: Second leg = 3 * 36 = 108 km.\nStep 3: Total = 30 + 108 = 138 km."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "30",
+      "108",
+      "138"
+    ],
+    "exactExpected": "138",
+    "split": "val"
+  },
+  {
+    "id": "ms_dist_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A traveler moves 3 hour(s) at 25 km/h and then 1 hour(s) at 36 km/h. Find total distance."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: First leg = 3 * 25 = 75 km.\nStep 2: Second leg = 1 * 36 = 36 km.\nStep 3: Total = 75 + 36 = 111 km."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "beginner",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "75",
+      "36",
+      "111"
+    ],
+    "exactExpected": "111",
+    "split": "val"
+  },
+  {
+    "id": "ms_shop_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "An item priced at $300 has a 20% discount, followed by 10% sales tax on the discounted price. Find the final total."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Discount = 20% of $300 = $60, leaving $240.\nStep 2: Tax = 10% of $240 = $24.\nStep 3: Final total = $240 + $24 = $264."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "240",
+      "24",
+      "264"
+    ],
+    "exactExpected": "264",
+    "split": "val"
+  },
+  {
+    "id": "ms_shop_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "An item priced at $800 has a 20% discount, followed by 10% sales tax on the discounted price. Find the final total."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Discount = 20% of $800 = $160, leaving $640.\nStep 2: Tax = 10% of $640 = $64.\nStep 3: Final total = $640 + $64 = $704."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "640",
+      "64",
+      "704"
+    ],
+    "exactExpected": "704",
+    "split": "val"
+  },
+  {
+    "id": "ms_tank_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A 168-liter tank is filled by a pipe at 15 L/min while a drain leaks 3 L/min. How many minutes to fill from empty?"
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Net inflow rate = 15 - 3 = 12 L/min.\nStep 2: Time = 168 / 12 = 14 minutes."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "12",
+      "14"
+    ],
+    "exactExpected": "14",
+    "split": "val"
+  },
+  {
+    "id": "ms_tank_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "A 72-liter tank is filled by a pipe at 17 L/min while a drain leaks 5 L/min. How many minutes to fill from empty?"
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: Net inflow rate = 17 - 5 = 12 L/min.\nStep 2: Time = 72 / 12 = 6 minutes."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "12",
+      "6"
+    ],
+    "exactExpected": "6",
+    "split": "val"
+  },
+  {
+    "id": "ms_cust_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Convert 25 degrees Celsius to Fahrenheit and then to Kelvin."
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: F = 25*(9/5) + 32 = 45 + 32 = 77 F. Step 2: K = 25 + 273.15 = 298.15 K."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "77",
+      "298.15"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "ms_cust_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Doubling side length of a square multiplies perimeter by what and area by what?"
+      },
+      {
+        "role": "assistant",
+        "content": "Step 1: New perimeter = 4*(2s) = 2x original. Step 2: New area = (2s)^2 = 4x original."
+      }
+    ],
+    "category": "multistep_reasoning",
+    "categoryLabel": "Multi-step reasoning",
+    "difficulty": "intermediate",
+    "expectedFormat": "step_by_step",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "2",
+      "4"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "cre_haiku_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a haiku about night stars."
+      },
+      {
+        "role": "assistant",
+        "content": "Pinholes in the dark,\nAncient light across the void,\nQuiet earth below."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "light",
+      "dark",
+      "void",
+      "earth"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "cre_meta_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Create a clear everyday analogy explaining encryption public key."
+      },
+      {
+        "role": "assistant",
+        "content": "A public key resembles an open padlock anyone can snap shut on a box, while only your private key can unlock it."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "padlock",
+      "key"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "cre_vig_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Describe an autumn forest trail in 2 sensory sentences."
+      },
+      {
+        "role": "assistant",
+        "content": "Dry oak leaves crunched underfoot like crisp parchment beneath a pale gold canopy. The air smelled sharply of damp moss, cedar resin, and coming frost."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "oak",
+      "moss"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "cre_scene_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one vivid sensory sentence describing a violin rehearsal in an empty hall."
+      },
+      {
+        "role": "assistant",
+        "content": "Rich cedar resonance lingered beneath velvet balconies long after the bow lifted from the final note."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "violin",
+      "hall"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "cre_scene_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one vivid sensory sentence describing a summer storm approaching plains."
+      },
+      {
+        "role": "assistant",
+        "content": "Tall thunderheads bruised violet over rippling wheat as sudden cool gusts bent every stalk eastward."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "storm",
+      "wheat"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "cre_scene_24",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one vivid sensory sentence describing a meteor shower from a hillside."
+      },
+      {
+        "role": "assistant",
+        "content": "Silent streaks of emerald dust flashed overhead while crickets kept steady midnight rhythm in clover."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "meteor",
+      "night"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "cre_scene_34",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one vivid sensory sentence describing a foggy bridge tower."
+      },
+      {
+        "role": "assistant",
+        "content": "Crimson suspension cables disappeared into marine mist while cargo foghorns echoed below."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "bridge",
+      "fog"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "cre_scene_44",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write one vivid sensory sentence describing a desert cactus bloom."
+      },
+      {
+        "role": "assistant",
+        "content": "Scarlet petals opened bravely after rare night rain beside needle-guarded stems."
+      }
+    ],
+    "category": "creative_generation",
+    "categoryLabel": "Creative generation",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "cactus",
+      "bloom"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "inst_ex_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Answer in one word: Which planet is closest to the Sun?"
+      },
+      {
+        "role": "assistant",
+        "content": "Mercury"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "beginner",
+    "expectedFormat": "list",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "mercury"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "inst_ex_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Output ONLY the integer count of vowels in \"education\"."
+      },
+      {
+        "role": "assistant",
+        "content": "5"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "beginner",
+    "expectedFormat": "list",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "5"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "inst_cap2_1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Return compact valid JSON with keys \"country\" and \"continent\" for Italy."
+      },
+      {
+        "role": "assistant",
+        "content": "{\"country\":\"Italy\",\"continent\":\"Europe\"}"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "intermediate",
+    "expectedFormat": "json",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "italy",
+      "europe"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "inst_cap3_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Output strictly as \"Country -> Capital\" on one line for Kenya."
+      },
+      {
+        "role": "assistant",
+        "content": "Kenya -> Nairobi"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "beginner",
+    "expectedFormat": "list",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "kenya",
+      "->"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "inst_cap1_8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Reply in ONE word only: What is the capital of Norway?"
+      },
+      {
+        "role": "assistant",
+        "content": "Oslo"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "beginner",
+    "expectedFormat": "exact_value",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "oslo"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "inst_cap2_11",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Return compact valid JSON with keys \"country\" and \"continent\" for Poland."
+      },
+      {
+        "role": "assistant",
+        "content": "{\"country\":\"Poland\",\"continent\":\"Europe\"}"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "intermediate",
+    "expectedFormat": "json",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "poland",
+      "europe"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "inst_cap3_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Output strictly as \"Country -> Capital\" on one line for Sweden."
+      },
+      {
+        "role": "assistant",
+        "content": "Sweden -> Stockholm"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "beginner",
+    "expectedFormat": "list",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "sweden",
+      "->"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "inst_cap1_18",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Reply in ONE word only: What is the capital of Argentina?"
+      },
+      {
+        "role": "assistant",
+        "content": "Buenos Aires"
+      }
+    ],
+    "category": "instruction_following",
+    "categoryLabel": "Instruction following",
+    "difficulty": "beginner",
+    "expectedFormat": "exact_value",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "buenos aires"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "web_id_4",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Which model generates your answers?"
+      },
+      {
+        "role": "assistant",
+        "content": "My answers are generated directly by HI’s experimental native Transformer model loaded from HI’s local checkpoint."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "beginner",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "hi",
+      "native",
+      "transformer"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "web_id_14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Why keep deterministic math calculators and live web search separate from LLM weights?"
+      },
+      {
+        "role": "assistant",
+        "content": "Deterministic calculators guarantee exact digits without hallucination, and live search provides verifiable up-to-date citations without baking stale facts into weights."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "advanced",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "exact",
+      "citations"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "web_dist_1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for current hurricane track, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "web_dist_3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for current exchange rate USD to EUR, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "web_dist_5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for current river flood stage, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "web_dist_7",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for latest Nobel Prize winner this year, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "web_dist_9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for breaking wildfire evacuation order, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "web_dist_11",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for today’s local UV air quality index, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "web_dist_13",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for latest TypeScript minor release notes, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "val"
+  },
+  {
+    "id": "web_dist_15",
+    "messages": [
+      {
+        "role": "user",
+        "content": "If two articles disagree on numbers for today’s volcanic ash aviation advisory, how should HI summarize them?"
+      },
+      {
+        "role": "assistant",
+        "content": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily."
+      }
+    ],
+    "category": "web_retrieval",
+    "categoryLabel": "Web information and retrieval understanding",
+    "difficulty": "intermediate",
+    "expectedFormat": "prose",
+    "qualityVerified": true,
+    "evalKeywords": [
+      "discrepancy",
+      "both"
+    ],
+    "split": "val"
+  }
+]

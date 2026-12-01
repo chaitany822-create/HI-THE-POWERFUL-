@@ -1,0 +1,26 @@
+{
+  "docId": "doc_systems_cpp_java_da0bd9ed3f",
+  "title": "Git Distributed Version Control Core Reference",
+  "subjectDirectory": "COMPUTER_SCIENCE",
+  "subject": "COMPUTER SCIENCE",
+  "language": "en",
+  "wordCount": 452,
+  "headings": [],
+  "definitions": [],
+  "equations": [
+    "========================================================="
+  ],
+  "tables": [],
+  "codeBlocks": [],
+  "examples": [],
+  "references": [
+    "https://github.com/git/git/workflows/CI/badge.svg",
+    "https://github.com/git/git/actions?query=branch%3Amaster+event%3Apush",
+    "https://gitlab.com/git-scm/git/badges/master/pipeline.svg",
+    "https://gitlab.com/git-scm/git/-/pipelines?ref=master",
+    "https://git-scm.com/",
+    "https://subspace.kernel.org/subscribing.html",
+    "https://lore.kernel.org/git/",
+    "https://marc.info/?l=git"
+  ]
+}

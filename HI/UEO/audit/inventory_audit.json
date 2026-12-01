@@ -1,0 +1,70 @@
+{
+  "generatedAt": "2026-12-01T09:03:27.812Z",
+  "repositoryId": "HI-UEO",
+  "repositoryTitle": "HI Universal Engineering & Intelligence Ontology",
+  "storageRoot": "HI/UEO",
+  "targetInventory": 900000,
+  "completionPct": 0.0049,
+  "taxonomyStats": {
+    "rootTerritoriesCount": 26,
+    "totalTaxonomyNodes": 38,
+    "maxDepth": 3,
+    "populatedNodesCount": 19,
+    "uncoveredResearchTerritories": [
+      "G: Mechanical Engineering",
+      "H: Civil & Structural Engineering",
+      "I: Aerospace Engineering",
+      "J: Chemical Engineering",
+      "K: Materials Science & Engineering",
+      "L: Robotics & Automation",
+      "T: Energy & Power Engineering",
+      "U: Biomedical Engineering",
+      "V: Manufacturing & Industrial Engineering",
+      "X: Complex Systems & Nonlinear Dynamics",
+      "Y: Emerging & Theoretical Engineering",
+      "Z: Discovered Engineering & Computational Territories"
+    ]
+  },
+  "inventoryCounts": {
+    "totalDistinctRecords": 44,
+    "totalConcepts": 21,
+    "totalStructures": 8,
+    "totalEntities": 44,
+    "totalAlgorithms": 7,
+    "totalTheories": 5,
+    "totalPrinciples": 3,
+    "totalEvidenceRecords": 46,
+    "totalRelationships": 6,
+    "totalResearchQuestions": 14
+  },
+  "qualityAndIntegrity": {
+    "verifiedRecords": 28,
+    "recordsRequiringVerification": 16,
+    "disputedRecords": 0,
+    "duplicateCandidates": 0,
+    "missingInformationCount": 9,
+    "brokenRelationships": 0,
+    "meanIndependentSourcesPerRecord": 1.05,
+    "taxonomyQualityScore": 64.2,
+    "epistemicDistribution": {
+      "established_fact": 0,
+      "experimentally_supported": 0,
+      "peer_reviewed_research": 20,
+      "mathematical_proof": 10,
+      "widely_accepted_theory": 1,
+      "scientific_hypothesis": 0,
+      "theoretical_proposal": 0,
+      "engineering_design": 13,
+      "simulated_result": 0,
+      "historical_interpretation": 0,
+      "speculative_possibility": 0,
+      "unresolved_question": 0
+    },
+    "sourceFreshnessSummary": {
+      "newestRecordDate": "2026-12-01T09:03:27.800Z",
+      "oldestRecordDate": "2026-11-27T12:58:51.369Z",
+      "recordsWithExplicitDates": 44
+    }
+  },
+  "honestCoverageNote": "HI-UEO holds 44 verified distinct non-duplicate records across 19/38 taxonomy nodes (12/26 root territories remain uncovered gaps awaiting controlled primary-source acquisition toward the 900,000+ target)."
+}

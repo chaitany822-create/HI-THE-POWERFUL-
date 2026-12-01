@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-20",
+  "codeName": "EDUCATION_HUMAN_LEARNING",
+  "title": "REGION 20 — Education and Human Learning",
+  "idPrefix": "REG20-",
+  "coupledLegacySystem": "HI-UKA",
+  "recordsCount": 0,
+  "entitiesCount": 0,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 2,
+  "updatedAt": "2026-12-01T09:03:27.842Z"
+}

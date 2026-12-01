@@ -1,0 +1,7 @@
+{
+  "layer": "HI-INTEROP",
+  "updatedAt": "2026-12-01T09:03:27.811Z",
+  "antiMergePolicy": "Strictly forbidden to merge HI-UEO and HI-UKA shards, taxonomies, or IDs.",
+  "totalBridges": 7,
+  "sharedFoundationsCount": 2
+}

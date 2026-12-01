@@ -1,0 +1,15 @@
+{
+  "modelName": "HI-Micro-Native",
+  "architecture": "Decoder-Only Transformer (Pre-Norm LayerNorm + Causal MHA + RoPE + GELU FFN + Weight-Tied LM Head)",
+  "presetId": "micro",
+  "vocabSize": 1536,
+  "dModel": 128,
+  "nLayers": 4,
+  "nHeads": 4,
+  "dFf": 384,
+  "maxSeqLen": 72,
+  "posEncoding": "rope",
+  "parameterCount": 858368,
+  "activeCheckpointId": "stage2-sft-awarpworm",
+  "updatedAt": "2026-11-28T08:45:07.484Z"
+}

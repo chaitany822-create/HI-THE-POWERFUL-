@@ -1,0 +1,31 @@
+{
+  "docId": "online_150528bf929a4f",
+  "title": "Cell (biology)",
+  "subjectDirectory": "COMPUTER_SCIENCE",
+  "sourceName": "HI Live Online Research (Wikipedia (en.wikipedia.org))",
+  "url": "https://en.wikipedia.org/wiki/Cell_(biology)",
+  "licence": "Reference attribution preserved (live online snapshot)",
+  "extractedTextPath": "HI/KNOWLEDGE_VAULT/COMPUTER_SCIENCE/EXTRACTED_TEXT/cell_biology_online_150528bf929a4.txt",
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "chunkId": "online_150528bf929a4f_c0",
+      "docId": "online_150528bf929a4f",
+      "chunkIndex": 0,
+      "totalChunks": 1,
+      "title": "Cell (biology)",
+      "subjectDir": "COMPUTER_SCIENCE",
+      "subject": "Compare prokaryotic and eukaryotic cell structures",
+      "sourceId": "hi_live_online_research",
+      "sourceName": "HI Live Online Research (Wikipedia (en.wikipedia.org))",
+      "author": "Wikipedia (en.wikipedia.org)",
+      "publicationDate": "2026-11-25",
+      "licence": "Reference attribution preserved (live online snapshot)",
+      "url": "https://en.wikipedia.org/wiki/Cell_(biology)",
+      "extractedTextPath": "HI/KNOWLEDGE_VAULT/COMPUTER_SCIENCE/EXTRACTED_TEXT/cell_biology_online_150528bf929a4.txt",
+      "headingHint": "Cell (biology)",
+      "wordCount": 90,
+      "text": "[Wikipedia (en.wikipedia.org) (2026-11-25)] Cell (biology): Cell (biology). Eukaryotic cells possess a membrane-bound nucleus, and prokaryotic cells lack a nucleus but have a nucleoid region. Prokaryotes are single-celled organisms. (URL: https://en.wikipedia.org/wiki/Cell_(biology)) [Wikipedia (en.wikipedia.org) (2026-11-25)] Eukaryotic chromosome structure: Eukaryotic chromosome structure. information. Compared to prokaryotic chromosomes, eukaryotic chromosomes are much larger in size and are linear chromosomes. Eukaryotic chromosomes are. (URL: https://en.wikipedia.org/wiki/Eukaryotic_chromosome_structure) [Wikipedia (en.wikipedia.org) (2026-11-25)] Eukaryotic ribosome: Eukaryotic ribosome. anticodon and mRNA, while the large subunit catalyzes peptide bond formation. Compared to their prokaryotic homologs, many of the eukaryotic ribosomal. (URL: https://en.wikipedia.org/wiki/Eukaryotic_ribosome)"
+    }
+  ]
+}

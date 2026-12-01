@@ -1,0 +1,35 @@
+[
+  {
+    "recordId": "REG18-LAW-BASIC-STRUCTURE-IN",
+    "shardBucket": "shard_b2",
+    "taxonomyNodeId": "reg18_n_18_1",
+    "exactName": "Constitutional Basic Structure Doctrine (Republic of India, 1973–Present)",
+    "normalizedNameKey": "constitutional basic structure doctrine republic of india 1973 present",
+    "contentHashSha256": "53f29b7908122be62bd8b6e653567628491d9da95872b62dc0abccb0dad97a35",
+    "informationType": "concept",
+    "knowledgeStatus": "established",
+    "subjects": [
+      "Law",
+      "Constitutional Governance",
+      "Political Science"
+    ],
+    "geoCountries": [
+      "india"
+    ],
+    "temporalEra": "contemporary",
+    "modalities": [
+      "text"
+    ],
+    "languages": [
+      "en"
+    ],
+    "independentSourceGroupsCount": 1,
+    "claimsCount": 1,
+    "mathematicalCount": 0,
+    "unresolvedQuestionsCount": 0,
+    "missingFieldsCount": 0,
+    "reviewRequired": false,
+    "safetyTier": "public_open",
+    "updatedAt": "2026-12-01T09:03:27.827Z"
+  }
+]

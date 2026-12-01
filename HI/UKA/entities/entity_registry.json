@@ -1,0 +1,1072 @@
+[
+  {
+    "entityId": "HI-UKA_ENT_g_del_first_and_second_incompleteness_theorems",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Gödel First and Second Incompleteness Theorems",
+    "aliases": [
+      "Limits of Formal Axiomatic Arithmetic"
+    ],
+    "recordIds": [
+      "UKA-MTH-GODEL-001"
+    ],
+    "taxonomyNodeIds": [
+      "uka_A_number_theory_logic"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.663Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_general_relativity_einstein_field_equations",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "General Relativity (Einstein Field Equations)",
+    "aliases": [
+      "Metric Theory of Gravitation"
+    ],
+    "recordIds": [
+      "UKA-PHY-GR-002"
+    ],
+    "taxonomyNodeIds": [
+      "uka_B_quantum_relativity"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.663Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_quantum_electrodynamics_qed",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Quantum Electrodynamics (QED)",
+    "aliases": [
+      "Relativistic U(1) Gauge Theory of Electromagnetism"
+    ],
+    "recordIds": [
+      "UKA-PHY-QED-003"
+    ],
+    "taxonomyNodeIds": [
+      "uka_B_quantum_relativity"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.664Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_oxygenic_photosynthesis_calvin-benson_cycle",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Oxygenic Photosynthesis & Calvin-Benson Cycle",
+    "aliases": [
+      "Light-Dependent Z-Scheme and Carbon Fixation"
+    ],
+    "recordIds": [
+      "UKA-BIO-PHOTO-004"
+    ],
+    "taxonomyNodeIds": [
+      "uka_D_cellular_metabolism"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.664Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_dna_double_helix_crispr-cas9_programmable_cleava",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "DNA Double Helix & CRISPR-Cas9 Programmable Cleavage",
+    "aliases": [
+      "Antiparallel Nucleic Acid Encoding & RNA-Guided Endonuclease"
+    ],
+    "recordIds": [
+      "UKA-GEN-CRISPR-005"
+    ],
+    "taxonomyNodeIds": [
+      "uka_G_genetics_molecular"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.665Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_atlantic_meridional_overturning_thermohaline_cir",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Atlantic Meridional Overturning & Thermohaline Circulation",
+    "aliases": [
+      "Global Density-Driven Ocean Conveyor"
+    ],
+    "recordIds": [
+      "UKA-OCE-THC-006"
+    ],
+    "taxonomyNodeIds": [
+      "uka_L_oceanography"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.666Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_indus_valley_harappan_urban_civilization",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Indus Valley (Harappan) Urban Civilization",
+    "aliases": [
+      "Mature Harappan Civilization (2600–1900 BCE)"
+    ],
+    "recordIds": [
+      "UKA-ARC-IVC-007"
+    ],
+    "taxonomyNodeIds": [
+      "uka_T_archaeology"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.667Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_market_equilibrium_marshallian_deadweight_loss",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Market Equilibrium & Marshallian Deadweight Loss",
+    "aliases": [
+      "Allocative Inefficiency Triangle",
+      "Harberger Welfare Loss"
+    ],
+    "recordIds": [
+      "UKA-ECO-DWL-008"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AF_economics"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.668Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_constitutional_separation_of_powers_checks_and_b",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Constitutional Separation of Powers & Checks and Balances",
+    "aliases": [
+      "Trias Politica Constitutional Doctrine"
+    ],
+    "recordIds": [
+      "UKA-LAW-SEPPOW-009"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AI_political_science"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.668Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_working_memory_capacity_cognitive_load_theory",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Working Memory Capacity & Cognitive Load Theory",
+    "aliases": [
+      "Sweller Intrinsic/Extraneous Load Framework"
+    ],
+    "recordIds": [
+      "UKA-COG-CLT-010"
+    ],
+    "taxonomyNodeIds": [
+      "uka_X_cognitive_science"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.669Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_physiological_homeostasis_endocrine_negative_fee",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Physiological Homeostasis & Endocrine Negative Feedback",
+    "aliases": [
+      "Claude Bernard Milieu Interieur & Cannon Homeostasis"
+    ],
+    "recordIds": [
+      "UKA-PHY-PHYSIOL-011"
+    ],
+    "taxonomyNodeIds": [
+      "uka_F_anatomy_physiology"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.669Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_reconciling_general_relativity_with_quantum_fiel",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Reconciling General Relativity with Quantum Field Theory (Quantum Gravity)",
+    "aliases": [
+      "UV-Complete Graviton Renormalization & Black Hole Information Paradox"
+    ],
+    "recordIds": [
+      "UKA-RES-QUANTUMGRAV-012"
+    ],
+    "taxonomyNodeIds": [
+      "uka_BB_unsolved_problems"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.670Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_photosynthesis_in_plants_c3_c4_cam_mechanisms",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Photosynthesis in Plants & C3/C4/CAM Mechanisms",
+    "aliases": [
+      "photosynthesis",
+      "chlorophyll",
+      "chloroplast",
+      "calvin"
+    ],
+    "recordIds": [
+      "UKA-B0F4B7D3D09E"
+    ],
+    "taxonomyNodeIds": [
+      "uka_C_chemistry"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.672Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_cellular_respiration_glycolysis_krebs_cycle_atp_",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Cellular Respiration: Glycolysis, Krebs Cycle & ATP Synthesis",
+    "aliases": [
+      "respiration",
+      "atp",
+      "mitochondria",
+      "glycolysis"
+    ],
+    "recordIds": [
+      "UKA-54F127C3EE32"
+    ],
+    "taxonomyNodeIds": [
+      "uka_C_chemistry"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.672Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_cell_structure_prokaryotic_vs_eukaryotic_organel",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Cell Structure: Prokaryotic vs Eukaryotic Organelles",
+    "aliases": [
+      "cell",
+      "organelle",
+      "nucleus",
+      "prokaryotic"
+    ],
+    "recordIds": [
+      "UKA-34839B2FD250"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AL_education"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.673Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_newton_s_laws_of_motion_classical_gravitation",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Newton's Laws of Motion & Classical Gravitation",
+    "aliases": [
+      "newton",
+      "motion",
+      "inertia",
+      "force"
+    ],
+    "recordIds": [
+      "UKA-C4EFCA8EA646"
+    ],
+    "taxonomyNodeIds": [
+      "uka_B_physics"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.674Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_laws_of_thermodynamics_heat_energy_entropy",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Laws of Thermodynamics, Heat, Energy & Entropy",
+    "aliases": [
+      "thermodynamics",
+      "entropy",
+      "heat",
+      "energy"
+    ],
+    "recordIds": [
+      "UKA-6CE491DB0977"
+    ],
+    "taxonomyNodeIds": [
+      "uka_B_physics"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.674Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_electricity_magnetism_faraday_electromagnetic_in",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Electricity, Magnetism & Faraday Electromagnetic Induction",
+    "aliases": [
+      "electricity",
+      "magnetism",
+      "electromagnetic",
+      "induction"
+    ],
+    "recordIds": [
+      "UKA-F15095D20212"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AZ_interdisciplinary"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.675Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_why_the_sky_is_blue_rayleigh_scattering_atmosphe",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Why the Sky Is Blue: Rayleigh Scattering & Atmospheric Optics",
+    "aliases": [
+      "sky",
+      "blue",
+      "rayleigh",
+      "scattering"
+    ],
+    "recordIds": [
+      "UKA-5EA2FF079757"
+    ],
+    "taxonomyNodeIds": [
+      "uka_C_chemistry"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.676Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_periodic_table_atomic_structure_chemical_bonding",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Periodic Table, Atomic Structure & Chemical Bonding",
+    "aliases": [
+      "chemistry",
+      "atom",
+      "periodic",
+      "table"
+    ],
+    "recordIds": [
+      "UKA-618A25BF7594"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AL_education"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.676Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_acids_bases_ph_scale_chemical_reactions",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Acids, Bases, pH Scale & Chemical Reactions",
+    "aliases": [
+      "acid",
+      "base",
+      "ph",
+      "salt"
+    ],
+    "recordIds": [
+      "UKA-31156F924599"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AL_education"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.677Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_dna_structure_semiconservative_replication_genet",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "DNA Structure, Semiconservative Replication & Genetics",
+    "aliases": [
+      "dna",
+      "gene",
+      "genetics",
+      "replication"
+    ],
+    "recordIds": [
+      "UKA-8E817F30287F"
+    ],
+    "taxonomyNodeIds": [
+      "uka_C_chemistry"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.677Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_evolution_by_natural_selection_heredity_biodiver",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Evolution by Natural Selection, Heredity & Biodiversity",
+    "aliases": [
+      "evolution",
+      "darwin",
+      "natural",
+      "selection"
+    ],
+    "recordIds": [
+      "UKA-97510FBC9DDB"
+    ],
+    "taxonomyNodeIds": [
+      "uka_D_biology"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.678Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_astronomy_solar_system_stars_black_holes",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Astronomy, Solar System, Stars & Black Holes",
+    "aliases": [
+      "astronomy",
+      "solar",
+      "system",
+      "moon",
+      "mercury"
+    ],
+    "recordIds": [
+      "UKA-A1212690D0C6"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AZ_interdisciplinary"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.678Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_ecosystems_carbon_water_cycles_environmental_sus",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Ecosystems, Carbon & Water Cycles & Environmental Sustainability",
+    "aliases": [
+      "ecosystem",
+      "environment",
+      "carbon",
+      "water"
+    ],
+    "recordIds": [
+      "UKA-CF7FE3B93B0D"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AL_education"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.679Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_number_systems_arithmetic_operations_primes_perc",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Number Systems, Arithmetic Operations, Primes & Percentages",
+    "aliases": [
+      "arithmetic",
+      "number",
+      "prime",
+      "percentage"
+    ],
+    "recordIds": [
+      "UKA-DD50772FA2F5"
+    ],
+    "taxonomyNodeIds": [
+      "uka_A_pure_applied_math"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.680Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_ancient_civilizations_indus_valley_mesopotamia_e",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Ancient Civilizations: Indus Valley, Mesopotamia, Egypt & Classical World",
+    "aliases": [
+      "ancient",
+      "civilization",
+      "indus",
+      "harappa"
+    ],
+    "recordIds": [
+      "UKA-0F596E4DDF45"
+    ],
+    "taxonomyNodeIds": [
+      "uka_S_history"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.683Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_french_revolution_1789_causes_events_constitutio",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "French Revolution (1789): Causes, Events & Constitutional Impact",
+    "aliases": [
+      "french",
+      "revolution",
+      "1789",
+      "bastille"
+    ],
+    "recordIds": [
+      "UKA-8E62EA4D1A58"
+    ],
+    "taxonomyNodeIds": [
+      "uka_S_history"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.684Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_industrial_revolution_modern_world_transformatio",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Industrial Revolution & Modern World Transformations (World Wars)",
+    "aliases": [
+      "industrial",
+      "revolution",
+      "steam",
+      "engine"
+    ],
+    "recordIds": [
+      "UKA-07A93C7F9E14"
+    ],
+    "taxonomyNodeIds": [
+      "uka_S_history"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.685Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_indian_independence_movement_modern_history_of_i",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Indian Independence Movement & Modern History of India",
+    "aliases": [
+      "india",
+      "independence",
+      "gandhi",
+      "1947"
+    ],
+    "recordIds": [
+      "UKA-F3D8B64839BF"
+    ],
+    "taxonomyNodeIds": [
+      "uka_S_history"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.686Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_plate_tectonics_earthquakes_volcanoes_mountain_b",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Plate Tectonics, Earthquakes, Volcanoes & Mountain Building",
+    "aliases": [
+      "plate",
+      "tectonics",
+      "earthquake",
+      "volcano"
+    ],
+    "recordIds": [
+      "UKA-6F70CEDC02BA"
+    ],
+    "taxonomyNodeIds": [
+      "uka_J_geography"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.687Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_earth_s_atmosphere_climate_zones_monsoons_greenh",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Earth's Atmosphere, Climate Zones, Monsoons & Greenhouse Effect",
+    "aliases": [
+      "atmosphere",
+      "climate",
+      "weather",
+      "monsoon"
+    ],
+    "recordIds": [
+      "UKA-C852596EEF18"
+    ],
+    "taxonomyNodeIds": [
+      "uka_J_geography"
+    ],
+    "updatedAt": "2026-11-28T08:38:20.645Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_demographics_geography_physical_features_of_indi",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Demographics, Geography & Physical Features of India",
+    "aliases": [
+      "india",
+      "population",
+      "demographics",
+      "geography"
+    ],
+    "recordIds": [
+      "UKA-9F449591A3D4"
+    ],
+    "taxonomyNodeIds": [
+      "uka_J_geography"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.687Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_economics_supply_demand_gdp_inflation_monetary_p",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Economics: Supply, Demand, GDP, Inflation & Monetary Policy",
+    "aliases": [
+      "economics",
+      "supply",
+      "demand",
+      "gdp",
+      "economy"
+    ],
+    "recordIds": [
+      "UKA-FFEA87F4B39E"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AF_economics"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.693Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_world_geography_constitutions_nobel_prizes_globa",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "World Geography, Constitutions, Nobel Prizes & Global Institutions",
+    "aliases": [
+      "continent",
+      "ocean",
+      "united",
+      "nations"
+    ],
+    "recordIds": [
+      "UKA-417F9709D271"
+    ],
+    "taxonomyNodeIds": [
+      "uka_D_biology"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.693Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_scientific_method",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Scientific method",
+    "aliases": [],
+    "recordIds": [
+      "UKA-4749948D78BD"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AZ_interdisciplinary"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.740Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_thermodynamics",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Thermodynamics",
+    "aliases": [],
+    "recordIds": [
+      "UKA-E70AB2302BB3"
+    ],
+    "taxonomyNodeIds": [
+      "uka_B_physics"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.743Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_chemical_reaction",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Chemical reaction",
+    "aliases": [],
+    "recordIds": [
+      "UKA-3BE851D20B61"
+    ],
+    "taxonomyNodeIds": [
+      "uka_C_chemistry"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.752Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_photosynthesis",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Photosynthesis",
+    "aliases": [],
+    "recordIds": [
+      "UKA-1EB433699373"
+    ],
+    "taxonomyNodeIds": [
+      "uka_D_biology"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.755Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_plate_tectonics",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Plate tectonics",
+    "aliases": [],
+    "recordIds": [
+      "UKA-937194F118A0"
+    ],
+    "taxonomyNodeIds": [
+      "uka_J_geography"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.760Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_political_science",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Political science",
+    "aliases": [],
+    "recordIds": [
+      "UKA-8189C7E20F9F"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AI_political_science"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.762Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_history_of_science",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "History of science",
+    "aliases": [],
+    "recordIds": [
+      "UKA-1822006126D8"
+    ],
+    "taxonomyNodeIds": [
+      "uka_S_history"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.767Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_constitutional_law",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Constitutional law",
+    "aliases": [],
+    "recordIds": [
+      "UKA-445849E996F9"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AJ_law_jurisprudence"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.774Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_macroeconomics",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Macroeconomics",
+    "aliases": [],
+    "recordIds": [
+      "UKA-5CA27EEF935A"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AF_economics"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.777Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_epistemology",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Epistemology",
+    "aliases": [],
+    "recordIds": [
+      "UKA-F0F935D1FC19"
+    ],
+    "taxonomyNodeIds": [
+      "uka_Y_philosophy"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.778Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_cognitive_psychology",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Cognitive psychology",
+    "aliases": [],
+    "recordIds": [
+      "UKA-21155B884324"
+    ],
+    "taxonomyNodeIds": [
+      "uka_W_psychology"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.779Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_agronomy",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Agronomy",
+    "aliases": [],
+    "recordIds": [
+      "UKA-7431E2690FA8"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AZ_interdisciplinary"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.780Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_linguistics",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Linguistics",
+    "aliases": [],
+    "recordIds": [
+      "UKA-56288C429957"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AZ_interdisciplinary"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.781Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_semiconductor",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Semiconductor",
+    "aliases": [],
+    "recordIds": [
+      "UKA-B97F61371AB0"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AZ_interdisciplinary"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.782Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_climate_change",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Climate change",
+    "aliases": [],
+    "recordIds": [
+      "UKA-FEC9B78F0FC9"
+    ],
+    "taxonomyNodeIds": [
+      "uka_O_environmental_science"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.786Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_history_of_art",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "History of art",
+    "aliases": [],
+    "recordIds": [
+      "UKA-1A8FD8DECA9B"
+    ],
+    "taxonomyNodeIds": [
+      "uka_S_history"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.790Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_library_and_information_science",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Library and information science",
+    "aliases": [],
+    "recordIds": [
+      "UKA-9D90DA1D7946"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AZ_interdisciplinary"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.791Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_world_bank_open_macroeconomics_indicators_india_",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "World Bank Open Macroeconomics Indicators (India Population)",
+    "aliases": [],
+    "recordIds": [
+      "UKA-A5587230295A"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AF_economics"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.792Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_nasa_jwst_planetary_science_archive_feed",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "NASA JWST & Planetary Science Archive Feed",
+    "aliases": [],
+    "recordIds": [
+      "UKA-C3F2D8437648"
+    ],
+    "taxonomyNodeIds": [
+      "uka_M_astronomy_astrophysics"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.793Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_who_global_health_observatory_indicators_open_od",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "WHO Global Health Observatory Indicators (Open OData)",
+    "aliases": [],
+    "recordIds": [
+      "UKA-6AD640AF8BBD"
+    ],
+    "taxonomyNodeIds": [
+      "uka_E_medicine_health"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.794Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_sovereign_capitals_reference_new_delhi_capital_o",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Sovereign Capitals Reference: New Delhi (Capital of India) & Major World Capitals",
+    "aliases": [
+      "capital",
+      "india",
+      "new delhi",
+      "delhi"
+    ],
+    "recordIds": [
+      "UKA-DAA5CCE2547F"
+    ],
+    "taxonomyNodeIds": [
+      "uka_J_geography"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.688Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_the_constitution_of_india_sovereign_governance_r",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "The Constitution of India: Sovereign Governance, Rights, Duties, and Basic Structure",
+    "aliases": [
+      "The Constitution of India",
+      "Constituent Assembly & Drafting",
+      "The Preamble"
+    ],
+    "recordIds": [
+      "UKA-544BD8B5BF16"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AI_political_science"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.795Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_complete_sovereign_directory_of_india_all_28_sta",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Complete Sovereign Directory of India: All 28 States and 8 Union Territories",
+    "aliases": [
+      "Republic of India: Comprehensive Directory",
+      "All 28 States of India",
+      "All 8 Union Territories of India"
+    ],
+    "recordIds": [
+      "UKA-25FEF61A8E84"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AI_political_science"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.797Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_chronological_history_of_india_from_indus_valley",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Chronological History of India: From Indus Valley to Modern Republic",
+    "aliases": [
+      "Chronological History of India",
+      "Indus Valley (Harappan) Civilization",
+      "Vedic Period"
+    ],
+    "recordIds": [
+      "UKA-458BB7885F02"
+    ],
+    "taxonomyNodeIds": [
+      "uka_S_history"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.798Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_ice_density_anomaly_osmosis_hemoglobin_enzymes_b",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Ice Density Anomaly, Osmosis, Hemoglobin, Enzymes & Biological Transport",
+    "aliases": [
+      "ice",
+      "floats",
+      "density",
+      "0.92"
+    ],
+    "recordIds": [
+      "UKA-5AC0FA80CA38"
+    ],
+    "taxonomyNodeIds": [
+      "uka_C_chemistry"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.694Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_hooke_s_law_doppler_effect_bernoulli_s_principle",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Hooke's Law, Doppler Effect, Bernoulli's Principle, Kepler's Laws & Heisenberg Uncertainty",
+    "aliases": [
+      "hooke",
+      "spring",
+      "f = -kx",
+      "doppler"
+    ],
+    "recordIds": [
+      "UKA-FF68326DDFFC"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AZ_interdisciplinary"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.695Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_haber-bosch_ammonia_synthesis_crispr-cas9_gene_e",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Haber-Bosch Ammonia Synthesis, CRISPR-Cas9 Gene Editing & RNA Transcription",
+    "aliases": [
+      "haber",
+      "haber-bosch",
+      "ammonia",
+      "nitrogen"
+    ],
+    "recordIds": [
+      "UKA-61BF89B35642"
+    ],
+    "taxonomyNodeIds": [
+      "uka_D_biology"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.695Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_constitution_of_india_basic_structure_doctrine_p",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Constitution of India, Basic Structure Doctrine, Parliament (Lok Sabha & Rajya Sabha) & Currency",
+    "aliases": [
+      "constitution of india",
+      "basic structure",
+      "doctrine",
+      "kesavananda"
+    ],
+    "recordIds": [
+      "UKA-39501E29E3FA"
+    ],
+    "taxonomyNodeIds": [
+      "uka_S_history"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.697Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_india_heritage_maurya_empire_ashoka_chola_dynast",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "India Heritage: Maurya Empire (Ashoka), Chola Dynasty, Aryabhata, Green Revolution & ISRO Chandrayaan-3",
+    "aliases": [
+      "maurya",
+      "ashoka",
+      "kalinga",
+      "dhamma"
+    ],
+    "recordIds": [
+      "UKA-123FDF7230E5"
+    ],
+    "taxonomyNodeIds": [
+      "uka_S_history"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.698Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_simple_vs_compound_interest_inflation_vs_deflati",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Simple vs Compound Interest, Inflation vs Deflation, Fiscal vs Monetary Policy & Global Currencies",
+    "aliases": [
+      "compound interest",
+      "simple interest",
+      "principal",
+      "exponential"
+    ],
+    "recordIds": [
+      "UKA-AF26A5D62CD6"
+    ],
+    "taxonomyNodeIds": [
+      "uka_AF_economics"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.698Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_core_comparative_distinctions_across_science_com",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Core Comparative Distinctions across Science, Computing & Geography",
+    "aliases": [
+      "weather",
+      "climate",
+      "speed",
+      "velocity"
+    ],
+    "recordIds": [
+      "UKA-B4AC1DADF3F4"
+    ],
+    "taxonomyNodeIds": [
+      "uka_D_biology"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.699Z"
+  },
+  {
+    "entityId": "HI-UKA_ENT_frontier_science_open_problems_indian_pramana_ep",
+    "repositoryId": "HI-UKA",
+    "canonicalName": "Frontier Science Open Problems, Indian Pramana Epistemology, Telescope History & HI Architecture",
+    "aliases": [
+      "pramana",
+      "epistemology",
+      "sanskrit",
+      "dark matter"
+    ],
+    "recordIds": [
+      "UKA-F9367CC91C2D"
+    ],
+    "taxonomyNodeIds": [
+      "uka_D_biology"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.700Z"
+  }
+]

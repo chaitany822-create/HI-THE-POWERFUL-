@@ -1,0 +1,42 @@
+[
+  {
+    "nodeId": "reg22_n_22_1",
+    "regionId": "HI-REG-22",
+    "code": "22.1",
+    "name": "Industrial Revolutions, Historical Machines & Metrology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Steam thermodynamics, printing, precision machine tools, semiconductors.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.195Z"
+  },
+  {
+    "nodeId": "reg22_n_22_2",
+    "regionId": "HI-REG-22",
+    "code": "22.2",
+    "name": "Documented Technological Failures & Root-Cause Archives",
+    "parentId": null,
+    "depth": 0,
+    "description": "Tacoma Narrows aeroelasticity, Ariane 5 overflow, thermal runaway studies.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.195Z"
+  }
+]

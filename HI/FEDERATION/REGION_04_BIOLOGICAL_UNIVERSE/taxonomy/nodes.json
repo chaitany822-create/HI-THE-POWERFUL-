@@ -1,0 +1,82 @@
+[
+  {
+    "nodeId": "reg04_n_4_1",
+    "regionId": "HI-REG-04",
+    "code": "4.1",
+    "name": "Molecular Biology, Genetics, Genomics & Proteomics",
+    "parentId": null,
+    "depth": 0,
+    "description": "Central dogma, transcription regulation, epigenetics, CRISPR, protein folding.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.178Z"
+  },
+  {
+    "nodeId": "reg04_n_4_2",
+    "regionId": "HI-REG-04",
+    "code": "4.2",
+    "name": "Cellular Bioenergetics, Physiology & Developmental Biology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Organelles, photosynthesis, signaling cascades, morphogenesis.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.178Z"
+  },
+  {
+    "nodeId": "reg04_n_4_3",
+    "regionId": "HI-REG-04",
+    "code": "4.3",
+    "name": "Evolutionary Biology, Microbiology, Botany & Zoology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Phylogenetics, natural selection, horizontal gene transfer, organismal diversity.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.178Z"
+  },
+  {
+    "nodeId": "reg04_n_4_4",
+    "regionId": "HI-REG-04",
+    "code": "4.4",
+    "name": "Systems Biology, Bioinformatics & Synthetic Biology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Metabolic flux networks, sequence alignment, engineered genetic circuits.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.178Z"
+  }
+]

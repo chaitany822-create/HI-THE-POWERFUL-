@@ -1,0 +1,41 @@
+[
+  {
+    "foundationId": "SF_LINEAR_MULTILINEAR_CALCULUS",
+    "title": "Linear & Multilinear Mathematical Foundations Across Engineering and Natural Science",
+    "sharedVocabularyTerms": [
+      "Tensor",
+      "Matrix",
+      "Eigenvalue",
+      "SVD",
+      "Jacobian"
+    ],
+    "ueoAnchorRecordIds": [
+      "UEO-MAT-TENSOR-001",
+      "UEO-MAT-MATRIX-002",
+      "UEO-OP-SVD-006"
+    ],
+    "ukaAnchorRecordIds": [
+      "UKA-PHY-GR-002",
+      "UKA-PHY-QED-003"
+    ],
+    "description": "Connects engineering structural representations in HI-UEO with fundamental relativistic and quantum theories in HI-UKA."
+  },
+  {
+    "foundationId": "SF_FEEDBACK_CYBERNETICS_HOMEOSTASIS",
+    "title": "Feedback Regulation Across Engineered Systems & Biological Organisms",
+    "sharedVocabularyTerms": [
+      "Negative Feedback",
+      "Gain",
+      "Stability",
+      "Disturbance Rejection"
+    ],
+    "ueoAnchorRecordIds": [
+      "UEO-CTL-PID-008",
+      "UEO-CTL-KALMAN-009"
+    ],
+    "ukaAnchorRecordIds": [
+      "UKA-PHY-PHYSIOL-011"
+    ],
+    "description": "Bridges control engineering mechanisms in HI-UEO with physiological regulation in HI-UKA."
+  }
+]

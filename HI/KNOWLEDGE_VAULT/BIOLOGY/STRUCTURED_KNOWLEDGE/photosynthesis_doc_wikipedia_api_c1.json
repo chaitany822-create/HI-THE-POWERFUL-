@@ -1,0 +1,42 @@
+{
+  "docId": "doc_wikipedia_api_c1629baa8a",
+  "title": "Photosynthesis",
+  "subjectDirectory": "BIOLOGY",
+  "subject": "BIOLOGY",
+  "language": "en",
+  "wordCount": 7359,
+  "headings": [],
+  "definitions": [
+    "The term photosynthesis usually refers to oxygenic photosynthesis, a process that releases oxygen as a byproduct of water splitting.",
+    "Most photosynthetic organisms are photoautotrophs, which means that they are able to synthesize food directly from carbon dioxide and water using energy from light.",
+    "In general outline, photosynthesis is the opposite of cellular respiration: while photosynthesis is a process of reduction of carbon dioxide to carbohydrates, cellular respiration is the oxidation of carbohydrates or other nutrients to carbon dioxide.",
+    "The fixation or reduction of carbon dioxide is a process in which carbon dioxide combines with a five-carbon sugar, ribulose 1,5-bisphosphate, to yield two molecules of a three-carbon compound, glycerate 3-phosphate, also known as 3-phosphoglycerate."
+  ],
+  "equations": [
+    "CO2carbondioxide + 2H2Aelectron donor + photonslight energy → [CH2O]carbohydrate + 2Aoxidizedelectrondonor + H2Owater",
+    "CO2carbondioxide + 2H2Owater + photonslight energy → [CH2O]carbohydrate + O2oxygen + H2Owater",
+    "CO2carbondioxide + H2O water + photonslight energy → [CH2O]carbohydrate + O2 oxygen",
+    "=== Z scheme ===",
+    "=== Water photolysis ===",
+    "== Light-independent reactions == === Calvin cycle ===",
+    "=== Carbon concentrating mechanisms === ==== On land ====",
+    "==== In water ====",
+    "=== Symbiosis and the origin of chloroplasts ===",
+    "=== Photosynthetic eukaryotic lineages ===",
+    "=== Photosynthetic prokaryotic lineages ===",
+    "Chloroflexota (green non-sulfur bacteria) Type II Gemmatimonadota Type II Eremiobacterota Type II === Cyanobacteria and the evolution of photosynthesis ===",
+    "== Experimental history == === Discovery ===",
+    "=== Refinements ===",
+    "=== Development of the concept ===",
+    "=== Carbon dioxide levels and photorespiration ===",
+    "2 glycolate + ATP → 3-phosphoglycerate + carbon dioxide + ADP + NH3",
+    "== See also == == Notes == == References == == Further reading == === Books === === Papers === == External links =="
+  ],
+  "tables": [],
+  "codeBlocks": [],
+  "examples": [
+    "For example, in green plants, the action spectrum resembles the absorption spectrum for chlorophylls and carotenoids with absorption peaks in violet-blue and red light.",
+    "For example, the light reaction creates ATP and NADPH energy molecules, which C3 plants can use for carbon fixation or photorespiration."
+  ],
+  "references": []
+}

@@ -1,0 +1,41 @@
+{
+  "docId": "doc_wikipedia_api_fe3097a9fc",
+  "title": "Thermodynamics",
+  "subjectDirectory": "PHYSICS",
+  "subject": "PHYSICS",
+  "language": "en",
+  "wordCount": 4750,
+  "headings": [],
+  "definitions": [
+    "Thermodynamics is a branch of physics that deals with heat, work, and temperature, and their relation to energy, entropy, and the physical properties of matter and radiation.",
+    "By a surface-level analysis, the word consists of two parts that can be traced back to Ancient Greek.",
+    "=== Chemical thermodynamics === Chemical thermodynamics is the study of the interrelation of energy with chemical reactions or with a physical change of state within the confines of the laws of thermodynamics.",
+    "=== Equilibrium thermodynamics === Equilibrium thermodynamics is the study of transfers of matter and energy in systems or bodies that, by agencies in their surroundings, can be driven from one state of thermodynamic equilibrium to another.",
+    "=== Non-equilibrium thermodynamics === Non-equilibrium thermodynamics is a branch of thermodynamics that deals with systems that are not in thermodynamic equilibrium.",
+    "The second law refers to a system of matter and radiation, initially with inhomogeneities in temperature, pressure, chemical potential, and other intensive properties, that are due to internal 'constraints', or impermeable rigid walls, within it, or to externally imposed forces.",
+    "== Axiomatic thermodynamics == Axiomatic thermodynamics is a mathematical discipline that aims to describe thermodynamics in terms of rigorous axioms, for example by finding a mathematically rigorous way to express the familiar laws of thermodynamics."
+  ],
+  "equations": [
+    "=== Classical thermodynamics ===",
+    "=== Statistical mechanics ===",
+    "=== Chemical thermodynamics ===",
+    "=== Equilibrium thermodynamics ===",
+    "=== Non-equilibrium thermodynamics ===",
+    "=== Zeroth law ===",
+    "=== First law ===",
+    "=== Second law ===",
+    "=== Third law ===",
+    "== Applied fields == == See also == Thermodynamic process path Carnot engine (intuitive explanation) === Lists and timelines ===",
+    "List of thermodynamic properties Table of thermodynamic equations Timeline of thermodynamics Thermodynamic equations == Notes ==",
+    "== References == == Further reading =="
+  ],
+  "tables": [],
+  "codeBlocks": [],
+  "examples": [
+    "For example, in an engine, a fixed boundary means the piston is locked at its position, within which a constant volume process might occur.",
+    "For example, the zeroth law states that if two bodies are in thermal equilibrium with a third body, they are also in thermal equilibrium with each other.",
+    "For example, a pressure reservoir is a system at a particular pressure, which imposes that pressure upon the system to which it is mechanically connected.",
+    "For example, the Helmholtz and Gibbs energies are the energies available in a system to do useful work when the temperature and volume or the pressure and temperature are fixed, respectively."
+  ],
+  "references": []
+}

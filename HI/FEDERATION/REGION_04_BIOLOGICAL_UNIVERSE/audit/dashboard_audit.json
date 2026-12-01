@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-11-23T11:04:23.442Z",
+  "regionId": "HI-REG-04",
+  "title": "REGION 04 — Biological Universe",
+  "storageRoot": "HI/FEDERATION/REGION_04_BIOLOGICAL_UNIVERSE",
+  "coupledLegacySystem": "HI-UKA",
+  "taxonomyStats": {
+    "totalNodes": 4,
+    "maxDepth": 0,
+    "populatedNodesCount": 0,
+    "uncoveredBranchesCount": 4,
+    "uncoveredBranchLabels": [
+      "4.1: Molecular Biology, Genetics, Genomics & Proteomics",
+      "4.2: Cellular Bioenergetics, Physiology & Developmental Biology",
+      "4.3: Evolutionary Biology, Microbiology, Botany & Zoology",
+      "4.4: Systems Biology, Bioinformatics & Synthetic Biology"
+    ]
+  },
+  "recordCountsByType": {
+    "uniqueConcepts": 0,
+    "uniqueEntities": 0,
+    "structures": 0,
+    "mechanisms": 0,
+    "algorithms": 0,
+    "theories": 0,
+    "equations": 0,
+    "mathematicalProofs": 0,
+    "scientificObservations": 0,
+    "experimentalRecords": 0,
+    "publications": 0,
+    "evidenceSupportedClaims": 0,
+    "relationships": 0,
+    "unresolvedQuestions": 0
+  },
+  "verificationAndQuality": {
+    "verifiedRecords": 0,
+    "recordsRequiringReview": 0,
+    "disputedRecords": 0,
+    "duplicateCandidatesBlocked": 0,
+    "missingFieldsCount": 0,
+    "safetyBlockedCount": 0,
+    "meanIndependentSourceGroups": 0,
+    "knowledgeStatusDistribution": {
+      "established": 0,
+      "strongly_supported": 0,
+      "provisional": 0,
+      "disputed": 0,
+      "hypothetical": 0,
+      "refuted": 0,
+      "obsolete": 0,
+      "unresolved": 0,
+      "unknown": 0
+    }
+  },
+  "honestAssessmentNote": "HI-REG-04 holds 0 canonical record(s) across 0/4 taxonomy nodes (4/4 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+}

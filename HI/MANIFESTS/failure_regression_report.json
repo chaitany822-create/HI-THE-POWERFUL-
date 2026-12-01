@@ -1,0 +1,498 @@
+{
+  "executedAt": "2026-11-24T17:40:00.042Z",
+  "strictZeroPartialCredit": true,
+  "totalTests": 42,
+  "passed": 42,
+  "failed": 0,
+  "passRatePct": 100,
+  "geminiAskAiIsolationVerified": true,
+  "neuralPlasticitySnapshot": {
+    "totalNodes": 22,
+    "totalEdges": 27,
+    "totalPlasticityUpdates": 138,
+    "topWeights": [
+      {
+        "edge": "cue_linear_algebra -> eng_math_symbolic",
+        "weight": 0.98926,
+        "updates": 33
+      },
+      {
+        "edge": "cue_algebra_calc -> eng_math_symbolic",
+        "weight": 0.98648,
+        "updates": 33
+      },
+      {
+        "edge": "cue_statistics -> eng_math_symbolic",
+        "weight": 0.98363,
+        "updates": 33
+      },
+      {
+        "edge": "cue_logic -> eng_logic_causal",
+        "weight": 0.97958,
+        "updates": 17
+      },
+      {
+        "edge": "cue_sequence_pattern -> eng_pattern_inducer",
+        "weight": 0.9754,
+        "updates": 5
+      },
+      {
+        "edge": "cue_physics -> eng_science_physics",
+        "weight": 0.96481,
+        "updates": 9
+      },
+      {
+        "edge": "cue_causal -> eng_logic_causal",
+        "weight": 0.95595,
+        "updates": 8
+      },
+      {
+        "edge": "cue_multilingual -> eng_multilingual_lex",
+        "weight": 0.95,
+        "updates": 0
+      },
+      {
+        "edge": "cue_frontier -> eng_federated_kb",
+        "weight": 0.95,
+        "updates": 0
+      },
+      {
+        "edge": "cue_linear_algebra -> hub_spectral_decomposition",
+        "weight": 0.92,
+        "updates": 0
+      },
+      {
+        "edge": "cue_biology -> eng_federated_kb",
+        "weight": 0.92,
+        "updates": 0
+      },
+      {
+        "edge": "cue_frontier -> hub_epistemic_limits",
+        "weight": 0.92,
+        "updates": 0
+      }
+    ]
+  },
+  "results": [
+    {
+      "testId": "REG_01_ASK_GREETING_COHERENCE",
+      "subsystem": "Ask AI Conversational Routing & Anti-Gibberish Gate",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 630,
+      "originalFailureObserved": "Baseline \"Hello HI\" returned BPE token soup (\"s/ [)//-.s-i/i...\") from 858k weights.",
+      "rootCauseFixApplied": "Direct conversational greeting/small-talk handler + assessTextCoherence() gate in askAiService.ts.",
+      "outputSample": "Hello! I am **HI (Human-Inspired Intelligence)**, operating independently on local neuro-symbolic engines (HI-Micro-Native (stage-vault-pretrain), 858,368 param"
+    },
+    {
+      "testId": "REG_02_ASK_QUADRATIC_SOLVER",
+      "subsystem": "Symbolic Algebra & Equation Solving",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 31,
+      "originalFailureObserved": "Baseline \"Solve the quadratic equation 2x^2 - 7x + 3 = 0\" emitted raw BPE gibberish.",
+      "rootCauseFixApplied": "Wired hiMathEngine.dispatchMathQuery() with flexible quadratic regex into askAiService.ts.",
+      "outputSample": "**Result [EXACT]:** x₁ = 3, x₂ = 0.5\n\n1. Δ = b² - 4ac = 25\n2. x = (-b ± √Δ) / (2a) = (7 ± 5) / 4"
+    },
+    {
+      "testId": "REG_03_ASK_MATRIX_DETERMINANT_INVERSE",
+      "subsystem": "Linear Algebra (Matrix Determinant, Inverse, Trace)",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 17,
+      "originalFailureObserved": "Baseline matrix determinant prompt matched unrelated Vault doc \"Calculus\".",
+      "rootCauseFixApplied": "Added matrix-literal parser in hiMathEngine.dispatchMathQuery + Vault coverage floor.",
+      "outputSample": "**Result [NUMERICAL_ESTIMATE]:** det(A) = 10, tr(A) = 10, A⁻¹ = [[0.6, -0.7], [-0.2, 0.4]]\n\n1. Row-reduced [A | I] -> [I | A⁻¹] via partial pivoting Gauss-Jordan -> A⁻¹ = [[0.6, -0"
+    },
+    {
+      "testId": "REG_04_ASK_PHYSICS_NEWTON_FORCE",
+      "subsystem": "Physics Quantitative Computation (SI Units)",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 318,
+      "originalFailureObserved": "Baseline F=ma with 12 kg and 4 m/s^2 returned unrelated fallback instead of 48 N.",
+      "rootCauseFixApplied": "Added newton_second_law + computePhysicsFromQuery() in hiScienceEngine.ts & Ask AI.",
+      "outputSample": "**Computational Physics Result [COMPUTATIONAL RESULT]:** Newton's Second Law (F = m · a)\n\n**Computed Value(s):** `forceNewtons = 48, massKg = 12, accelerationMs2 = 4`\n\n**Steps:**\n1"
+    },
+    {
+      "testId": "REG_05_SCIENCE_KE_PARAM_ALIAS_BUG",
+      "subsystem": "Science Engine Parameter Mapping",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 1,
+      "originalFailureObserved": "computePhysicalFormula(\"kinetic_energy\", { massKg: 10, velocityMs: 5 }) silently defaulted to m=1, v=1 -> 0.5 J.",
+      "rootCauseFixApplied": "Unified massKg/m/mass and velocityMs/v/velocity aliases + validation throws in hiScienceEngine.ts.",
+      "outputSample": "KE(10kg, 5m/s) = 125 J"
+    },
+    {
+      "testId": "REG_06_MATH_DISPATCH_DESCRIPTIVE_STATS",
+      "subsystem": "Math Dispatch & Descriptive Statistics",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 1,
+      "originalFailureObserved": "dispatchMathQuery(\"mean of 10, 20, 30, 40, 50\") returned undefined.",
+      "rootCauseFixApplied": "Added descriptive stats numeric list extractor in hiMathEngine.dispatchMathQuery().",
+      "outputSample": "n=5, mean=30.0000, median=30, sample_sd=15.8114"
+    },
+    {
+      "testId": "REG_07_TENSOR_ND_EINSUM_KRONECKER",
+      "subsystem": "N-D Tensor & Einsum Engine",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 1,
+      "originalFailureObserved": "aieCore.ts lacked N-D outer, kronecker, Frobenius norm, permute, and einsum contraction.",
+      "rootCauseFixApplied": "Implemented general einsum(), outer(), kronecker(), hadamard(), permute(), frobeniusNorm() in aieCore.ts.",
+      "outputSample": "einsum=[[58,64],[139,154]], trace=13, kron4x4=4x4"
+    },
+    {
+      "testId": "REG_08_NLP_NEGATION_SENTIMENT",
+      "subsystem": "NLP Sentiment & Negation Scope",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 1,
+      "originalFailureObserved": "\"The model is not good and shows no accuracy.\" scored positive (+1).",
+      "rootCauseFixApplied": "Expanded sentiment lexicons + 3-token negation inversion window in nlpEngine.ts.",
+      "outputSample": "label=negative, score=-1"
+    },
+    {
+      "testId": "REG_09_NER_OPEN_SPAN_EXTRACTION",
+      "subsystem": "Named Entity Recognition",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 1,
+      "originalFailureObserved": "Missed Person (Albert Einstein), Org (CERN), and Concept (General Relativity) when absent from static graph.",
+      "rootCauseFixApplied": "Added lexical Person/Organization/Event/Place/Concept classification in ner.ts.",
+      "outputSample": "General Relativity:ScientificConcept, Albert Einstein:Person, India:Topic, CERN:Organization"
+    },
+    {
+      "testId": "REG_10_ASK_FEDERATION_SVD_AND_CHEMISTRY",
+      "subsystem": "27-Region Federation Hybrid Retrieval",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 996,
+      "originalFailureObserved": "Ask AI ignored globalTrillionFederation -> SVD gave gibberish, Eyring TST matched generic salt text.",
+      "rootCauseFixApplied": "Integrated globalTrillionFederation.searchFederation() + HI-UEO/UKA into askAiService.ts.",
+      "outputSample": "SVD=\"**Singular Value Decomposition (SVD) — Formal Framework** [VERIFIED FACT]\n\n\" | Eyring=\"**Transition State Theory (Eyring-Evans-Polanyi Equation)** [STRONGLY SUPPO\""
+    },
+    {
+      "testId": "REG_11_ASK_FRONTIER_HONESTY_P_VS_NP",
+      "subsystem": "Epistemic Honesty & Unsolved Frontier Isolation",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 373,
+      "originalFailureObserved": "Baseline \"Is P vs NP solved?\" matched unrelated Artificial Intelligence snippet or hallucinated.",
+      "rootCauseFixApplied": "Region 27 unresolved tagging surfaced explicitly + Vault false-positive filter.",
+      "outputSample": "**P versus NP Computational Complexity Separation Problem** [OPEN / UNSOLVED FRONTIER]\n\nUnresolved fundamental open problem in theoretical computer science asking whether every dec"
+    },
+    {
+      "testId": "REG_12_ASK_DEDUCTIVE_SYLLOGISM_LOGIC",
+      "subsystem": "Deductive Syllogistic & Propositional Logic",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 598,
+      "originalFailureObserved": "Baseline syllogism \"All mammals are vertebrates. All whales are mammals...\" emitted BPE gibberish.",
+      "rootCauseFixApplied": "Implemented solveDeductiveLogic() transitive syllogism prover in hiReasoningSolvers.ts.",
+      "outputSample": "AAA-1=\"**Valid Conclusion — Yes.** By transitive universal syllogism (**Barbara / AAA-1\" | Converse=\"**Cannot Conclude — Logically Invalid.** Affirming converse inclusion (`a ⊆ b`) \""
+    },
+    {
+      "testId": "REG_13_ASK_CAUSAL_COUNTERFACTUAL",
+      "subsystem": "Causal & Counterfactual Physical Reasoning",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 306,
+      "originalFailureObserved": "Baseline gravity disappearance counterfactual risked ungrounded generation.",
+      "rootCauseFixApplied": "Implemented analyzeCausalCounterfactual() with WORKING ASSUMPTION physics derivation.",
+      "outputSample": "**Counterfactual Scenario Analysis [WORKING ASSUMPTION]:** Hypothetical instantaneous cessation of gravitational attraction ($G \\to 0$ or gravitational binding removed).\n"
+    },
+    {
+      "testId": "REG_14_ASK_INDUCTIVE_SEQUENCE_PATTERN",
+      "subsystem": "Universal Neural Pattern Generalization (Unseen Sequences)",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 291,
+      "originalFailureObserved": "Sequence induction questions had no finite-difference solver.",
+      "rootCauseFixApplied": "Added finite-difference Δ^k & recurrence solver in hiNeuralPatternMaster.ts.",
+      "outputSample": "**Inductive Pattern Discovered (Quadratic polynomial (Δ² constant): Δ^2 = 2):**\n\n**Next 3 Generalized Terms:** `42, 56, 72`\n\n**Input Sequence:** `[2, 6, 12, 20, 30]` | **"
+    },
+    {
+      "testId": "REG_15_ASK_MULTILINGUAL_HI_AND_TRANSLATION",
+      "subsystem": "Multilingual Understanding & Offline Ask AI Translation",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 704,
+      "originalFailureObserved": "Spanish/Hindi queries emitted BPE gibberish; failed Devanagari/lexicon lookup.",
+      "rootCauseFixApplied": "Unicode search tokenization + offline translateOfflineIndependent() + Federation Region 15.",
+      "outputSample": "HI=\"**Pramana (Epistemic Means of Valid Knowledge across Sanskrit, Hindi & Guja\" | ES=\"**Spanish Translation of \"Good morning\":** Buenos días.\""
+    },
+    {
+      "testId": "REG_16_CONTEXT_FOLLOWUP_MEMORY_CONTINUITY",
+      "subsystem": "Multi-Turn Memory & Pronoun Follow-up Resolution",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 651,
+      "originalFailureObserved": "Follow-up \"Give me its main properties in detail\" forgot SVD topic and matched AI doc.",
+      "rootCauseFixApplied": "Lowercase/technical topic extraction + pronoun priority replacement in contextManager.ts.",
+      "outputSample": "**Singular Value Decomposition (SVD) — Formal Framework** [VERIFIED FACT]\n\nEvery m-by-n matrix A factors as A = U Sigma V^T where U in R^{m x m} and V in R^{n x n} are or"
+    },
+    {
+      "testId": "REG_17_EXACT_INSTRUCTION_CONSTRAINT_FOLLOWING",
+      "subsystem": "Deterministic Instruction & Constraint Adherence",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 8,
+      "originalFailureObserved": "Baseline \"Output ONLY BLUE\" emitted BPE gibberish.",
+      "rootCauseFixApplied": "Added solveExactInstructionConstraint() pre-generation guard in hiReasoningSolvers.ts.",
+      "outputSample": "\"BLUE\""
+    },
+    {
+      "testId": "REG_18_UNKNOWN_TOPIC_HONEST_ABSTENTION",
+      "subsystem": "Error Detection, Coherence Gate & Honest Abstention",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 831,
+      "originalFailureObserved": "Unknown topics risked low-overlap false Vault matches or raw neural noise.",
+      "rootCauseFixApplied": "Vault minimum coverage threshold + assessTextCoherence -> [INSUFFICIENT EVIDENCE].",
+      "outputSample": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"Explain Zlorpium-774 hyperlattice superconductivity.\"**.\n\nBecause HI runs an independent 858,368-parameter "
+    },
+    {
+      "testId": "REG_19_EPISTEMIC_NLI_NUMERIC_CONTRADICTION",
+      "subsystem": "Epistemic Verifier NLI & Unit Audit",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 2,
+      "originalFailureObserved": "Prior diagnostic referenced non-existent export name; verifying real globalHIEpistemicVerifier.verifyPair.",
+      "rootCauseFixApplied": "Audited export globalHIEpistemicVerifier.verifyPair() with numeric contradiction safety guard.",
+      "outputSample": "label=contradicted, tag=UNCERTAIN INFORMATION, conflicts=1"
+    },
+    {
+      "testId": "REG_20_STREAMING_INTEGRITY_AND_GEMINI_ISOLATION",
+      "subsystem": "SSE Streaming Integrity & Permanent Ask AI Gemini Isolation",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 101,
+      "originalFailureObserved": "Continuous backend verification of stream completeness and zero Gemini SDK participation in Ask AI.",
+      "rootCauseFixApplied": "streamAskAIResponse word-aware chunking + forced askAiNativeOnly=true + source code Gemini isolation.",
+      "outputSample": "chunks=10, provider=hi_native_llm, geminiInAskAi=false"
+    },
+    {
+      "testId": "REG_21_NEURAL_MOE_HELD_OUT_GENERALIZATION",
+      "subsystem": "Sparse Mixture-of-Experts Neural Router (D036)",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 2,
+      "originalFailureObserved": "MoE previously scored 30% on held-out test set (0% Chemistry/Biology/Logic) due to hash collisions & 111k overparameterization.",
+      "rootCauseFixApplied": "Compact 128-dim bottleneck (29,650 params), morphological stemming, clean DOMAIN_MORPH_ROOTS & stratified val checkpoint -> 100% held-out.",
+      "outputSample": "heldOut=100%, OOD=[mathematics, chemistry, programming]"
+    },
+    {
+      "testId": "REG_22_PROPOSITIONAL_SAT_AND_SCM_DO_CALCULUS",
+      "subsystem": "Propositional SAT Solver (D002) & Structural Causal Model do-Calculus (D099)",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 1131,
+      "originalFailureObserved": "Lack of truth-table SAT prover and general DAG back-door/do(X) surgery analyzer in Ask AI.",
+      "rootCauseFixApplied": "Added solvePropositionalSAT() recursive-descent prover + analyzeStructuralCausalModel() DAG do-calculus engine.",
+      "outputSample": "Taut=\"**Propositional SAT & Truth-Table Solver [TAUTOLOG\" | SAT=\"**Propositional SAT & Truth-Table Solver [SATISFIA\" | SCM=\"**Structural Causal Model ($do$-Calculus) Analysis [VERIFIED\""
+    },
+    {
+      "testId": "REG_23_ODE_RK4_NUMERICAL_INTEGRATOR",
+      "subsystem": "Differential Equations 4th-Order Runge-Kutta ODE Solver (D018)",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 363,
+      "originalFailureObserved": "First-order initial-value ODE prompts were not dispatched to a numerical integrator.",
+      "rootCauseFixApplied": "Added safe bivariate expression evaluator + solveFirstOrderODE_RK4() wired into hiMathEngine.dispatchMathQuery().",
+      "outputSample": "y(1)=0.135335 (exact e^-2=0.135335)"
+    },
+    {
+      "testId": "REG_24_CIVIC_ELECTORAL_AND_GUARDRAIL",
+      "subsystem": "Civic & Electoral Systems Mathematics + Anti-Manipulation Guardrail (D102)",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 731,
+      "originalFailureObserved": "hiCivicEngine existed in isolation without Ask AI pipeline routing or regression lock.",
+      "rootCauseFixApplied": "Integrated computeElectoralSeats() + analyzeCivicQuestion() guardrail into Ask AI Stage 5G.",
+      "outputSample": "selfTests=3/3 | D'Hondt=\"**Electoral Seat Allocation [COMPUTATIONAL RESULT — DHONDT]:\" | Guard=\"**[CIVIC GUARDRAIL ENFORCED]** Guardrail enforced: HI-CIVIC \""
+    },
+    {
+      "testId": "REG_25_HYPOTHESIS_FORGE_CROSS_DOMAIN",
+      "subsystem": "Scientific Hypothesis Forge & Cross-Domain Discovery (D103)",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 722,
+      "originalFailureObserved": "Cross-domain isomorphism bridging and competing hypothesis generation were disconnected from Ask AI.",
+      "rootCauseFixApplied": "Integrated globalCrossDomainDiscovery + globalHypothesisForge into Ask AI Stage 5H with [TESTABLE HYPOTHESIS] tags.",
+      "outputSample": "Bridge=\"**Cross-Domain Discovery Bridge [TESTABLE HYPOTHESIS — HIGH]:** Non-Equilib\" | Hyp=\"**Competing Hypotheses & Discriminator Protocol [TESTABLE HYPOTHESIS]:**\n\n*\""
+    },
+    {
+      "testId": "REG_26_SANDBOX_EXECUTION_AND_MULTIMODAL_SVG",
+      "subsystem": "Code Sandbox Execution (D056), Scientific SVG Synthesis (D064) & Multimodal CLIP-48 (D077)",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 111,
+      "originalFailureObserved": "Code sandbox, diagram SVG synthesis, and Multimodal CLIP-48 checkpoints lacked unified regression lock.",
+      "rootCauseFixApplied": "Verified isolated ephemeral Python sandbox stdout/exitCode, structural SVG generator & CLIP-48 unseen retrieval metrics.",
+      "outputSample": "python=\"55\" (exit=0), svgBytes=1881, clip48UnseenTop1=100%"
+    },
+    {
+      "testId": "REG_27_ASK_AI_GEMINI_ISOLATION_BYPASS_TRACE",
+      "subsystem": "Ask AI Strict Gemini Isolation, Grounded-Generate Guard & Routing Trace",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 269,
+      "originalFailureObserved": "/api/gre/grounded-generate & llmService ran Google grounding/Gemini when given Ask AI sessions.",
+      "rootCauseFixApplied": "Early Ask AI isolation gate in llmService.ts + searchGroundedPipeline.ts + engineApi.ts + persistent providerRoutingAudit.",
+      "outputSample": "pipeProvider=hi_native_llm, llmProvider=hi_native_llm, askAiGeminiCalls=0, blockedAttempts=12"
+    },
+    {
+      "testId": "REG_28_DFT_LINEAR_SYSTEM_AND_GRAPH_LAPLACIAN",
+      "subsystem": "DFT Parseval, Simultaneous Linear Systems (D013) & Graph/Hypergraph Spectral Laplacians (D021)",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 705,
+      "originalFailureObserved": "NL multi-equation systems (\"2x + y = 5; x - y = 1\"), DFT, and Graph/Hypergraph spectral Laplacians were unimplemented.",
+      "rootCauseFixApplied": "Added DFT + Parseval conservation & NL linear system solver in hiMathEngine.ts + Laplacians/Jacobi eigen in aieCore.ts.",
+      "outputSample": "sys=\"**Result [EXACT]:** Exact solution (2×2 linear sys\", eigen=[0,1,1]"
+    },
+    {
+      "testId": "REG_29_MULTIPHYSICS_SIR_OSCILLATOR_QUANTUM_BELL",
+      "subsystem": "Multiphysics RK4 Simulators (D018) & 2-Qubit Quantum State-Vector Simulator (D096)",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 1054,
+      "originalFailureObserved": "No coupled dynamical SIR epidemic, damped oscillator, or complex 2-qubit quantum entanglement simulators.",
+      "rootCauseFixApplied": "Added simulateEpidemicSIR, simulateDampedHarmonicOscillator & simulateQuantumTwoQubitCircuit in hiScienceEngine.ts.",
+      "outputSample": "SIR=\"**Coupled Epidemic SIR ODE Simulation (RK4) [SIM\" | Q=\"**Quantum 2-Qubit State-Vector Simulation [SIMUL\""
+    },
+    {
+      "testId": "REG_30_RELATIVITY_AND_THEORETICAL_SPACETIME_METRIC",
+      "subsystem": "Relativistic Physics (D096) & Theoretical Spacetime Metric Guardrail",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 727,
+      "originalFailureObserved": "No Lorentz/Schwarzschild physics or theoretical spacetime NEC audit with strict non-buildability guard.",
+      "rootCauseFixApplied": "Added lorentz_relativity, schwarzschild_horizon & analyzeTheoreticalSpacetimeMetric with THEORETICALLY_MODELLED tag.",
+      "outputSample": "Rel=\"**Computational Physics Result [COMPUTATIONAL RESULT]:*\" | Warp=\"**Theoretical Spacetime Metric Audit [THEORETICALLY_MODELLED — SPECULA\""
+    },
+    {
+      "testId": "REG_31_BAYESIAN_NL_AND_ABDUCTIVE_IBE",
+      "subsystem": "Bayesian Posterior Updating (D024) & Abductive IBE Inference",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 712,
+      "originalFailureObserved": "NL base-rate Bayesian inference & abductive best-explanation hypothesis ranking were absent from Ask AI.",
+      "rootCauseFixApplied": "Added solveBayesianNL() + solveAbductiveReasoning() in hiReasoningSolvers.ts & Ask AI Stage 5I.",
+      "outputSample": "Bayes=\"**Bayesian Posterior Inference [EXACT PROBABILITY COMPUTATION]:**\" | Abd=\"**Abductive Reasoning (Inference to the Best Explanation — IBE) [\""
+    },
+    {
+      "testId": "REG_32_UNIVERSAL_ENGINE_REGISTRY_AND_OPEN_PROBLEMS",
+      "subsystem": "Machine-Readable 17-Field Universal Engine Registry & Open-Problem Research Objects",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 367,
+      "originalFailureObserved": "Engines lacked unified 17-field capability/limitation manifest and structured frontier unknown objects.",
+      "rootCauseFixApplied": "Created hiUniversalEngineRegistry.ts with 10 engine specs, topological DAG resolver & 6 structured Open-Problem Research Objects.",
+      "outputSample": "engines=12, unknowns=6, depOrder=ENG_01_EXACT_MATH_SYMBOLIC->ENG_03_RELATIVISTIC_EM_PHYSICS->ENG_04_MULTIPHYSICS_DYNAMICAL_SIM"
+    },
+    {
+      "testId": "REG_33_REALTIME_META_ANALYSIS_SELF_AUDIT",
+      "subsystem": "Real-Time Meta-Analysis Self-Verification & Architecture Gap Auditor (D033)",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 1,
+      "originalFailureObserved": "System lacked runtime self-check verifying equation roots, epistemic caveats, and engine gap summaries.",
+      "rootCauseFixApplied": "Added evaluateResponseMetaAnalysis() and runArchitectureSelfAudit() in hiUniversalEngineRegistry.ts.",
+      "outputSample": "goodMeta=true, badWarpCaught=true, totalEngines=12"
+    },
+    {
+      "testId": "REG_34_EXPANDED_CROSS_DOMAIN_ISOMORPHISMS",
+      "subsystem": "Cross-Domain Isomorphism Discovery (Relativity <-> Geometry, Cosmology <-> Bayes) (D103)",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 365,
+      "originalFailureObserved": "Cross-domain discovery covered only 3 fixed pairs and omitted GR/Geometry and Cosmology/Bayes.",
+      "rootCauseFixApplied": "Expanded CrossDomainDiscoveryEngine with GR/Riemannian Geometry, Cosmology/Bayes, Neuroscience/Predictive Coding & Economics/Spectral bridges.",
+      "outputSample": "**Cross-Domain Discovery Bridge [TESTABLE HYPOTHESIS — BREAKTHROUGH]:** General Relativity & Relativistic Gravitation ↔ Differential & Riema"
+    },
+    {
+      "testId": "REG_35_IMAGE_FACTORY_PNG_CODEC_AND_OPS",
+      "subsystem": "HI Image Codec, Oklab Colorimetry & Pure-TS Super-Res / Inpaint / Outpaint",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 3374,
+      "originalFailureObserved": "Pixel-level PNG decoding, Lanczos super-resolution, geodesic inpainting, and outpainting were absent or delegated only to external APIs.",
+      "rootCauseFixApplied": "Built hiImageCodecAndOps.ts (PNG IHDR/IDAT decoder+encoder, Oklab, Lanczos-3 2x/4x, harmonic inpaint, cosine outpaint, optical quality critic).",
+      "outputSample": "2x=896x672, outpaint=597x370, inpaintScore=100; roundtrip=16x16->32x32"
+    },
+    {
+      "testId": "REG_36_IMAGE_FACTORY_3D_RAYTRACER_AND_SCIENTIFIC_SVGS",
+      "subsystem": "HI Physical 3D Raytracer & 9-Class Scientific SVG Suite",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 2812,
+      "originalFailureObserved": "Offline visual synthesis was limited to blurry 24x24 blobs and 5 SVG templates without physical optics or terrain raytracing.",
+      "rootCauseFixApplied": "Built hiPhysicalRenderer3D.ts (Fresnel glass/metals, alpine lake raymarcher, exoplanet rings, Mandelbrot/Julia, 3D harmonic waves) + expanded hiMultimodalFoundation to 9 SVGs.",
+      "outputSample": "optics_glass_still_life:100, alpine_landscape_water:84, cosmic_astrophysics:100, mathematical_fractal:100, greeting_contextual_emblem:100 | verified=9/9"
+    },
+    {
+      "testId": "REG_37_UNIVERSAL_VISUAL_REQUEST_UNDERSTANDING",
+      "subsystem": "Universal Image Intelligence Request Analyzer & Conversational Restraint",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 1,
+      "originalFailureObserved": "No unified classifier distinguished when visuals help (diagrams, 3D renders, greetings) vs when text answers should never force images.",
+      "rootCauseFixApplied": "Implemented analyzeUniversalVisualRequest() enforcing restraint, Ask AI Gemini isolation, and theoretical/wormhole epistemic warnings.",
+      "outputSample": "math=unnecessary, greet=greeting_emblem, wormholeSpec=true, gemini=false"
+    },
+    {
+      "testId": "REG_38_ASK_AI_IMAGE_FACTORY_GEMINI_ISOLATION",
+      "subsystem": "Ask AI + Offline HI Image Factory Zero-Gemini Integration",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 1861,
+      "originalFailureObserved": "Need to ensure Ask AI only uses Gemini-free offline Image Factory (with restraint) and never invokes Gemini.",
+      "rootCauseFixApplied": "Wired hiImageFactory into askAiService.ts with isAskAiContext=true and 0 Gemini calls verified across visual + greeting + math prompts.",
+      "outputSample": "greetBadge=true, mathNoImg=true, askVis=true, geminiCalls=0"
+    },
+    {
+      "testId": "REG_39_IMAGE_FACTORY_BARE_IMPERATIVE_CLASSIFIER",
+      "subsystem": "Universal Image Intelligence Bare Imperative Command Classifier",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 1,
+      "originalFailureObserved": "Bare imperatives like \"Render glass sphere...\" without \"image/picture/photo\" previously fell through to recommendedEngine=\"none\".",
+      "rootCauseFixApplied": "Expanded explicitVisualCommand verb+subject classifier in hiImageFactory.ts.",
+      "outputSample": "necessity=required, engine=hi_physical_raytracer_3d, shouldRender=true"
+    },
+    {
+      "testId": "REG_40_ONLINE_RESEARCH_GAP_AND_OFFLINE_GUARD",
+      "subsystem": "Gemini-Free Online Research Engine & OFFLINE_INTELLIGENCE Mode Guard",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 2022,
+      "originalFailureObserved": "Ask AI had no Gemini-free online gap research connector integration and risked silent failures on fresh/open-world queries.",
+      "rootCauseFixApplied": "Built hiOnlineResearchEngine.ts enforcing globalOfflineMode block/restore & multi-connector cross-verification with zero Gemini.",
+      "outputSample": "offlineBlocked=true, askOfflineSafe=true, onlineFindings=true, geminiCalls=0"
+    },
+    {
+      "testId": "REG_41_WARP_ROUTER_WORMHOLE_BLACK_HOLE_HUB",
+      "subsystem": "Quality-Driven Warp Router, Wormhole Cross-Domain Bus & Black-Hole Convergence Hub",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 9,
+      "originalFailureObserved": "All heavy neural/retrieval pathways executed uniformly without complexity-driven pruning or cross-domain evidence packet merging.",
+      "rootCauseFixApplied": "Built hiCognitiveHub.ts & integrated WormholeInformationBus + computeWarpRoutePlan + convergeBlackHoleHub in askAiService.ts.",
+      "outputSample": "det=10, skippedNeural=true, warp=deterministic_formal, links=1, gemini=0"
+    },
+    {
+      "testId": "REG_42_KV_STREAM_AND_SCALING_BLUEPRINT",
+      "subsystem": "Native Transformer KV-Cache Token Streaming & Scaling Governance Blueprint",
+      "passed": true,
+      "status": "Verified",
+      "latencyMs": 331,
+      "originalFailureObserved": "Native Transformer lacked true per-token KV-cached streaming API and machine-readable JSONL corpus + GPU scaling manifest.",
+      "rootCauseFixApplied": "Added generateWithKVCacheStream(), streamNative(), and exportLLMScalingAndTrainingBlueprint().",
+      "outputSample": "deltas=14, tok/s=143.9, jsonlRecords=250"
+    }
+  ]
+}

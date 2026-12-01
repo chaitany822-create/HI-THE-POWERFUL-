@@ -1,0 +1,27 @@
+{
+  "stage": "Stage2_Core_Hydrogen",
+  "trainedAt": "2026-11-13T11:49:04.721509+00:00",
+  "durationSeconds": 1179.47,
+  "pretrainSteps": 193,
+  "sftSteps": 506,
+  "tokensProcessed": 908524,
+  "examplesProcessed": 3834,
+  "baselineMetrics": {
+    "valCrossEntropy": 8.3636,
+    "perplexity": 4288.176,
+    "bitsPerByte": 3.5333,
+    "top1AccuracyPct": 0.62,
+    "top5AccuracyPct": 0.71,
+    "evaluatedTokens": 10240
+  },
+  "finalMetrics": {
+    "valCrossEntropy": 4.9288,
+    "perplexity": 138.21,
+    "bitsPerByte": 2.0822,
+    "top1AccuracyPct": 20.95,
+    "top5AccuracyPct": 37.97,
+    "evaluatedTokens": 10240
+  },
+  "sftValLossBefore": 8.3616,
+  "sftValLossAfter": 5.3242
+}

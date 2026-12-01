@@ -1,0 +1,36 @@
+[
+  {
+    "recordId": "REG13-GEO-INDOGANGES-BASIN",
+    "shardBucket": "shard_c5",
+    "taxonomyNodeId": "reg13_n_13_1",
+    "exactName": "Indo-Gangetic-Brahmaputra Alluvial Basin",
+    "normalizedNameKey": "indo-gangetic-brahmaputra alluvial basin",
+    "contentHashSha256": "8d7a209fe55c9e503c7a31b37868f6a8f5d2e62a86eccc9fae2d283474981ce5",
+    "informationType": "entity",
+    "knowledgeStatus": "established",
+    "subjects": [
+      "Geography",
+      "Hydrology",
+      "Earth Sciences"
+    ],
+    "geoCountries": [
+      "india"
+    ],
+    "temporalEra": "contemporary",
+    "modalities": [
+      "text",
+      "spatial_data"
+    ],
+    "languages": [
+      "en"
+    ],
+    "independentSourceGroupsCount": 1,
+    "claimsCount": 1,
+    "mathematicalCount": 0,
+    "unresolvedQuestionsCount": 0,
+    "missingFieldsCount": 0,
+    "reviewRequired": false,
+    "safetyTier": "public_open",
+    "updatedAt": "2026-12-01T09:03:27.825Z"
+  }
+]

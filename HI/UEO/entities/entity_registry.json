@@ -1,0 +1,696 @@
+[
+  {
+    "entityId": "HI-UEO_ENT_tensor",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Tensor",
+    "aliases": [
+      "Multilinear Map",
+      "n-way Array Tensor"
+    ],
+    "recordIds": [
+      "UEO-MAT-TENSOR-001"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_A_linear_multilinear"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.649Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_matrix",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Matrix",
+    "aliases": [
+      "Linear Operator Array",
+      "Order-2 Tensor"
+    ],
+    "recordIds": [
+      "UEO-MAT-MATRIX-002"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_A_linear_multilinear"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.651Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_quaternion",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Quaternion",
+    "aliases": [
+      "Hamiltonian Algebra H",
+      "Unit Versor"
+    ],
+    "recordIds": [
+      "UEO-MAT-QUATERNION-003"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_A_algebraic_structures"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.651Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_voronoi_diagram_and_delaunay_dual",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Voronoi Diagram and Delaunay Dual",
+    "aliases": [
+      "Voronoi Tessellation",
+      "Dirichlet Tessellation"
+    ],
+    "recordIds": [
+      "UEO-SP-VORONOI-004"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_B_geometric_partitions"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.652Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_computational_graph",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Computational Graph",
+    "aliases": [
+      "Differentiable Execution DAG",
+      "Dataflow Operation Graph"
+    ],
+    "recordIds": [
+      "UEO-CMP-GRAPH-005"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_C_execution_vm_arch"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.653Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_singular_value_decomposition_svd",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Singular Value Decomposition (SVD)",
+    "aliases": [
+      "Compact SVD",
+      "Eckart-Young Factorization"
+    ],
+    "recordIds": [
+      "UEO-OP-SVD-006"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_D_svd_branch"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.654Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_cooley-tukey_fast_fourier_transform_fft",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Cooley-Tukey Fast Fourier Transform (FFT)",
+    "aliases": [
+      "Radix-2 Discrete Fourier Transform"
+    ],
+    "recordIds": [
+      "UEO-OP-FFT-007"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_D_spectral_operators"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.655Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_proportional-integral-derivative_pid_feedback_co",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Proportional-Integral-Derivative (PID) Feedback Controller",
+    "aliases": [
+      "Three-Term Feedback Loop"
+    ],
+    "recordIds": [
+      "UEO-CTL-PID-008"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_M_control_cybernetics"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.656Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_discrete-time_kalman_filter",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Discrete-Time Kalman Filter",
+    "aliases": [
+      "Linear Quadratic Gaussian State Estimator"
+    ],
+    "recordIds": [
+      "UEO-CTL-KALMAN-009"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_M_control_cybernetics"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.657Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_transformer_scaled_dot-product_attention_rope",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Transformer Scaled Dot-Product Attention & RoPE",
+    "aliases": [
+      "Causal Self-Attention with Rotary Position Embeddings"
+    ],
+    "recordIds": [
+      "UEO-NEU-ATTN-010"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_O_neural_computational_arch"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.657Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_sparse_mixture-of-experts_moe_routing",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Sparse Mixture-of-Experts (MoE) Routing",
+    "aliases": [
+      "Top-K Gated Conditional Computation"
+    ],
+    "recordIds": [
+      "UEO-NEU-MOE-011"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_O_neural_computational_arch"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.658Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_finite_volume_navier-stokes_incompressible_solve",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Finite Volume Navier-Stokes Incompressible Solver",
+    "aliases": [
+      "Pressure-Poisson SIMPLE/PISO CFD Discretization"
+    ],
+    "recordIds": [
+      "UEO-SCI-FVMNS-012"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_R_scientific_computing"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.659Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_surface_code_quantum_error_correction",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Surface Code Quantum Error Correction",
+    "aliases": [
+      "Planar Stabilizer Lattice Code"
+    ],
+    "recordIds": [
+      "UEO-QNT-SURFACE-013"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_Q_quantum_engineering"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.659Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_shannon_channel_capacity_theorem",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Shannon Channel Capacity Theorem",
+    "aliases": [
+      "Noisy-Channel Coding Theorem"
+    ],
+    "recordIds": [
+      "UEO-ENG-SHANNON-014"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_N_information_communication"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.660Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_byzantine_fault-tolerant_state_machine_replicati",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Byzantine Fault-Tolerant State Machine Replication",
+    "aliases": [
+      "PBFT Consensus Protocol"
+    ],
+    "recordIds": [
+      "UEO-CS-CONSENSUS-015"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_E_computer_science_engineering"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.660Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_yee_finite-difference_time-domain_fdtd_electroma",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Yee Finite-Difference Time-Domain (FDTD) Electromagnetic Solver",
+    "aliases": [
+      "Maxwell Curl Staggered Grid Method"
+    ],
+    "recordIds": [
+      "UEO-EE-MAXWELL-FDTD-016"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_F_electrical_electronics"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.661Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_infonce_contrastive_representation_objective",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "InfoNCE Contrastive Representation Objective",
+    "aliases": [
+      "Normalized Temperature-Scaled Cross Entropy Loss"
+    ],
+    "recordIds": [
+      "UEO-AI-CONTRASTIVE-017"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_P_ai_engineering"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.661Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_karush-kuhn-tucker_kkt_optimality_conditions",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Karush-Kuhn-Tucker (KKT) Optimality Conditions",
+    "aliases": [
+      "Constrained Nonlinear Programming First-Order Conditions"
+    ],
+    "recordIds": [
+      "UEO-OPT-CONVEX-018"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_W_optimization_operations"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.662Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_what_is_science_scientific_method_empirical_inqu",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "What Is Science? Scientific Method, Empirical Inquiry & Laws",
+    "aliases": [
+      "science",
+      "scientific",
+      "method",
+      "hypothesis"
+    ],
+    "recordIds": [
+      "UEO-10DBF3813214"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_M_control_cybernetics"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.671Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_algebra_quadratic_equations_euclidean_geometry_t",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Algebra, Quadratic Equations, Euclidean Geometry & Trigonometry",
+    "aliases": [
+      "algebra",
+      "geometry",
+      "trigonometry",
+      "pythagorean"
+    ],
+    "recordIds": [
+      "UEO-5ED36C672BC5"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_D_math_operations_transforms"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.681Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_calculus_limits_derivatives_integrals_fundamenta",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Calculus: Limits, Derivatives, Integrals & Fundamental Theorem",
+    "aliases": [
+      "calculus",
+      "derivative",
+      "integral",
+      "limit"
+    ],
+    "recordIds": [
+      "UEO-4F47C1C18F40"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_D_math_operations_transforms"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.681Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_linear_algebra_vectors_matrices_eigenvalues_prob",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Linear Algebra, Vectors, Matrices, Eigenvalues & Probability",
+    "aliases": [
+      "linear",
+      "algebra",
+      "matrix",
+      "matrices"
+    ],
+    "recordIds": [
+      "UEO-E47A32D9D3B9"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_D_math_operations_transforms"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.683Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_quantum_computing_qubits_superposition_entanglem",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Quantum Computing: Qubits, Superposition, Entanglement & Gates",
+    "aliases": [
+      "quantum",
+      "computing",
+      "qubit",
+      "superposition"
+    ],
+    "recordIds": [
+      "UEO-B5EEEF33C96F"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_E_computer_science_engineering"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.689Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_computer_science_algorithms_data_structures_comp",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Computer Science: Algorithms, Data Structures & Complexity (Big-O)",
+    "aliases": [
+      "algorithm",
+      "data",
+      "structure",
+      "complexity"
+    ],
+    "recordIds": [
+      "UEO-D3C3F31653D8"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_C_core_data_structures"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.690Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_operating_systems_computer_networks_tcp_ip_http_",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Operating Systems, Computer Networks (TCP/IP, HTTP) & Cryptography",
+    "aliases": [
+      "internet",
+      "network",
+      "tcp",
+      "ip"
+    ],
+    "recordIds": [
+      "UEO-CE48A587DD2B"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_C_core_data_structures"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.691Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_artificial_intelligence_machine_learning_transfo",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Artificial Intelligence, Machine Learning & Transformer Architecture",
+    "aliases": [
+      "artificial",
+      "intelligence",
+      "machine",
+      "learning"
+    ],
+    "recordIds": [
+      "UEO-72952A383134"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_O_neural_computational_arch"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.692Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_engineering_control_systems_pid_semiconductors_m",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Engineering: Control Systems (PID), Semiconductors & Mechanical Design",
+    "aliases": [
+      "engineering",
+      "pid",
+      "control",
+      "semiconductor"
+    ],
+    "recordIds": [
+      "UEO-0F5791732BAC"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_M_control_cybernetics"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.692Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_pandas_a_powerful_python_data_analysis_toolkit",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "pandas: A Powerful Python Data Analysis Toolkit",
+    "aliases": [
+      "pandas: A Powerful Python Data Analysis Toolkit",
+      "What is it?",
+      "Table of Contents"
+    ],
+    "recordIds": [
+      "UEO-012C9B1B50EC"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_E_computer_science_engineering"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.727Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_key_features",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Key Features",
+    "aliases": [
+      "Key Features",
+      "Installation",
+      "Docker support"
+    ],
+    "recordIds": [
+      "UEO-5EB5A93F48D7"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_Q_quantum_engineering"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.729Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_calculus",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Calculus",
+    "aliases": [],
+    "recordIds": [
+      "UEO-60118AF4DC05"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_D_decompositions"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.745Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_control_engineering",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Control engineering",
+    "aliases": [],
+    "recordIds": [
+      "UEO-B595106632DE"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_S_systems_engineering"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.753Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_artificial_intelligence",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Artificial intelligence",
+    "aliases": [],
+    "recordIds": [
+      "UEO-5D8F187E0895"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_P_ai_engineering"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.758Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_git_distributed_version_control_core_reference",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Git Distributed Version Control Core Reference",
+    "aliases": [],
+    "recordIds": [
+      "UEO-4AE5265E53CE"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_E_computer_science_engineering"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.799Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_james_webb_space_telescope",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "James Webb Space Telescope",
+    "aliases": [
+      "James Webb Space Telescope"
+    ],
+    "recordIds": [
+      "UEO-D352C4E24DC4"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_E_computer_science_engineering"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.730Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_sine_and_cosine",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Sine and cosine",
+    "aliases": [
+      "Sine and cosine"
+    ],
+    "recordIds": [
+      "UEO-5E3895340187"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_E_computer_science_engineering"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.730Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_cell_biology",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Cell (biology)",
+    "aliases": [
+      "Cell (biology)"
+    ],
+    "recordIds": [
+      "UEO-7A456B56D6DB"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_E_computer_science_engineering"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.732Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_toothed_whale",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Toothed whale",
+    "aliases": [
+      "Toothed whale"
+    ],
+    "recordIds": [
+      "UEO-231E973E2013"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_E_computer_science_engineering"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.733Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_science_mathematics_atomic_energy_space_achievem",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Science, Mathematics, Atomic Energy & Space Achievements of India",
+    "aliases": [
+      "Science, Mathematics, Atomic Energy & Space Research",
+      "Ancient Mathematics & Astronomy",
+      "Modern Scientific Foundations"
+    ],
+    "recordIds": [
+      "UEO-96576908C6F7"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_D_decompositions"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.800Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_pollution",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Pollution",
+    "aliases": [
+      "Pollution"
+    ],
+    "recordIds": [
+      "UEO-D31ECBE96A19"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_E_computer_science_engineering"
+    ],
+    "updatedAt": "2026-11-27T12:58:51.369Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_forest",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Forest",
+    "aliases": [
+      "Forest"
+    ],
+    "recordIds": [
+      "UEO-CBD7CA144472"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_E_computer_science_engineering"
+    ],
+    "updatedAt": "2026-11-27T12:58:51.370Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_mass",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Mass",
+    "aliases": [
+      "Mass"
+    ],
+    "recordIds": [
+      "UEO-BA35019EF2E1"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_E_computer_science_engineering"
+    ],
+    "updatedAt": "2026-11-27T12:58:51.370Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_triangle",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Triangle",
+    "aliases": [
+      "Triangle"
+    ],
+    "recordIds": [
+      "UEO-8CB437AEE1BA"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_E_computer_science_engineering"
+    ],
+    "updatedAt": "2026-11-27T12:58:51.371Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_idiom",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Idiom",
+    "aliases": [
+      "Idiom"
+    ],
+    "recordIds": [
+      "UEO-8D6B1573A4EB"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_E_computer_science_engineering"
+    ],
+    "updatedAt": "2026-11-27T12:58:51.372Z"
+  },
+  {
+    "entityId": "HI-UEO_ENT_databases_acid_distributed_systems_cap_theorem_b",
+    "repositoryId": "HI-UEO",
+    "canonicalName": "Databases (ACID), Distributed Systems (CAP Theorem, BFT), Hashing, Backprop & Turing Test",
+    "aliases": [
+      "acid",
+      "atomicity",
+      "consistency",
+      "isolation"
+    ],
+    "recordIds": [
+      "UEO-18C0B1336FFF"
+    ],
+    "taxonomyNodeIds": [
+      "ueo_C_core_data_structures"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.696Z"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "entityId": "REG27-ENT-cook-levin_theorem",
+    "regionId": "HI-REG-27",
+    "entityType": "scientific_theory",
+    "canonicalName": "Cook-Levin Theorem",
+    "aliases": [],
+    "attributes": {},
+    "temporalValidity": {
+      "era": "contemporary",
+      "asOfDate": "2026-11-23",
+      "isTimeDependent": false
+    },
+    "provenanceSourceIds": [
+      "src_cook_clay"
+    ],
+    "recordIds": [
+      "REG27-OPEN-P-VS-NP"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.829Z"
+  }
+]

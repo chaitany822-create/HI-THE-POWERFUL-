@@ -1,0 +1,33 @@
+[
+  {
+    "recordId": "REG05-MED-EVIDENCE-HIERARCHY",
+    "shardBucket": "shard_bb",
+    "taxonomyNodeId": "reg05_n_5_3",
+    "exactName": "Randomized Controlled Trial (RCT) & Meta-Analytic Evidence Grading",
+    "normalizedNameKey": "randomized controlled trial rct meta-analytic evidence grading",
+    "contentHashSha256": "93cea62766e5cf26a3053bf49cd8bdf54a6d69a24ebc911abf2e5290e0b5541e",
+    "informationType": "procedure",
+    "knowledgeStatus": "established",
+    "subjects": [
+      "Medicine",
+      "Epidemiology",
+      "Biostatistics"
+    ],
+    "geoCountries": [],
+    "temporalEra": "contemporary",
+    "modalities": [
+      "text"
+    ],
+    "languages": [
+      "en"
+    ],
+    "independentSourceGroupsCount": 1,
+    "claimsCount": 1,
+    "mathematicalCount": 0,
+    "unresolvedQuestionsCount": 0,
+    "missingFieldsCount": 0,
+    "reviewRequired": false,
+    "safetyTier": "public_open",
+    "updatedAt": "2026-12-01T09:03:27.824Z"
+  }
+]

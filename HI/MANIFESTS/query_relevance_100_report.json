@@ -1,0 +1,389 @@
+{
+  "executedAt": "2026-11-25T12:41:25.136Z",
+  "totalQueries": 100,
+  "passedQueries": 92,
+  "failedQueries": 8,
+  "passRatePercent": 92,
+  "intentAccuracyPercent": 78,
+  "indiaCapitalPassed": true,
+  "geminiAskAiInvocations": 0,
+  "elapsedMs": 58622,
+  "categoryBreakdown": {
+    "india_capital_collision": {
+      "total": 3,
+      "passed": 3
+    },
+    "india_law_collision": {
+      "total": 1,
+      "passed": 1
+    },
+    "india_history_collision": {
+      "total": 1,
+      "passed": 1
+    },
+    "india_demographics_collision": {
+      "total": 1,
+      "passed": 1
+    },
+    "india_physical_collision": {
+      "total": 1,
+      "passed": 1
+    },
+    "world_capitals": {
+      "total": 27,
+      "passed": 27
+    },
+    "world_currency": {
+      "total": 1,
+      "passed": 1
+    },
+    "math_arithmetic": {
+      "total": 3,
+      "passed": 3
+    },
+    "math_algebra": {
+      "total": 4,
+      "passed": 4
+    },
+    "math_calculus": {
+      "total": 1,
+      "passed": 1
+    },
+    "math_number_theory": {
+      "total": 1,
+      "passed": 1
+    },
+    "math_pattern": {
+      "total": 2,
+      "passed": 2
+    },
+    "math_trig": {
+      "total": 1,
+      "passed": 1
+    },
+    "math_sqrt": {
+      "total": 1,
+      "passed": 0
+    },
+    "math_percent": {
+      "total": 1,
+      "passed": 1
+    },
+    "math_power": {
+      "total": 1,
+      "passed": 1
+    },
+    "math_theorem": {
+      "total": 2,
+      "passed": 1
+    },
+    "math_prob": {
+      "total": 1,
+      "passed": 0
+    },
+    "math_linear": {
+      "total": 1,
+      "passed": 1
+    },
+    "math_factorial": {
+      "total": 1,
+      "passed": 1
+    },
+    "science_physics": {
+      "total": 7,
+      "passed": 6
+    },
+    "science_biology": {
+      "total": 5,
+      "passed": 5
+    },
+    "science_chemistry": {
+      "total": 2,
+      "passed": 2
+    },
+    "science_astronomy": {
+      "total": 2,
+      "passed": 2
+    },
+    "science_earth": {
+      "total": 2,
+      "passed": 2
+    },
+    "science_ecology": {
+      "total": 1,
+      "passed": 1
+    },
+    "science_cs": {
+      "total": 1,
+      "passed": 1
+    },
+    "cs_ai": {
+      "total": 1,
+      "passed": 1
+    },
+    "cs_algo": {
+      "total": 1,
+      "passed": 0
+    },
+    "cs_net": {
+      "total": 1,
+      "passed": 1
+    },
+    "history_world": {
+      "total": 2,
+      "passed": 2
+    },
+    "history_ancient": {
+      "total": 1,
+      "passed": 1
+    },
+    "economics": {
+      "total": 1,
+      "passed": 1
+    },
+    "general_si": {
+      "total": 1,
+      "passed": 0
+    },
+    "logic_syllogism": {
+      "total": 1,
+      "passed": 0
+    },
+    "logic_bayesian": {
+      "total": 1,
+      "passed": 1
+    },
+    "language_translate": {
+      "total": 1,
+      "passed": 1
+    },
+    "language_concept": {
+      "total": 1,
+      "passed": 1
+    },
+    "constraint_exact": {
+      "total": 1,
+      "passed": 1
+    },
+    "general_continents": {
+      "total": 1,
+      "passed": 0
+    },
+    "engineering_pid": {
+      "total": 1,
+      "passed": 1
+    },
+    "frontier_open": {
+      "total": 4,
+      "passed": 4
+    },
+    "negative_trap": {
+      "total": 2,
+      "passed": 2
+    },
+    "collision_france": {
+      "total": 1,
+      "passed": 1
+    },
+    "collision_australia": {
+      "total": 1,
+      "passed": 1
+    },
+    "collision_brazil": {
+      "total": 1,
+      "passed": 1
+    },
+    "collision_turkey": {
+      "total": 1,
+      "passed": 1
+    }
+  },
+  "failedCases": [
+    {
+      "id": "QR_046",
+      "query": "Calculate sqrt(144) + sqrt(81)",
+      "expectedIntent": "mathematics",
+      "detectedIntent": "mathematics",
+      "reason": "Missing expected answer tokens [21].",
+      "sampleOutput": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"Calculate sqrt(144) + sqrt(81)\"**. Because HI runs an independent 858,368-parameter CPU Transformer without external "
+    },
+    {
+      "id": "QR_049",
+      "query": "Explain the Pythagorean theorem",
+      "expectedIntent": "mathematics",
+      "detectedIntent": "general_knowledge",
+      "reason": "Missing expected answer tokens [a², a^2, hypotenuse, right].",
+      "sampleOutput": "**History of science** [VERIFIED FACT] Mesopotamian cuneiform tablet Plimpton 322, dating to the 18th century BCE, records a number of Pythagorean triplets (3, 4, 5) and (5, 12, 13"
+    },
+    {
+      "id": "QR_053",
+      "query": "Explain Bayes theorem in probability",
+      "expectedIntent": "mathematics",
+      "detectedIntent": "mathematics",
+      "reason": "Missing expected answer tokens [prior, posterior, likelihood, p(].",
+      "sampleOutput": "**Linear Algebra, Vectors, Matrices, Eigenvalues & Probability** [UNCERTAIN INFORMATION] Linear algebra models vector spaces and matrix transformations, while probability theory qu"
+    },
+    {
+      "id": "QR_061",
+      "query": "What is the speed of light in vacuum?",
+      "expectedIntent": "science",
+      "detectedIntent": "general_knowledge",
+      "reason": "Missing expected answer tokens [299, 3 × 10, 3x10, m/s].",
+      "sampleOutput": "**History of science** [INSUFFICIENT EVIDENCE] Positive psychology is a branch of psychology founded in 1998 by Martin Seligman that is concerned with the study of happiness, menta"
+    },
+    {
+      "id": "QR_077",
+      "query": "What is Big-O time complexity of binary search and merge sort?",
+      "expectedIntent": "computer_science",
+      "detectedIntent": "computer_science",
+      "reason": "Missing expected answer tokens [log, n log n].",
+      "sampleOutput": "**Computer Science: Algorithms, Data Structures & Complexity (Big-O)** [VERIFIED FACT] Computer science designs efficient algorithms and data structures evaluated by asymptotic tim"
+    },
+    {
+      "id": "QR_083",
+      "query": "List the 7 SI base units in physics",
+      "expectedIntent": "general_knowledge",
+      "detectedIntent": "science",
+      "reason": "Missing expected answer tokens [meter, kilogram, second, kelvin].",
+      "sampleOutput": "**Units of energy** [DISPUTED / CONFLICTING ONLINE EVIDENCE] Energy is defined via work, so the SI unit of energy is the same as the unit of work – the joule (J), named in honour o"
+    },
+    {
+      "id": "QR_084",
+      "query": "All mammals are warm-blooded. All whales are mammals. Therefore are whales warm-blooded?",
+      "expectedIntent": "general_knowledge",
+      "detectedIntent": "general_knowledge",
+      "reason": "Missing expected answer tokens [yes, warm-blooded, valid].",
+      "sampleOutput": "**Toothed whale** [LIVE ONLINE SOURCE REPORT] The toothed whales (also called odontocetes, systematic name Odontoceti) are a parvorder of cetaceans that includes dolphins, porpoise"
+    },
+    {
+      "id": "QR_089",
+      "query": "Name Earth seven continents and deepest ocean point",
+      "expectedIntent": "general_knowledge",
+      "detectedIntent": "geography_physical",
+      "reason": "Missing expected answer tokens [asia, mariana, pacific].",
+      "sampleOutput": "**World Geography, Constitutions, Nobel Prizes & Global Institutions** [INSUFFICIENT EVIDENCE] Global reference covering Earth's 7 continents, 5 oceans, UN multilateral agencies, c"
+    }
+  ],
+  "samplePassHighlights": [
+    {
+      "id": "QR_001",
+      "query": "What is the capital of India?",
+      "intent": "geography_capital",
+      "routingDecision": "ask_ai_canonical_country_capital",
+      "relevanceScore": 98,
+      "answerPreview": "The capital of India is **New Delhi**. **Context:** New Delhi is the capital of India (designated as the seat of the Government of India in "
+    },
+    {
+      "id": "QR_002",
+      "query": "capital of India",
+      "intent": "geography_capital",
+      "routingDecision": "ask_ai_canonical_country_capital",
+      "relevanceScore": 98,
+      "answerPreview": "The capital of India is **New Delhi**. **Context:** New Delhi is the capital of India (designated as the seat of the Government of India in "
+    },
+    {
+      "id": "QR_003",
+      "query": "Tell me India capital city",
+      "intent": "general_knowledge",
+      "routingDecision": "ask_ai_federated_knowledge",
+      "relevanceScore": 100,
+      "answerPreview": "**Sovereign Capitals Reference: New Delhi (Capital of India) & Major World Capitals** [VERIFIED FACT] New Delhi is the capital of India (wit"
+    },
+    {
+      "id": "QR_004",
+      "query": "What is the constitutional basic structure doctrine of India?",
+      "intent": "constitutional_law",
+      "routingDecision": "ask_ai_federated_knowledge",
+      "relevanceScore": 100,
+      "answerPreview": "**Constitutional Basic Structure Doctrine (Republic of India, 1973–Present)** [VERIFIED FACT] Judicial doctrine established by a 13-judge be"
+    },
+    {
+      "id": "QR_005",
+      "query": "Explain the Indian independence movement and 1947 freedom struggle",
+      "intent": "history",
+      "routingDecision": "ask_ai_federated_knowledge",
+      "relevanceScore": 100,
+      "answerPreview": "**Indian Independence Movement & Modern History of India** [UNCERTAIN INFORMATION] India's freedom struggle evolved from the 1857 uprising t"
+    },
+    {
+      "id": "QR_006",
+      "query": "What is the population and demographics of India?",
+      "intent": "demographics",
+      "routingDecision": "ask_ai_federated_knowledge",
+      "relevanceScore": 85,
+      "answerPreview": "**Demographics, Geography & Physical Features of India** [VERIFIED FACT] India spans the Himalayas, Indo-Gangetic Plains, Peninsular Plateau"
+    },
+    {
+      "id": "QR_007",
+      "query": "Describe the Indo-Gangetic alluvial basin geography",
+      "intent": "geography_physical",
+      "routingDecision": "ask_ai_federated_knowledge",
+      "relevanceScore": 89,
+      "answerPreview": "**Indo-Gangetic-Brahmaputra Alluvial Basin** [VERIFIED FACT] A major Himalayan foreland alluvial plain system spanning northern India, Pakis"
+    },
+    {
+      "id": "QR_008",
+      "query": "What is the capital of Japan?",
+      "intent": "geography_capital",
+      "routingDecision": "ask_ai_canonical_country_capital",
+      "relevanceScore": 98,
+      "answerPreview": "The capital of Japan is **Tokyo**. **Context:** Tokyo is the capital and largest metropolitan city of Japan. (Continent: Asia; Largest city:"
+    },
+    {
+      "id": "QR_009",
+      "query": "What is the capital of Australia?",
+      "intent": "geography_capital",
+      "routingDecision": "ask_ai_canonical_country_capital",
+      "relevanceScore": 98,
+      "answerPreview": "The capital of Australia is **Canberra**. **Context:** Canberra is the capital of Australia (selected in 1908 as a compromise between Sydney"
+    },
+    {
+      "id": "QR_010",
+      "query": "What is the capital of France?",
+      "intent": "geography_capital",
+      "routingDecision": "ask_ai_canonical_country_capital",
+      "relevanceScore": 98,
+      "answerPreview": "The capital of France is **Paris**. **Context:** Paris is the capital and most populous city of France. (Continent: Europe; Largest city: Pa"
+    },
+    {
+      "id": "QR_011",
+      "query": "What is the capital of Germany?",
+      "intent": "geography_capital",
+      "routingDecision": "ask_ai_canonical_country_capital",
+      "relevanceScore": 98,
+      "answerPreview": "The capital of Germany is **Berlin**. **Context:** Berlin is the capital and largest city of Germany (restored as capital upon German reunif"
+    },
+    {
+      "id": "QR_012",
+      "query": "What is the capital of Canada?",
+      "intent": "geography_capital",
+      "routingDecision": "ask_ai_canonical_country_capital",
+      "relevanceScore": 98,
+      "answerPreview": "The capital of Canada is **Ottawa**. **Context:** Ottawa is the federal capital of Canada. (Continent: North America; Largest city: Toronto;"
+    },
+    {
+      "id": "QR_013",
+      "query": "What is the capital of Brazil?",
+      "intent": "geography_capital",
+      "routingDecision": "ask_ai_canonical_country_capital",
+      "relevanceScore": 98,
+      "answerPreview": "The capital of Brazil is **Brasília**. **Context:** Brasília is the federal capital of Brazil (inaugurated in 1960, replacing Rio de Janeiro"
+    },
+    {
+      "id": "QR_014",
+      "query": "What is the capital of the United States?",
+      "intent": "geography_capital",
+      "routingDecision": "ask_ai_canonical_country_capital",
+      "relevanceScore": 98,
+      "answerPreview": "The capital of United States is **Washington, D.C.**. **Context:** Washington, D.C. (District of Columbia) is the federal capital of the Uni"
+    },
+    {
+      "id": "QR_015",
+      "query": "What is the capital of the United Kingdom?",
+      "intent": "geography_capital",
+      "routingDecision": "ask_ai_canonical_country_capital",
+      "relevanceScore": 98,
+      "answerPreview": "The capital of United Kingdom is **London**. **Context:** London is the capital and largest city of the United Kingdom. (Continent: Europe; "
+    }
+  ]
+}

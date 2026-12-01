@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-11-23T11:04:23.442Z",
+  "regionId": "HI-REG-05",
+  "title": "REGION 05 — Medical and Health Sciences",
+  "storageRoot": "HI/FEDERATION/REGION_05_MEDICAL_HEALTH",
+  "coupledLegacySystem": "HI-UKA",
+  "taxonomyStats": {
+    "totalNodes": 4,
+    "maxDepth": 0,
+    "populatedNodesCount": 1,
+    "uncoveredBranchesCount": 3,
+    "uncoveredBranchLabels": [
+      "5.1: Human Anatomy, Physiology & Homeostasis",
+      "5.2: Pathology, Immunology & Medical Microbiology",
+      "5.4: Diagnostics, Medical Imaging & Public Health"
+    ]
+  },
+  "recordCountsByType": {
+    "uniqueConcepts": 0,
+    "uniqueEntities": 1,
+    "structures": 0,
+    "mechanisms": 0,
+    "algorithms": 0,
+    "theories": 0,
+    "equations": 0,
+    "mathematicalProofs": 0,
+    "scientificObservations": 0,
+    "experimentalRecords": 0,
+    "publications": 1,
+    "evidenceSupportedClaims": 1,
+    "relationships": 0,
+    "unresolvedQuestions": 0
+  },
+  "verificationAndQuality": {
+    "verifiedRecords": 1,
+    "recordsRequiringReview": 0,
+    "disputedRecords": 0,
+    "duplicateCandidatesBlocked": 0,
+    "missingFieldsCount": 0,
+    "safetyBlockedCount": 0,
+    "meanIndependentSourceGroups": 1,
+    "knowledgeStatusDistribution": {
+      "established": 1,
+      "strongly_supported": 0,
+      "provisional": 0,
+      "disputed": 0,
+      "hypothetical": 0,
+      "refuted": 0,
+      "obsolete": 0,
+      "unresolved": 0,
+      "unknown": 0
+    }
+  },
+  "honestAssessmentNote": "HI-REG-05 holds 1 canonical record(s) across 1/4 taxonomy nodes (3/4 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+}

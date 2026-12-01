@@ -1,0 +1,300 @@
+{
+  "trainedAt": "2026-11-23T12:00:23.603Z",
+  "modelName": "HI-SparseMoE-8x48H",
+  "totalParameters": 29650,
+  "expertsCount": 8,
+  "trainExamplesCount": 134,
+  "heldOutTestCount": 40,
+  "epochsCompleted": 32,
+  "beforeEval": {
+    "accuracyPct": 10,
+    "meanLoss": 2.0796
+  },
+  "afterEval": {
+    "accuracyPct": 100,
+    "meanLoss": 0.1011,
+    "avgActiveExperts": 1,
+    "simpleQueryTop1RatePct": 100,
+    "computeSavedVsDensePct": 87.5,
+    "loadBalanceEntropyPct": 99.9,
+    "expertUtilizationCounts": {
+      "language": 5,
+      "mathematics": 5,
+      "physics": 5,
+      "chemistry": 5,
+      "biology": 5,
+      "programming": 5,
+      "logic": 5,
+      "scientific_reasoning": 5
+    },
+    "perExpertAccuracyPct": {
+      "language": 100,
+      "mathematics": 100,
+      "physics": 100,
+      "chemistry": 100,
+      "biology": 100,
+      "programming": 100,
+      "logic": 100,
+      "scientific_reasoning": 100
+    }
+  },
+  "lossHistory": [
+    {
+      "epoch": 1,
+      "taskLoss": 2.0758,
+      "loadBalanceLoss": 0.2435,
+      "trainAccPct": 58.2,
+      "testAccPct": 57.5,
+      "avgActiveExperts": 2
+    },
+    {
+      "epoch": 2,
+      "taskLoss": 2.0183,
+      "loadBalanceLoss": 0.2433,
+      "trainAccPct": 75.4,
+      "testAccPct": 77.5,
+      "avgActiveExperts": 2
+    },
+    {
+      "epoch": 3,
+      "taskLoss": 1.8062,
+      "loadBalanceLoss": 0.2426,
+      "trainAccPct": 73.1,
+      "testAccPct": 70,
+      "avgActiveExperts": 2
+    },
+    {
+      "epoch": 4,
+      "taskLoss": 1.3021,
+      "loadBalanceLoss": 0.2366,
+      "trainAccPct": 78.4,
+      "testAccPct": 75,
+      "avgActiveExperts": 1.9
+    },
+    {
+      "epoch": 5,
+      "taskLoss": 0.7623,
+      "loadBalanceLoss": 0.2059,
+      "trainAccPct": 94,
+      "testAccPct": 95,
+      "avgActiveExperts": 1.63
+    },
+    {
+      "epoch": 6,
+      "taskLoss": 0.3883,
+      "loadBalanceLoss": 0.1834,
+      "trainAccPct": 96.3,
+      "testAccPct": 100,
+      "avgActiveExperts": 1.4
+    },
+    {
+      "epoch": 7,
+      "taskLoss": 0.2316,
+      "loadBalanceLoss": 0.1644,
+      "trainAccPct": 97.8,
+      "testAccPct": 100,
+      "avgActiveExperts": 1.3
+    },
+    {
+      "epoch": 8,
+      "taskLoss": 0.1734,
+      "loadBalanceLoss": 0.1593,
+      "trainAccPct": 99.3,
+      "testAccPct": 100,
+      "avgActiveExperts": 1.15
+    },
+    {
+      "epoch": 9,
+      "taskLoss": 0.172,
+      "loadBalanceLoss": 0.1515,
+      "trainAccPct": 99.3,
+      "testAccPct": 97.5,
+      "avgActiveExperts": 1.15
+    },
+    {
+      "epoch": 10,
+      "taskLoss": 0.1615,
+      "loadBalanceLoss": 0.1486,
+      "trainAccPct": 99.3,
+      "testAccPct": 97.5,
+      "avgActiveExperts": 1.15
+    },
+    {
+      "epoch": 11,
+      "taskLoss": 0.1573,
+      "loadBalanceLoss": 0.1434,
+      "trainAccPct": 98.5,
+      "testAccPct": 97.5,
+      "avgActiveExperts": 1.13
+    },
+    {
+      "epoch": 12,
+      "taskLoss": 0.1396,
+      "loadBalanceLoss": 0.1411,
+      "trainAccPct": 98.5,
+      "testAccPct": 100,
+      "avgActiveExperts": 1.1
+    },
+    {
+      "epoch": 13,
+      "taskLoss": 0.1215,
+      "loadBalanceLoss": 0.1501,
+      "trainAccPct": 99.3,
+      "testAccPct": 100,
+      "avgActiveExperts": 1.05
+    },
+    {
+      "epoch": 14,
+      "taskLoss": 0.1209,
+      "loadBalanceLoss": 0.1422,
+      "trainAccPct": 99.3,
+      "testAccPct": 100,
+      "avgActiveExperts": 1.05
+    },
+    {
+      "epoch": 15,
+      "taskLoss": 0.1335,
+      "loadBalanceLoss": 0.1441,
+      "trainAccPct": 99.3,
+      "testAccPct": 97.5,
+      "avgActiveExperts": 1.05
+    },
+    {
+      "epoch": 16,
+      "taskLoss": 0.1228,
+      "loadBalanceLoss": 0.1369,
+      "trainAccPct": 99.3,
+      "testAccPct": 100,
+      "avgActiveExperts": 1.02
+    },
+    {
+      "epoch": 17,
+      "taskLoss": 0.1145,
+      "loadBalanceLoss": 0.1473,
+      "trainAccPct": 99.3,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 18,
+      "taskLoss": 0.1123,
+      "loadBalanceLoss": 0.1405,
+      "trainAccPct": 99.3,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 19,
+      "taskLoss": 0.1121,
+      "loadBalanceLoss": 0.1406,
+      "trainAccPct": 99.3,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 20,
+      "taskLoss": 0.0952,
+      "loadBalanceLoss": 0.1393,
+      "trainAccPct": 99.3,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 21,
+      "taskLoss": 0.0923,
+      "loadBalanceLoss": 0.1457,
+      "trainAccPct": 99.3,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 22,
+      "taskLoss": 0.1032,
+      "loadBalanceLoss": 0.1522,
+      "trainAccPct": 100,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 23,
+      "taskLoss": 0.112,
+      "loadBalanceLoss": 0.1433,
+      "trainAccPct": 100,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 24,
+      "taskLoss": 0.1132,
+      "loadBalanceLoss": 0.145,
+      "trainAccPct": 100,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 25,
+      "taskLoss": 0.0878,
+      "loadBalanceLoss": 0.1481,
+      "trainAccPct": 100,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 26,
+      "taskLoss": 0.0857,
+      "loadBalanceLoss": 0.1439,
+      "trainAccPct": 100,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 27,
+      "taskLoss": 0.095,
+      "loadBalanceLoss": 0.147,
+      "trainAccPct": 100,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 28,
+      "taskLoss": 0.0817,
+      "loadBalanceLoss": 0.144,
+      "trainAccPct": 100,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 29,
+      "taskLoss": 0.1077,
+      "loadBalanceLoss": 0.1393,
+      "trainAccPct": 100,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 30,
+      "taskLoss": 0.1009,
+      "loadBalanceLoss": 0.1457,
+      "trainAccPct": 100,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 31,
+      "taskLoss": 0.1038,
+      "loadBalanceLoss": 0.1443,
+      "trainAccPct": 100,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    },
+    {
+      "epoch": 32,
+      "taskLoss": 0.0968,
+      "loadBalanceLoss": 0.1559,
+      "trainAccPct": 100,
+      "testAccPct": 100,
+      "avgActiveExperts": 1
+    }
+  ],
+  "checkpointPath": "/app/applet/HI/MODEL/MOE/moe_checkpoint.json"
+}

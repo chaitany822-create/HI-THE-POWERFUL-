@@ -1,0 +1,35 @@
+[
+  {
+    "recordId": "REG26-INT-TURING-MORPHOGEN",
+    "shardBucket": "shard_cf",
+    "taxonomyNodeId": "reg26_n_26_1",
+    "exactName": "Turing Reaction-Diffusion Morphogenesis (Mathematical Biology)",
+    "normalizedNameKey": "turing reaction-diffusion morphogenesis mathematical biology",
+    "contentHashSha256": "24f7bc77c265422e920f656e41f3d603d0668379df76560fe0022444e9857d51",
+    "informationType": "theory",
+    "knowledgeStatus": "strongly_supported",
+    "subjects": [
+      "Mathematical Biology",
+      "Nonlinear PDEs",
+      "Developmental Biology",
+      "Morphogenesis"
+    ],
+    "geoCountries": [],
+    "temporalEra": "contemporary",
+    "modalities": [
+      "text",
+      "mathematical_notation"
+    ],
+    "languages": [
+      "en"
+    ],
+    "independentSourceGroupsCount": 1,
+    "claimsCount": 1,
+    "mathematicalCount": 2,
+    "unresolvedQuestionsCount": 0,
+    "missingFieldsCount": 0,
+    "reviewRequired": false,
+    "safetyTier": "public_open",
+    "updatedAt": "2026-12-01T09:03:27.828Z"
+  }
+]

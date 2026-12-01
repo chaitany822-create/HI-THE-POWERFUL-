@@ -1,0 +1,22 @@
+[
+  {
+    "entityId": "REG05-ENT-randomized_controlled_clinical_trial",
+    "regionId": "HI-REG-05",
+    "entityType": "experiment",
+    "canonicalName": "Randomized Controlled Clinical Trial",
+    "aliases": [],
+    "attributes": {},
+    "temporalValidity": {
+      "era": "contemporary",
+      "asOfDate": "2026-11-23",
+      "isTimeDependent": false
+    },
+    "provenanceSourceIds": [
+      "src_consort_grade"
+    ],
+    "recordIds": [
+      "REG05-MED-EVIDENCE-HIERARCHY"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.824Z"
+  }
+]

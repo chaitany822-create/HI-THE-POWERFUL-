@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-17",
+  "codeName": "ECONOMICS_BUSINESS_FINANCE",
+  "title": "REGION 17 — Economics, Business and Finance",
+  "idPrefix": "REG17-",
+  "coupledLegacySystem": "HI-UKA",
+  "recordsCount": 0,
+  "entitiesCount": 0,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 3,
+  "updatedAt": "2026-12-01T09:03:27.840Z"
+}

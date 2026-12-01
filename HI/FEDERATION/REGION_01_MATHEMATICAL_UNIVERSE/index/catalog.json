@@ -1,0 +1,66 @@
+[
+  {
+    "recordId": "REG01-LINALG-SVD-ROOT",
+    "shardBucket": "shard_ef",
+    "taxonomyNodeId": "reg01_n_1_1_1",
+    "exactName": "Singular Value Decomposition (SVD) — Formal Framework",
+    "normalizedNameKey": "singular value decomposition svd formal framework",
+    "contentHashSha256": "f65fb4f2af5beb2e1cc94f4125ac2585cd570f437674a745dd6139cf95155103",
+    "informationType": "theory",
+    "knowledgeStatus": "established",
+    "subjects": [
+      "Mathematics",
+      "Linear Algebra",
+      "Numerical Analysis"
+    ],
+    "geoCountries": [],
+    "temporalEra": "contemporary",
+    "modalities": [
+      "text",
+      "mathematical_notation"
+    ],
+    "languages": [
+      "en"
+    ],
+    "independentSourceGroupsCount": 1,
+    "claimsCount": 1,
+    "mathematicalCount": 2,
+    "unresolvedQuestionsCount": 1,
+    "missingFieldsCount": 0,
+    "reviewRequired": false,
+    "safetyTier": "public_open",
+    "updatedAt": "2026-12-01T09:03:27.818Z"
+  },
+  {
+    "recordId": "REG01-LINALG-SVD-STABILITY",
+    "shardBucket": "shard_4a",
+    "taxonomyNodeId": "reg01_n_1_1_1",
+    "exactName": "Golub-Reinsch SVD — Numerical Conditioning & Backward Stability",
+    "normalizedNameKey": "golub-reinsch svd numerical conditioning backward stability",
+    "contentHashSha256": "bd21fa15374136c74ed4c9491c1f4af420ab04c1ce1ba26f9f4db0f8ba5cab03",
+    "informationType": "algorithm",
+    "knowledgeStatus": "established",
+    "subjects": [
+      "Mathematics",
+      "Numerical Stability",
+      "Scientific Computing"
+    ],
+    "geoCountries": [],
+    "temporalEra": "contemporary",
+    "modalities": [
+      "text",
+      "mathematical_notation"
+    ],
+    "languages": [
+      "en"
+    ],
+    "independentSourceGroupsCount": 1,
+    "claimsCount": 1,
+    "mathematicalCount": 1,
+    "unresolvedQuestionsCount": 0,
+    "missingFieldsCount": 0,
+    "reviewRequired": false,
+    "safetyTier": "public_open",
+    "updatedAt": "2026-12-01T09:03:27.820Z"
+  }
+]

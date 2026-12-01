@@ -1,0 +1,31 @@
+{
+  "docId": "online_3425ef230216f8",
+  "title": "James Webb Space Telescope",
+  "subjectDirectory": "COMPUTER_SCIENCE",
+  "sourceName": "HI Live Online Research (Wikipedia (en.wikipedia.org))",
+  "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+  "licence": "Reference attribution preserved (live online snapshot)",
+  "extractedTextPath": "HI/KNOWLEDGE_VAULT/COMPUTER_SCIENCE/EXTRACTED_TEXT/james_webb_space_telescope_online_3425ef230216f.txt",
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "chunkId": "online_3425ef230216f8_c0",
+      "docId": "online_3425ef230216f8",
+      "chunkIndex": 0,
+      "totalChunks": 1,
+      "title": "James Webb Space Telescope",
+      "subjectDir": "COMPUTER_SCIENCE",
+      "subject": "James Webb Space Telescope",
+      "sourceId": "hi_live_online_research",
+      "sourceName": "HI Live Online Research (Wikipedia (en.wikipedia.org))",
+      "author": "Wikipedia (en.wikipedia.org)",
+      "publicationDate": "2026-11-24",
+      "licence": "Reference attribution preserved (live online snapshot)",
+      "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+      "extractedTextPath": "HI/KNOWLEDGE_VAULT/COMPUTER_SCIENCE/EXTRACTED_TEXT/james_webb_space_telescope_online_3425ef230216f.txt",
+      "headingHint": "James Webb Space Telescope",
+      "wordCount": 239,
+      "text": "[Wikipedia (en.wikipedia.org) (2026-11-24)] James Webb Space Telescope: The James Webb Space Telescope (JWST) is a space telescope designed to conduct infrared astronomy. It is the largest telescope in space, and is equipped with high-resolution and high-sensitivity instruments, allowing it to view objects too old, distant, or faint for the Hubble Space Telescope. (URL: https://en.wikipedia.org/wiki/James_Webb_Space_Telescope) [Wikipedia (en.wikipedia.org) (2026-11-24)] James Webb Space Telescope sunshield: The James Webb Space Telescope (JWST) sunshield is a passive thermal control system deployed post-launch to shield the telescope and instrumentation from the light and heat of the Sun, Earth, and Moon. By keeping the telescope and instruments in permanent shadow, it allows them to cool to their design temperature of 40 kelvins (−233 °C; −388 °F). Its intricate deployment was successfully completed on January 4, 2022, ten days after launch, when it was more than 0.8 million kilometers (500,000 mi) away from Earth. (URL: https://en.wikipedia.org/wiki/James_Webb_Space_Telescope_sunshield) [Wikipedia (en.wikipedia.org) (2026-11-24)] Timeline of the James Webb Space Telescope: The James Webb Space Telescope (JWST) is an international 21st-century space observatory that was launched on 25 December 2021. It is intended to be the premier observatory of the 2020s, combining the largest mirror yet on a near-infrared space telescope with a suite of technologically advanced instruments from around the world. The telescope is designed to last at least five and a half years (six months calibration plus five years science operations), but with a goal of ten years. (URL: https://en.wikipedia.org/wiki/Timeline_of_the_James_Webb_Space_Telescope)"
+    }
+  ]
+}

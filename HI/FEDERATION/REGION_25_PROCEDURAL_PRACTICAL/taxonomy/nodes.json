@@ -1,0 +1,42 @@
+[
+  {
+    "nodeId": "reg25_n_25_1",
+    "regionId": "HI-REG-25",
+    "code": "25.1",
+    "name": "Scientific Laboratory & Cleanroom Standard Protocols",
+    "parentId": null,
+    "depth": 0,
+    "description": "Reproducible wet-lab, metrology, optical alignment & calibration checklists.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.199Z"
+  },
+  {
+    "nodeId": "reg25_n_25_2",
+    "regionId": "HI-REG-25",
+    "code": "25.2",
+    "name": "Engineering Maintenance, Diagnostics & Manufacturing Workflows",
+    "parentId": null,
+    "depth": 0,
+    "description": "Preventive diagnostics, CNC tolerances, fault isolation procedures.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.199Z"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "nodeId": "reg03_n_3_1",
+    "regionId": "HI-REG-03",
+    "code": "3.1",
+    "name": "Molecular Structure, Bonding & Quantum/Computational Chemistry",
+    "parentId": null,
+    "depth": 0,
+    "description": "Molecular orbitals, stereochemistry, DFT & transition-state surfaces.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.177Z"
+  },
+  {
+    "nodeId": "reg03_n_3_2",
+    "regionId": "HI-REG-03",
+    "code": "3.2",
+    "name": "Reaction Mechanisms, Kinetics & Catalysis",
+    "parentId": null,
+    "depth": 0,
+    "description": "Elementary steps, Arrhenius/Eyring barriers, homogeneous/heterogeneous catalysis.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.177Z"
+  },
+  {
+    "nodeId": "reg03_n_3_3",
+    "regionId": "HI-REG-03",
+    "code": "3.3",
+    "name": "Chemical Thermodynamics, Electrochemistry & Spectroscopy",
+    "parentId": null,
+    "depth": 0,
+    "description": "Gibbs free energy, Nernst potentials, NMR/IR/Mass spectrometry.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.177Z"
+  },
+  {
+    "nodeId": "reg03_n_3_4",
+    "regionId": "HI-REG-03",
+    "code": "3.4",
+    "name": "Organic, Inorganic, Biochemistry & Materials Chemistry",
+    "parentId": null,
+    "depth": 0,
+    "description": "Synthesis pathways, coordination complexes, enzyme chemistry, MOFs & polymers.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.177Z"
+  }
+]

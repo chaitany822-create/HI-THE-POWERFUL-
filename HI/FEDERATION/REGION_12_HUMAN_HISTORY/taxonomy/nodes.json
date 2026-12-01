@@ -1,0 +1,62 @@
+[
+  {
+    "nodeId": "reg12_n_12_1",
+    "regionId": "HI-REG-12",
+    "code": "12.1",
+    "name": "Prehistory, Bronze Age & Ancient Civilizations",
+    "parentId": null,
+    "depth": 0,
+    "description": "Indus Valley, Mesopotamia, Egypt, Shang/Zhou, Mediterranean antiquity.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.186Z"
+  },
+  {
+    "nodeId": "reg12_n_12_2",
+    "regionId": "HI-REG-12",
+    "code": "12.2",
+    "name": "Medieval, Early Modern & Silk Road Interactions",
+    "parentId": null,
+    "depth": 0,
+    "description": "Trade networks, scientific transmission, imperial & agrarian institutions.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.186Z"
+  },
+  {
+    "nodeId": "reg12_n_12_3",
+    "regionId": "HI-REG-12",
+    "code": "12.3",
+    "name": "Modern Global, Economic, Technological & Migration History",
+    "parentId": null,
+    "depth": 0,
+    "description": "Industrialization, decolonization, demographic shifts, documented primary treaties.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.186Z"
+  }
+]

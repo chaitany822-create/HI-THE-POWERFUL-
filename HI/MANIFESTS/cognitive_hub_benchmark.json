@@ -1,0 +1,101 @@
+{
+  "executedAt": "2026-11-27T12:07:40.216Z",
+  "totalCases": 10,
+  "passed": 10,
+  "failed": 0,
+  "passRatePct": 100,
+  "totalDurationMs": 4331,
+  "askAiGeminiInvocationsBefore": 0,
+  "askAiGeminiInvocationsAfter": 0,
+  "geminiAskAiIsolationVerified": false,
+  "runtimeDeviceLabel": "CPU (2 vCPU threads, 4.0 GiB RAM, 0 GPUs)",
+  "nativeTransformerParams": 858368,
+  "cases": [
+    {
+      "caseId": "BM_01_EXACT_INSTRUCTION_COMPLIANCE",
+      "category": "Instruction & Format Restraint",
+      "passed": true,
+      "latencyMs": 10,
+      "pathway": "ask_ai_exact_constraint",
+      "metricsSummary": "exactMatch=true, noVisual=true"
+    },
+    {
+      "caseId": "BM_02_EXACT_MATH_WARP_PRUNING",
+      "category": "Symbolic Math & Warp Router",
+      "passed": true,
+      "latencyMs": 13,
+      "pathway": "deterministic_math_physics",
+      "warpComplexity": "deterministic_formal",
+      "metricsSummary": "det=5(true), warpSkippedNeuralSampling=true, wormholeLinks=1"
+    },
+    {
+      "caseId": "BM_03_PHYSICS_RK4_QUANTUM_SIM",
+      "category": "Physics & Quantum Simulation",
+      "passed": true,
+      "latencyMs": 410,
+      "pathway": "formal_logic_causal",
+      "warpComplexity": "deterministic_formal",
+      "metricsSummary": "bellProb=0.5+concurrence(true)"
+    },
+    {
+      "caseId": "BM_04_INDUCTIVE_SEQUENCE_PATTERN",
+      "category": "Inductive Pattern Generalization",
+      "passed": true,
+      "latencyMs": 250,
+      "pathway": "ask_ai_pattern_generalizer",
+      "warpComplexity": "deterministic_formal",
+      "metricsSummary": "predicted42=true"
+    },
+    {
+      "caseId": "BM_05_CONTEXT_FOLLOWUP_CONTINUITY",
+      "category": "Multi-Turn Conversation Memory",
+      "passed": true,
+      "latencyMs": 598,
+      "pathway": "ask_ai_science_physics_engine",
+      "warpComplexity": "deterministic_formal",
+      "metricsSummary": "resolvedGamma(0.6c)=1.25(true)"
+    },
+    {
+      "caseId": "BM_06_LOCAL_VAULT_NLI_CONTRADICTION",
+      "category": "Local Knowledge & NLI Verifier",
+      "passed": true,
+      "latencyMs": 251,
+      "pathway": "deterministic_math_physics",
+      "warpComplexity": "deterministic_formal",
+      "metricsSummary": "contradictionFlagged=true"
+    },
+    {
+      "caseId": "BM_07_OFFLINE_GUARD_AND_LIVE_ONLINE_ACQUISITION",
+      "category": "Online Gap Acquisition & Offline Guard",
+      "passed": true,
+      "latencyMs": 1363,
+      "pathway": "online_live_acquisition",
+      "metricsSummary": "offlineBlocked=true, liveFindings=6, consensus=multi_source_corroborated, zeroGeminiUrls=true"
+    },
+    {
+      "caseId": "BM_08_IMAGE_FACTORY_IMPERATIVE_AND_RESTRAINT",
+      "category": "Offline Image Factory",
+      "passed": true,
+      "latencyMs": 1113,
+      "pathway": "offline_image_factory",
+      "warpComplexity": "multimodal_hybrid",
+      "metricsSummary": "bareRaytracer=true, mathNoImg=true, greetBadge=true"
+    },
+    {
+      "caseId": "BM_09_NATIVE_TRANSFORMER_KV_STREAM",
+      "category": "KV-Cache Token Streaming",
+      "passed": true,
+      "latencyMs": 97,
+      "pathway": "native_transformer_kv",
+      "metricsSummary": "deltas=16, completionTokens=16, tok/s=175.8"
+    },
+    {
+      "caseId": "BM_10_JSONL_CORPUS_AND_SCALING_BLUEPRINT",
+      "category": "Dataset & Scaling Governance",
+      "passed": true,
+      "latencyMs": 225,
+      "pathway": "llm_scaling_blueprint",
+      "metricsSummary": "jsonlRecords=250, cpuParams=858368, gpuTiersHonest=true"
+    }
+  ]
+}

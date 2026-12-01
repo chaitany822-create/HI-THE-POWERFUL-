@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-03",
+  "codeName": "CHEMICAL_UNIVERSE",
+  "title": "REGION 03 — Chemical Universe",
+  "idPrefix": "REG03-",
+  "coupledLegacySystem": "HI-UKA",
+  "recordsCount": 1,
+  "entitiesCount": 1,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 4,
+  "updatedAt": "2026-12-01T09:03:27.832Z"
+}

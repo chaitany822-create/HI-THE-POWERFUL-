@@ -1,0 +1,12 @@
+{
+  "modelName": "HI-Micro-Native",
+  "activeCheckpointId": "stage2-sft-awarpworm",
+  "parameterCount": 858368,
+  "weightsSizeBytes": 3433472,
+  "weightsFormat": "Float32Array little-endian (weights.f32)",
+  "trainedFromScratch": true,
+  "externalLLMWeightsUsed": false,
+  "updatedAt": "2026-11-28T08:45:07.485Z",
+  "stage": "stage2-sft-awarpworm",
+  "valLoss": 6.2955
+}

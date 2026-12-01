@@ -1,0 +1,50 @@
+{
+  "docId": "doc_wikipedia_api_97af7ca4e0",
+  "title": "Chemical reaction",
+  "subjectDirectory": "CHEMISTRY",
+  "subject": "CHEMISTRY",
+  "language": "en",
+  "wordCount": 6484,
+  "headings": [],
+  "definitions": [
+    "A chemical reaction is a process that leads to the chemical transformation of one set of chemical substances to another.",
+    "Activation energy, which is defined as the amount of energy required to make the reaction start and carry on spontaneously.",
+    "==== Forward reactions ==== Reactions that proceed in the forward direction (from left to right) to approach equilibrium are often called spontaneous reactions, that is, ΔG is negative, which means that if they occur at constant temperature and pressure, they decrease the Gibbs free energy of the reaction.",
+    "==== Backward reactions ==== Reactions that proceed in the backward direction to approach equilibrium are often called non-spontaneous reactions, that is, ΔG is positive, which means that if they occur at constant temperature and pressure, they increase the Gibbs free energy of the reaction."
+  ],
+  "equations": [
+    "Evolution of a gas Formation of a precipitate Change in temperature Change in state Change in colour Change in mass == Equations ==",
+    "a A + b B → c C + d D",
+    "== Reaction types == === Four basic types === ==== Synthesis ====",
+    "==== Decomposition ====",
+    "==== Single displacement ====",
+    "==== Double displacement ====",
+    "=== Forward and backward reactions ===",
+    "==== Forward reactions ====",
+    "==== Backward reactions ====",
+    "CO2carbondioxide + H2O water + photonslight energy → [CH2O]carbohydrate + O2 oxygen",
+    "=== Oxidation and reduction ===",
+    "=== Combustion ===",
+    "=== Complexation ===",
+    "=== Precipitation ===",
+    "=== Solid-state reactions ===",
+    "=== Reactions at the solid/gas interface ===",
+    "=== Photochemical reactions ===",
+    "=== Substitution ===",
+    "Reactions during the chain reaction of radical substitution === Addition and elimination ===",
+    "=== Other organic reaction mechanisms ===",
+    "Mass balance Microscopic reversibility Organic reaction Reaction progress kinetic analysis Reversible reaction == References =="
+  ],
+  "tables": [],
+  "codeBlocks": [],
+  "examples": [
+    "For example, an increase in pressure due to decreasing volume causes the reaction to shift to the side with fewer moles of gas.",
+    "For example, the water gas shift reaction:",
+    "In practice, the transfer of electrons will always change the oxidation state, but there are many reactions that are classed as \"redox\" even though no electron transfer occurs (such as those involving covalent bonds).",
+    "For instance, the combustion of 1 mole (114 g) of octane in oxygen: CA8HA18(l)+252OA2(g)⟶8COA2(g)+9HA2O(g) releases 5500 kJ.",
+    "For example, in the electrophilic addition of hydrogen bromide, an electrophile (proton) attacks the double bond forming a carbocation, which then reacts with the nucleophile (bromine).",
+    "For example, the [4+2] Diels-Alder reactions can be assisted by heat whereas the [2+2] cycloaddition is selectively induced by light.",
+    "For example, the thermite reaction is used to generate light and heat in pyrotechnics and welding."
+  ],
+  "references": []
+}

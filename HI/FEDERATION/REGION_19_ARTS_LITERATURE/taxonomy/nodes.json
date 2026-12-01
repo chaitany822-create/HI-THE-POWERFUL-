@@ -1,0 +1,42 @@
+[
+  {
+    "nodeId": "reg19_n_19_1",
+    "regionId": "HI-REG-19",
+    "code": "19.1",
+    "name": "World Literature, Poetics & Textual Criticism",
+    "parentId": null,
+    "depth": 0,
+    "description": "Classical epics, modernist movements, narratology, philology.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.192Z"
+  },
+  {
+    "nodeId": "reg19_n_19_2",
+    "regionId": "HI-REG-19",
+    "code": "19.2",
+    "name": "Visual Arts, Musicology, Architecture & Design",
+    "parentId": null,
+    "depth": 0,
+    "description": "Pigment conservation, counterpoint harmony, structural aesthetics, cinema history.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.192Z"
+  }
+]

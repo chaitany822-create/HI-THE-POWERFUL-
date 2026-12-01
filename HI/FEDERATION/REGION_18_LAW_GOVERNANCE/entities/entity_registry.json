@@ -1,0 +1,23 @@
+[
+  {
+    "entityId": "REG18-ENT-supreme_court_of_india",
+    "regionId": "HI-REG-18",
+    "entityType": "organization",
+    "canonicalName": "Supreme Court of India",
+    "aliases": [],
+    "attributes": {},
+    "temporalValidity": {
+      "era": "contemporary",
+      "validFrom": "1973-04-24",
+      "asOfDate": "2026-11-23",
+      "isTimeDependent": true
+    },
+    "provenanceSourceIds": [
+      "src_sci_1973"
+    ],
+    "recordIds": [
+      "REG18-LAW-BASIC-STRUCTURE-IN"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.827Z"
+  }
+]

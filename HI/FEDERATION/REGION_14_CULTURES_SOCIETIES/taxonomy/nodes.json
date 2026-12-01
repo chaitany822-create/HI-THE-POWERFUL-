@@ -1,0 +1,42 @@
+[
+  {
+    "nodeId": "reg14_n_14_1",
+    "regionId": "HI-REG-14",
+    "code": "14.1",
+    "name": "Cultural & Social Anthropology, Heritage & Traditions",
+    "parentId": null,
+    "depth": 0,
+    "description": "Comparative kinship, intangible heritage, material traditions with context.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.187Z"
+  },
+  {
+    "nodeId": "reg14_n_14_2",
+    "regionId": "HI-REG-14",
+    "code": "14.2",
+    "name": "Sociology, Demography & Collective Social Dynamics",
+    "parentId": null,
+    "depth": 0,
+    "description": "Institutional stratification, urbanization, demographic transition data.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.187Z"
+  }
+]

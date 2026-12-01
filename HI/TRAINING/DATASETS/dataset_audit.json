@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-11-21T14:49:35.652Z",
+  "datasetsDir": "HI/TRAINING/DATASETS",
+  "counts": {
+    "neural_routing": {
+      "total": 1433,
+      "train": 995,
+      "val": 209,
+      "locked_test": 229
+    },
+    "hallucination_nli": {
+      "total": 840,
+      "train": 588,
+      "val": 111,
+      "locked_test": 141
+    },
+    "conversational_intelligence": {
+      "total": 550,
+      "train": 375,
+      "val": 80,
+      "locked_test": 95
+    },
+    "multidisciplinary_reasoning": {
+      "total": 120,
+      "train": 72,
+      "val": 24,
+      "locked_test": 24
+    },
+    "domain_benchmarks": {
+      "total": 550,
+      "train": 292,
+      "val": 110,
+      "locked_test": 148
+    },
+    "encoder_triplets": {
+      "total": 1326,
+      "train": 976,
+      "val": 198,
+      "locked_test": 152
+    }
+  },
+  "canaryCount": 200,
+  "leakageChecks": {
+    "crossSplitExactShaOverlap": 0,
+    "crossSplitNearDuplicateCount": 0,
+    "zeroLeakageVerified": true
+  },
+  "domainCoverage": {
+    "Mathematics": 55,
+    "Physics": 55,
+    "Chemistry": 55,
+    "Biology": 55,
+    "Computer Science": 55,
+    "AI & ML": 55,
+    "Engineering": 55,
+    "Medicine & Health": 55,
+    "Economics & Civic": 55,
+    "Language & Logic": 55
+  },
+  "languageCoverage": {
+    "en": 424,
+    "hi": 14,
+    "gu": 14,
+    "es": 14,
+    "fr": 14,
+    "de": 14,
+    "ja": 14,
+    "pt": 14,
+    "ar": 14,
+    "zh": 14
+  },
+  "filesWritten": [
+    "HI/TRAINING/DATASETS/neural_routing.json",
+    "HI/TRAINING/DATASETS/hallucination_nli.json",
+    "HI/TRAINING/DATASETS/conversational_intelligence.json",
+    "HI/TRAINING/DATASETS/multidisciplinary_reasoning.json",
+    "HI/TRAINING/DATASETS/domain_benchmarks.json",
+    "HI/TRAINING/DATASETS/encoder_triplets.json",
+    "HI/TRAINING/DATASETS/canary_regression.json"
+  ]
+}

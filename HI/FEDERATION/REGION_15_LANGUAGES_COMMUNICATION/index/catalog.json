@@ -1,0 +1,36 @@
+[
+  {
+    "recordId": "REG15-LNG-PRAMANA-EPISTEMIC",
+    "shardBucket": "shard_12",
+    "taxonomyNodeId": "reg15_n_15_2",
+    "exactName": "Pramana (Epistemic Means of Valid Knowledge across Sanskrit, Hindi & Gujarati)",
+    "normalizedNameKey": "pramana epistemic means of valid knowledge across sanskrit hindi gujarati",
+    "contentHashSha256": "eb479bba087bcfda4cc703b9c21f0e6c677c53c09b7d950dce0908c92407b58d",
+    "informationType": "concept",
+    "knowledgeStatus": "established",
+    "subjects": [
+      "Linguistics",
+      "Philosophy",
+      "Multilingual Terminology"
+    ],
+    "geoCountries": [],
+    "temporalEra": "historical",
+    "modalities": [
+      "text"
+    ],
+    "languages": [
+      "en",
+      "sa",
+      "hi",
+      "gu"
+    ],
+    "independentSourceGroupsCount": 1,
+    "claimsCount": 1,
+    "mathematicalCount": 0,
+    "unresolvedQuestionsCount": 0,
+    "missingFieldsCount": 0,
+    "reviewRequired": false,
+    "safetyTier": "public_open",
+    "updatedAt": "2026-12-01T09:03:27.826Z"
+  }
+]

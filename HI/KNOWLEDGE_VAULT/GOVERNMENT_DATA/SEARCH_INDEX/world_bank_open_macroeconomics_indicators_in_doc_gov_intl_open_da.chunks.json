@@ -1,0 +1,31 @@
+{
+  "docId": "doc_gov_intl_open_da_428efcfe28",
+  "title": "World Bank Open Macroeconomics Indicators (India Population)",
+  "subjectDirectory": "GOVERNMENT_DATA",
+  "sourceName": "NASA, World Bank, WHO & data.gov.in Open APIs",
+  "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.TOTL?format=json&per_page=10",
+  "licence": "CC-BY 4.0 (World Bank)",
+  "extractedTextPath": "HI/KNOWLEDGE_VAULT/GOVERNMENT_DATA/EXTRACTED_TEXT/world_bank_open_macroeconomics_indicators_in_doc_gov_intl_open_da.txt",
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "chunkId": "doc_gov_intl_open_da_428efcfe28_c0",
+      "docId": "doc_gov_intl_open_da_428efcfe28",
+      "chunkIndex": 0,
+      "totalChunks": 1,
+      "title": "World Bank Open Macroeconomics Indicators (India Population)",
+      "subjectDir": "GOVERNMENT_DATA",
+      "subject": "GOVERNMENT DATA",
+      "sourceId": "gov_intl_open_data",
+      "sourceName": "NASA, World Bank, WHO & data.gov.in Open APIs",
+      "author": "NASA, World Bank, WHO & data.gov.in Open APIs",
+      "publicationDate": "2024-2026",
+      "licence": "CC-BY 4.0 (World Bank)",
+      "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.TOTL?format=json&per_page=10",
+      "extractedTextPath": "HI/KNOWLEDGE_VAULT/GOVERNMENT_DATA/EXTRACTED_TEXT/world_bank_open_macroeconomics_indicators_in_doc_gov_intl_open_da.txt",
+      "headingHint": "World Bank Open Macroeconomics Indicators (India Population)",
+      "wordCount": 67,
+      "text": "page: 1 pages: 7 per_page: 10 total: 66 sourceid: 2 lastupdated: 2026-11-11 id: SP.POP.TOTL value: Population, total id: IN value: India countryiso3code: IND date: 2025 value: 1463865525 unit: obs_status: decimal: 0 date: 2024 value: 1450935791 date: 2023 value: 1438069596 date: 2022 value: 1425423212 date: 2021 value: 1414203896 date: 2020 value: 1402617695 date: 2019 value: 1389030312 date: 2018 value: 1374659064 date: 2017 value: 1359657400 date: 2016 value: 1343944296"
+    }
+  ]
+}

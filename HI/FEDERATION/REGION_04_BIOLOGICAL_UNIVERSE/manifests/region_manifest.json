@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-04",
+  "codeName": "BIOLOGICAL_UNIVERSE",
+  "title": "REGION 04 — Biological Universe",
+  "idPrefix": "REG04-",
+  "coupledLegacySystem": "HI-UKA",
+  "recordsCount": 0,
+  "entitiesCount": 0,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 4,
+  "updatedAt": "2026-12-01T09:03:27.833Z"
+}

@@ -1,0 +1,1210 @@
+[
+  {
+    "nodeId": "uka_A_pure_applied_math",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "A",
+    "name": "Pure and Applied Mathematics",
+    "parentId": null,
+    "depth": 0,
+    "description": "Number theory, analysis, geometry, probability, combinatorics, mathematical physics & foundations.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [
+      "uka_A_number_theory_logic",
+      "uka_A_analysis_probability"
+    ],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_A_number_theory_logic",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "A.1",
+    "name": "Number Theory & Foundations",
+    "parentId": "uka_A_pure_applied_math",
+    "depth": 1,
+    "description": "Primes, Diophantine equations, incompleteness theorems, set theory.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_A_analysis_probability",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "A.2",
+    "name": "Analysis, Differential Equations & Probability",
+    "parentId": "uka_A_pure_applied_math",
+    "depth": 1,
+    "description": "Real/complex analysis, measure theory, PDEs, Bayes theorem & stochastic processes.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_B_physics",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "B",
+    "name": "Physics",
+    "parentId": null,
+    "depth": 0,
+    "description": "Classical mechanics, thermodynamics, electromagnetism, relativity, quantum mechanics & condensed matter.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [
+      "uka_B_classical_thermo",
+      "uka_B_quantum_relativity"
+    ],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_B_classical_thermo",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "B.1",
+    "name": "Classical Mechanics & Thermodynamics",
+    "parentId": "uka_B_physics",
+    "depth": 1,
+    "description": "Newtonian laws, Lagrangian/Hamiltonian dynamics, entropy & statistical mechanics.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_B_quantum_relativity",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "B.2",
+    "name": "Quantum Physics & Relativity",
+    "parentId": "uka_B_physics",
+    "depth": 1,
+    "description": "Wavefunctions, QED, special and general relativity spacetime curvature.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_C_chemistry",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "C",
+    "name": "Chemistry",
+    "parentId": null,
+    "depth": 0,
+    "description": "Atomic structure, chemical bonding, thermodynamics, kinetics, organic/inorganic & analytical chemistry.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_D_biology",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "D",
+    "name": "Biology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Cell biology, evolutionary biology, metabolism, botany, zoology, microbiology & systems biology.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [
+      "uka_D_cellular_metabolism"
+    ],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_D_cellular_metabolism",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "D.1",
+    "name": "Cellular Bioenergetics & Photosynthesis",
+    "parentId": "uka_D_biology",
+    "depth": 1,
+    "description": "Photosynthetic carbon fixation, glycolysis, oxidative phosphorylation & organelles.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_E_medicine_health",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "E",
+    "name": "Medicine and Health Sciences",
+    "parentId": null,
+    "depth": 0,
+    "description": "Clinical pathology, epidemiology, pharmacology, immunology, public health & evidence-based trials.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_F_anatomy_physiology",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "F",
+    "name": "Anatomy and Physiology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Organ systems, neurophysiology, cardiovascular & endocrine homeostasis.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_G_genetics_molecular",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "G",
+    "name": "Genetics and Molecular Biology",
+    "parentId": null,
+    "depth": 0,
+    "description": "DNA replication, gene regulation, epigenetics, Mendelian genetics & CRISPR editing.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_H_earth_sciences",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "H",
+    "name": "Earth Sciences",
+    "parentId": null,
+    "depth": 0,
+    "description": "Geophysics, planetary cycles, biogeochemistry & paleoclimatology.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_I_geology",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "I",
+    "name": "Geology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Plate tectonics, mineralogy, stratigraphy, volcanology & petrology.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_J_geography",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "J",
+    "name": "Geography",
+    "parentId": null,
+    "depth": 0,
+    "description": "Physical geomorphology, human spatial patterns, cartography & hydrology.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_K_meteorology",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "K",
+    "name": "Meteorology and Atmospheric Sciences",
+    "parentId": null,
+    "depth": 0,
+    "description": "Atmospheric thermodynamics, synoptic circulation, radiative forcing & climate science.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_L_oceanography",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "L",
+    "name": "Oceanography",
+    "parentId": null,
+    "depth": 0,
+    "description": "Thermohaline circulation, marine chemistry, tidal dynamics & deep-sea ecosystems.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_M_astronomy_astrophysics",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "M",
+    "name": "Astronomy and Astrophysics",
+    "parentId": null,
+    "depth": 0,
+    "description": "Stellar nucleosynthesis, exoplanets, orbital dynamics, black holes & observational spectra.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_N_cosmology",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "N",
+    "name": "Cosmology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Lambda-CDM expansion, cosmic microwave background, nucleosynthesis & dark energy hypotheses.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_O_environmental_science",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "O",
+    "name": "Environmental Science",
+    "parentId": null,
+    "depth": 0,
+    "description": "Pollutant fate, watershed remediation, energy-environment trade-offs & sustainability.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_P_ecology_biodiversity",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "P",
+    "name": "Ecology and Biodiversity",
+    "parentId": null,
+    "depth": 0,
+    "description": "Trophic cascades, biomes, conservation biology & population dynamics.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_Q_computer_science",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "Q",
+    "name": "Computer Science",
+    "parentId": null,
+    "depth": 0,
+    "description": "Theory of computation, complexity classes, programming language semantics & scientific impact.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_R_ai_machine_learning",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "R",
+    "name": "Artificial Intelligence and Machine Learning",
+    "parentId": null,
+    "depth": 0,
+    "description": "Statistical learning theory, representation spaces, cognition benchmarks & AI societal studies.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_S_history",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "S",
+    "name": "History and Historical Research",
+    "parentId": null,
+    "depth": 0,
+    "description": "Ancient, medieval, early modern & contemporary world history grounded in primary historiography.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_T_archaeology",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "T",
+    "name": "Archaeology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Material culture, radiometric stratigraphy, Bronze Age civilizations & ancient urbanism.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_U_anthropology",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "U",
+    "name": "Anthropology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Cultural, biological, linguistic & paleoanthropological human evolution and kinship.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_V_sociology",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "V",
+    "name": "Sociology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Social stratification, institutions, collective action & demographic social structure.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_W_psychology",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "W",
+    "name": "Psychology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Developmental, behavioral, perceptual, clinical & experimental empirical psychology.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_X_cognitive_science",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "X",
+    "name": "Cognitive Science",
+    "parentId": null,
+    "depth": 0,
+    "description": "Working memory, cognitive load, reasoning biases, attention & computational mind models.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_Y_philosophy",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "Y",
+    "name": "Philosophy",
+    "parentId": null,
+    "depth": 0,
+    "description": "Metaphysics, ethics, philosophy of science, aesthetics & comparative philosophical traditions.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_Z_logic_epistemology",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "Z",
+    "name": "Logic and Epistemology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Formal deductive/inductive logic, modal logic, falsifiability & justification theory.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AA_linguistics",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AA",
+    "name": "Linguistics and Language Sciences",
+    "parentId": null,
+    "depth": 0,
+    "description": "Phonetics, morphology, syntax, semantics, pragmatics & comparative language families.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AB_literature",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AB",
+    "name": "Literature and Literary Studies",
+    "parentId": null,
+    "depth": 0,
+    "description": "World literary traditions, poetics, narrative theory & textual criticism.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AC_arts_visual",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AC",
+    "name": "Arts and Visual Culture",
+    "parentId": null,
+    "depth": 0,
+    "description": "Art history, painting, sculpture, visual semiotics & conservation.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AD_music",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AD",
+    "name": "Music and Musicology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Harmonic acoustics, counterpoint, ethnomusicology & historical notation.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AE_architecture_design",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AE",
+    "name": "Architecture and Design",
+    "parentId": null,
+    "depth": 0,
+    "description": "Vernacular/classical architecture, urban morphology, ergonomics & sustainable design.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AF_economics",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AF",
+    "name": "Economics",
+    "parentId": null,
+    "depth": 0,
+    "description": "Microeconomic equilibrium, welfare deadweight loss, macroeconomics, game theory & development.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AG_finance",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AG",
+    "name": "Finance",
+    "parentId": null,
+    "depth": 0,
+    "description": "Asset pricing, monetary policy transmission, banking stability & risk diversification.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AH_business_mgmt",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AH",
+    "name": "Business and Management",
+    "parentId": null,
+    "depth": 0,
+    "description": "Organizational theory, operations strategy, corporate governance & accounting standards.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AI_political_science",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AI",
+    "name": "Political Science",
+    "parentId": null,
+    "depth": 0,
+    "description": "Comparative institutions, voting systems, constitutional separation of powers & federalism.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AJ_law_jurisprudence",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AJ",
+    "name": "Law and Jurisprudence",
+    "parentId": null,
+    "depth": 0,
+    "description": "Constitutional law, statutory interpretation, international treaties & legal epistemology.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AK_international_relations",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AK",
+    "name": "International Relations",
+    "parentId": null,
+    "depth": 0,
+    "description": "Diplomatic history, trade regimes, security treaties & global multilateral institutions.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AL_education",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AL",
+    "name": "Education and Learning Sciences",
+    "parentId": null,
+    "depth": 0,
+    "description": "Pedagogy, curriculum standards (including NCERT foundations), mastery assessment & cognitive scaffolding.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AM_agriculture_food",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AM",
+    "name": "Agriculture and Food Sciences",
+    "parentId": null,
+    "depth": 0,
+    "description": "Agronomy, soil chemistry, crop breeding, post-harvest science & irrigation sustainability.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AN_veterinary",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AN",
+    "name": "Veterinary Sciences",
+    "parentId": null,
+    "depth": 0,
+    "description": "Comparative animal pathology, zoonotic epidemiology & livestock health.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AO_nutrition",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AO",
+    "name": "Nutrition and Food Technology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Macronutrient metabolism, micronutrient deficiencies, food preservation & safety toxicology.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AP_religion",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AP",
+    "name": "Religion and Religious Studies",
+    "parentId": null,
+    "depth": 0,
+    "description": "Comparative historical religions, textual philology, ethics & ritual traditions.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AQ_mythology_folklore",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AQ",
+    "name": "Mythology and Folklore",
+    "parentId": null,
+    "depth": 0,
+    "description": "Comparative motif taxonomies, oral epics, cultural symbolism & folkloristics.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AR_communication",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AR",
+    "name": "Communication and Journalism",
+    "parentId": null,
+    "depth": 0,
+    "description": "Rhetoric, investigative verification standards, mass communication models & press ethics.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AS_media_studies",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AS",
+    "name": "Media Studies",
+    "parentId": null,
+    "depth": 0,
+    "description": "Digital public spheres, archival preservation, cinema theory & information ecosystems.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AT_sports_science",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AT",
+    "name": "Sports and Sports Science",
+    "parentId": null,
+    "depth": 0,
+    "description": "Exercise physiology, VO2 max biomechanics, injury prevention & performance nutrition.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AU_cultural_studies",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AU",
+    "name": "Cultural Studies",
+    "parentId": null,
+    "depth": 0,
+    "description": "Material & intangible heritage, comparative cultural anthropology & global diasporas.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AV_demography",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AV",
+    "name": "Demography and Population Studies",
+    "parentId": null,
+    "depth": 0,
+    "description": "Demographic transitions, age-structure pyramids, fertility, mortality & migration models.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AW_urban_regional",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AW",
+    "name": "Urban and Regional Studies",
+    "parentId": null,
+    "depth": 0,
+    "description": "Urban morphology, heat islands, transit land use & municipal resilience.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AX_public_admin",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AX",
+    "name": "Public Administration",
+    "parentId": null,
+    "depth": 0,
+    "description": "Fiscal policy execution, public service delivery, regulatory auditing & crisis triage.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AY_transportation",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AY",
+    "name": "Transportation Studies",
+    "parentId": null,
+    "depth": 0,
+    "description": "Multimodal logistics, rail/maritime corridors, traffic flow theory & decarbonization.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_AZ_interdisciplinary",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "AZ",
+    "name": "Interdisciplinary Research",
+    "parentId": null,
+    "depth": 0,
+    "description": "Climate-health-economy coupling, history of science & socio-technical transitions.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_BA_scientific_discoveries",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "BA",
+    "name": "Scientific Discoveries and Historical Developments",
+    "parentId": null,
+    "depth": 0,
+    "description": "Primary chronicle of empirical breakthroughs, paradigm shifts & instrumentation milestones.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_BB_unsolved_problems",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "BB",
+    "name": "Unsolved Problems and Emerging Research",
+    "parentId": null,
+    "depth": 0,
+    "description": "Open Millennium problems, quantum gravity, origin of life, consciousness & long-term unknowns.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  },
+  {
+    "nodeId": "uka_BC_discovered_knowledge",
+    "repositoryId": "HI-UKA",
+    "territoryCode": "BC",
+    "name": "Discovered Knowledge Territories",
+    "parentId": null,
+    "depth": 0,
+    "description": "Open frontier root holding newly discovered universal knowledge disciplines via recursive expansion.",
+    "expansionAxes": [
+      "Core Concepts & Definitions",
+      "Established Facts & Empirical Laws",
+      "Theories & Competing Frameworks",
+      "Historical Developments & Sources",
+      "Empirical Evidence & Observations",
+      "Open Questions & Frontiers"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.164Z"
+  }
+]

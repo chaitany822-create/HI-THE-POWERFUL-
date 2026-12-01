@@ -1,0 +1,22 @@
+{
+  "docId": "doc_wikipedia_api_db283de75d",
+  "title": "Control engineering",
+  "subjectDirectory": "ENGINEERING",
+  "subject": "ENGINEERING",
+  "language": "en",
+  "wordCount": 2058,
+  "headings": [],
+  "definitions": [],
+  "equations": [
+    "66k annually from Lockheed Martin Corp. They can also earn up to",
+    "=== Mathematical modelling ===",
+    "== Control systems == == Control theory == == Education ==",
+    "== See also == == References == == Further reading =="
+  ],
+  "tables": [],
+  "codeBlocks": [],
+  "examples": [
+    "For example, in an automobile with cruise control the vehicle's speed is continuously monitored and fed back to the system, which adjusts the motor's torque accordingly."
+  ],
+  "references": []
+}

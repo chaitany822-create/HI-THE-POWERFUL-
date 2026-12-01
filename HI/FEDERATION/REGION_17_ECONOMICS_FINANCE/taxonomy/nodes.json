@@ -1,0 +1,62 @@
+[
+  {
+    "nodeId": "reg17_n_17_1",
+    "regionId": "HI-REG-17",
+    "code": "17.1",
+    "name": "Microeconomics, Game Theory & Market Equilibrium",
+    "parentId": null,
+    "depth": 0,
+    "description": "Welfare economics, mechanism design, Nash equilibria, deadweight loss.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.190Z"
+  },
+  {
+    "nodeId": "reg17_n_17_2",
+    "regionId": "HI-REG-17",
+    "code": "17.2",
+    "name": "Macroeconomics, Monetary Policy, Development & Economic History",
+    "parentId": null,
+    "depth": 0,
+    "description": "Inflation dynamics, central banking, growth models, sovereign debt crises.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.190Z"
+  },
+  {
+    "nodeId": "reg17_n_17_3",
+    "regionId": "HI-REG-17",
+    "code": "17.3",
+    "name": "Corporate Finance, Risk Management & Operations Research",
+    "parentId": null,
+    "depth": 0,
+    "description": "Capital asset pricing, accounting standards, supply-chain optimization.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.190Z"
+  }
+]

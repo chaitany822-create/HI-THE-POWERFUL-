@@ -1,0 +1,6 @@
+{
+  "name": "HI 3.0 — Universal Search Intelligence Engine",
+  "description": "Independent universal search intelligence engine and generative AI platform with web crawler, inverted index, BM25 & vector ranking, knowledge graph, and 5 HI intelligence innovations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

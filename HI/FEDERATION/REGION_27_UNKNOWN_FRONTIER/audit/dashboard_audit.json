@@ -1,0 +1,54 @@
+{
+  "generatedAt": "2026-11-23T11:04:23.445Z",
+  "regionId": "HI-REG-27",
+  "title": "REGION 27 — Unknown and Frontier Research",
+  "storageRoot": "HI/FEDERATION/REGION_27_UNKNOWN_FRONTIER",
+  "coupledLegacySystem": "HI-UKA",
+  "taxonomyStats": {
+    "totalNodes": 3,
+    "maxDepth": 0,
+    "populatedNodesCount": 1,
+    "uncoveredBranchesCount": 2,
+    "uncoveredBranchLabels": [
+      "27.2: Open Physical, Biological & Emerging Scientific Frontiers",
+      "27.3: HI-Detected Research Gaps & Emerging Knowledge Territories"
+    ]
+  },
+  "recordCountsByType": {
+    "uniqueConcepts": 0,
+    "uniqueEntities": 1,
+    "structures": 0,
+    "mechanisms": 0,
+    "algorithms": 0,
+    "theories": 0,
+    "equations": 0,
+    "mathematicalProofs": 0,
+    "scientificObservations": 0,
+    "experimentalRecords": 0,
+    "publications": 1,
+    "evidenceSupportedClaims": 1,
+    "relationships": 0,
+    "unresolvedQuestions": 3
+  },
+  "verificationAndQuality": {
+    "verifiedRecords": 1,
+    "recordsRequiringReview": 0,
+    "disputedRecords": 0,
+    "duplicateCandidatesBlocked": 0,
+    "missingFieldsCount": 0,
+    "safetyBlockedCount": 0,
+    "meanIndependentSourceGroups": 1,
+    "knowledgeStatusDistribution": {
+      "established": 0,
+      "strongly_supported": 0,
+      "provisional": 0,
+      "disputed": 0,
+      "hypothetical": 0,
+      "refuted": 0,
+      "obsolete": 0,
+      "unresolved": 1,
+      "unknown": 0
+    }
+  },
+  "honestAssessmentNote": "HI-REG-27 holds 1 canonical record(s) across 1/3 taxonomy nodes (2/3 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+}

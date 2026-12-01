@@ -1,0 +1,42 @@
+[
+  {
+    "nodeId": "reg18_n_18_1",
+    "regionId": "HI-REG-18",
+    "code": "18.1",
+    "name": "Constitutional Frameworks & Jurisprudence",
+    "parentId": null,
+    "depth": 0,
+    "description": "Separation of powers, judicial review, statutory interpretation by jurisdiction.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.191Z"
+  },
+  {
+    "nodeId": "reg18_n_18_2",
+    "regionId": "HI-REG-18",
+    "code": "18.2",
+    "name": "International Law, Treaties & Public Administration",
+    "parentId": null,
+    "depth": 0,
+    "description": "UN treaties, humanitarian law, trade dispute panels, regulatory governance.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.191Z"
+  }
+]

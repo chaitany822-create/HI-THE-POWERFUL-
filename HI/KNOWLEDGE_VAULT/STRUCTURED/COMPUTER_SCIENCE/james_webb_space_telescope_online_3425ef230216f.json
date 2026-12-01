@@ -1,0 +1,24 @@
+{
+  "docId": "online_3425ef230216f8",
+  "title": "James Webb Space Telescope",
+  "subjectDirectory": "COMPUTER_SCIENCE",
+  "subject": "James Webb Space Telescope",
+  "language": "en",
+  "wordCount": 239,
+  "headings": [
+    "James Webb Space Telescope"
+  ],
+  "definitions": [
+    "The James Webb Space Telescope (JWST) is a space telescope designed to conduct infrared astronomy. It is the largest telescope in space, and is equipped with high-resolution and high-sensitivity instruments, allowing it to view objects too old, distant, or faint for the Hubble Space Telescope."
+  ],
+  "equations": [],
+  "tables": [],
+  "codeBlocks": [],
+  "examples": [],
+  "references": [
+    "James Webb Space Telescope — https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+    "James Webb Space Telescope sunshield — https://en.wikipedia.org/wiki/James_Webb_Space_Telescope_sunshield",
+    "Timeline of the James Webb Space Telescope — https://en.wikipedia.org/wiki/Timeline_of_the_James_Webb_Space_Telescope",
+    "The James Webb Space Telescope Mission — http://arxiv.org/abs/2304.04869v1"
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "executedAt": "2026-11-28T08:25:56.246Z",
+  "preSftCheckpointId": "pre-sft-foundation-v1",
+  "postSftCheckpointId": "stage2-sft-awarpworm",
+  "stepsCompleted": 16,
+  "parameterCount": 858368,
+  "weightL2Delta": 7.27273,
+  "weightsUpdatedNonZero": true,
+  "weightsFiniteAfter": true,
+  "initialTrainLoss": 6.8869,
+  "finalTrainLoss": 6.3004,
+  "valLossBefore": 6.6555,
+  "valLossAfter": 6.2955,
+  "top1AccBeforePct": 0,
+  "top1AccAfterPct": 3.56,
+  "awarpwormComponentsTrained": [
+    "Adaptive Learning",
+    "Weighted Knowledge",
+    "Architecture Awareness",
+    "Recursive Reasoning",
+    "Pattern Intelligence",
+    "World Representation",
+    "Optimisation",
+    "Representation Diversity",
+    "Meta-Learning"
+  ],
+  "warpAndWormholeTrained": true,
+  "recursiveErrorCorrectionTrained": true,
+  "elapsedSeconds": 67.74,
+  "hardwareDisclosure": {
+    "cpuCores": 2,
+    "cpuModel": "unknown",
+    "totalMemoryGB": 4,
+    "freeMemoryGB": 2.39,
+    "processRssMB": 355.1,
+    "gpuCount": 0,
+    "deviceLabel": "CPU (2 vCPU threads, 4.0 GiB RAM, 0 GPUs)"
+  },
+  "lossCurve": [
+    {
+      "step": 1,
+      "componentFocus": "Adaptive Learning + Warp Drive",
+      "trainLoss": 6.8869,
+      "valLoss": 6.6493,
+      "lr": 0.00275
+    },
+    {
+      "step": 2,
+      "componentFocus": "Weighted Knowledge + Wormhole",
+      "trainLoss": 6.635,
+      "lr": 0.0055
+    },
+    {
+      "step": 3,
+      "componentFocus": "Architecture Awareness",
+      "trainLoss": 6.7247,
+      "lr": 0.0055
+    },
+    {
+      "step": 4,
+      "componentFocus": "Recursive Reasoning",
+      "trainLoss": 6.5211,
+      "valLoss": 6.5556,
+      "lr": 0.005441
+    },
+    {
+      "step": 5,
+      "componentFocus": "Pattern Intelligence",
+      "trainLoss": 6.6029,
+      "lr": 0.005269
+    },
+    {
+      "step": 6,
+      "componentFocus": "World Representation",
+      "trainLoss": 6.6656,
+      "lr": 0.00499
+    },
+    {
+      "step": 7,
+      "componentFocus": "Optimisation",
+      "trainLoss": 6.6443,
+      "lr": 0.00462
+    },
+    {
+      "step": 8,
+      "componentFocus": "Representation Diversity",
+      "trainLoss": 6.5284,
+      "valLoss": 6.4255,
+      "lr": 0.004177
+    },
+    {
+      "step": 9,
+      "componentFocus": "Meta-Learning & Recursive Error Correction",
+      "trainLoss": 6.5257,
+      "lr": 0.003683
+    },
+    {
+      "step": 10,
+      "componentFocus": "Adaptive Learning + Warp Drive",
+      "trainLoss": 6.641,
+      "lr": 0.003162
+    },
+    {
+      "step": 11,
+      "componentFocus": "Weighted Knowledge + Wormhole",
+      "trainLoss": 6.5373,
+      "lr": 0.002642
+    },
+    {
+      "step": 12,
+      "componentFocus": "Architecture Awareness",
+      "trainLoss": 6.3438,
+      "valLoss": 6.3328,
+      "lr": 0.002148
+    },
+    {
+      "step": 13,
+      "componentFocus": "Recursive Reasoning",
+      "trainLoss": 6.3749,
+      "lr": 0.001705
+    },
+    {
+      "step": 14,
+      "componentFocus": "Pattern Intelligence",
+      "trainLoss": 5.9581,
+      "lr": 0.001335
+    },
+    {
+      "step": 15,
+      "componentFocus": "World Representation",
+      "trainLoss": 6.2146,
+      "lr": 0.001056
+    },
+    {
+      "step": 16,
+      "componentFocus": "Optimisation",
+      "trainLoss": 6.3004,
+      "valLoss": 6.2955,
+      "lr": 0.000884
+    }
+  ],
+  "reportPath": "HI/TRAINING/TRAINING_LOGS/stage2_awarpworm_sft_report.json"
+}

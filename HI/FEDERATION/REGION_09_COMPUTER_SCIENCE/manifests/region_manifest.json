@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-09",
+  "codeName": "COMPUTER_SCIENCE_COMPUTATION",
+  "title": "REGION 09 — Computer Science and Computational Universe",
+  "idPrefix": "REG09-",
+  "coupledLegacySystem": "HI-UEO",
+  "recordsCount": 0,
+  "entitiesCount": 0,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 3,
+  "updatedAt": "2026-12-01T09:03:27.836Z"
+}

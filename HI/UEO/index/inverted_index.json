@@ -1,0 +1,3640 @@
+{
+  "10": [
+    "UEO-CBD7CA144472"
+  ],
+  "73": [
+    "UEO-231E973E2013"
+  ],
+  "180": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "1928": [
+    "UEO-96576908C6F7"
+  ],
+  "tensor": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002",
+    "UEO-CMP-GRAPH-005",
+    "UEO-60118AF4DC05",
+    "UEO-96576908C6F7"
+  ],
+  "multilinear": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002"
+  ],
+  "map": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002"
+  ],
+  "n-way": [
+    "UEO-MAT-TENSOR-001"
+  ],
+  "array": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002"
+  ],
+  "mathematical": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002",
+    "UEO-MAT-QUATERNION-003",
+    "UEO-CMP-GRAPH-005",
+    "UEO-OP-SVD-006",
+    "UEO-OP-FFT-007",
+    "UEO-5ED36C672BC5",
+    "UEO-4F47C1C18F40",
+    "UEO-E47A32D9D3B9",
+    "UEO-60118AF4DC05",
+    "UEO-B595106632DE",
+    "UEO-96576908C6F7"
+  ],
+  "structures": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002",
+    "UEO-MAT-QUATERNION-003",
+    "UEO-CMP-GRAPH-005",
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-0F5791732BAC",
+    "UEO-18C0B1336FFF"
+  ],
+  "linear": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002",
+    "UEO-CTL-KALMAN-009",
+    "UEO-5ED36C672BC5",
+    "UEO-4F47C1C18F40",
+    "UEO-E47A32D9D3B9",
+    "UEO-72952A383134"
+  ],
+  "objects": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002",
+    "UEO-D352C4E24DC4"
+  ],
+  "algebraic": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "object": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-BA35019EF2E1"
+  ],
+  "invariant": [
+    "UEO-MAT-TENSOR-001"
+  ],
+  "under": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-OPT-CONVEX-018"
+  ],
+  "coordinate": [
+    "UEO-MAT-TENSOR-001"
+  ],
+  "transformations": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-OP-SVD-006",
+    "UEO-OP-FFT-007",
+    "UEO-5ED36C672BC5",
+    "UEO-4F47C1C18F40",
+    "UEO-E47A32D9D3B9",
+    "UEO-60118AF4DC05",
+    "UEO-96576908C6F7"
+  ],
+  "formally": [
+    "UEO-MAT-TENSOR-001"
+  ],
+  "mapping": [
+    "UEO-MAT-TENSOR-001"
+  ],
+  "from": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-CTL-PID-008",
+    "UEO-72952A383134",
+    "UEO-8D6B1573A4EB"
+  ],
+  "copies": [
+    "UEO-MAT-TENSOR-001"
+  ],
+  "of": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002",
+    "UEO-SP-VORONOI-004",
+    "UEO-OP-SVD-006",
+    "UEO-OP-FFT-007",
+    "UEO-SCI-FVMNS-012",
+    "UEO-QNT-SURFACE-013",
+    "UEO-EE-MAXWELL-FDTD-016",
+    "UEO-AI-CONTRASTIVE-017",
+    "UEO-10DBF3813214",
+    "UEO-4F47C1C18F40",
+    "UEO-B5EEEF33C96F",
+    "UEO-012C9B1B50EC",
+    "UEO-60118AF4DC05",
+    "UEO-B595106632DE",
+    "UEO-5D8F187E0895",
+    "UEO-5E3895340187",
+    "UEO-231E973E2013",
+    "UEO-96576908C6F7",
+    "UEO-D31ECBE96A19",
+    "UEO-CBD7CA144472",
+    "UEO-BA35019EF2E1",
+    "UEO-8CB437AEE1BA",
+    "UEO-8D6B1573A4EB"
+  ],
+  "dual": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-SP-VORONOI-004",
+    "UEO-EE-MAXWELL-FDTD-016",
+    "UEO-OPT-CONVEX-018"
+  ],
+  "and": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-SP-VORONOI-004",
+    "UEO-CMP-GRAPH-005",
+    "UEO-OP-SVD-006",
+    "UEO-OP-FFT-007",
+    "UEO-CTL-KALMAN-009",
+    "UEO-SCI-FVMNS-012",
+    "UEO-QNT-SURFACE-013",
+    "UEO-ENG-SHANNON-014",
+    "UEO-CS-CONSENSUS-015",
+    "UEO-EE-MAXWELL-FDTD-016",
+    "UEO-AI-CONTRASTIVE-017",
+    "UEO-OPT-CONVEX-018",
+    "UEO-10DBF3813214",
+    "UEO-5ED36C672BC5",
+    "UEO-4F47C1C18F40",
+    "UEO-E47A32D9D3B9",
+    "UEO-B5EEEF33C96F",
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-72952A383134",
+    "UEO-0F5791732BAC",
+    "UEO-60118AF4DC05",
+    "UEO-B595106632DE",
+    "UEO-D352C4E24DC4",
+    "UEO-5E3895340187",
+    "UEO-7A456B56D6DB",
+    "UEO-231E973E2013",
+    "UEO-96576908C6F7",
+    "UEO-CBD7CA144472",
+    "UEO-8CB437AEE1BA"
+  ],
+  "primal": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-OPT-CONVEX-018"
+  ],
+  "vector": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-E47A32D9D3B9"
+  ],
+  "spaces": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-E47A32D9D3B9"
+  ],
+  "into": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-OP-FFT-007",
+    "UEO-D31ECBE96A19"
+  ],
+  "scalar": [
+    "UEO-MAT-TENSOR-001"
+  ],
+  "field": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002"
+  ],
+  "general": [
+    "UEO-MAT-TENSOR-001"
+  ],
+  "relativity": [
+    "UEO-MAT-TENSOR-001"
+  ],
+  "quantum": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-QNT-SURFACE-013",
+    "UEO-EE-MAXWELL-FDTD-016",
+    "UEO-10DBF3813214",
+    "UEO-E47A32D9D3B9",
+    "UEO-B5EEEF33C96F",
+    "UEO-D3C3F31653D8",
+    "UEO-5EB5A93F48D7",
+    "UEO-96576908C6F7"
+  ],
+  "electrodynamics": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-QNT-SURFACE-013",
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "matrix": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002",
+    "UEO-OP-SVD-006",
+    "UEO-E47A32D9D3B9",
+    "UEO-60118AF4DC05",
+    "UEO-96576908C6F7"
+  ],
+  "singular": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002",
+    "UEO-OP-SVD-006"
+  ],
+  "value": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002",
+    "UEO-CMP-GRAPH-005",
+    "UEO-OP-SVD-006",
+    "UEO-NEU-ATTN-010"
+  ],
+  "decomposition": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002",
+    "UEO-OP-SVD-006"
+  ],
+  "svd": [
+    "UEO-MAT-TENSOR-001",
+    "UEO-MAT-MATRIX-002",
+    "UEO-OP-SVD-006"
+  ],
+  "operator": [
+    "UEO-MAT-MATRIX-002"
+  ],
+  "order-2": [
+    "UEO-MAT-MATRIX-002"
+  ],
+  "rectangular": [
+    "UEO-MAT-MATRIX-002"
+  ],
+  "m-by-n": [
+    "UEO-MAT-MATRIX-002",
+    "UEO-OP-SVD-006"
+  ],
+  "elements": [
+    "UEO-MAT-MATRIX-002",
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "representing": [
+    "UEO-MAT-MATRIX-002"
+  ],
+  "finite-dimensional": [
+    "UEO-MAT-MATRIX-002"
+  ],
+  "with": [
+    "UEO-MAT-MATRIX-002",
+    "UEO-OP-SVD-006",
+    "UEO-NEU-ATTN-010",
+    "UEO-QNT-SURFACE-013",
+    "UEO-ENG-SHANNON-014",
+    "UEO-B595106632DE",
+    "UEO-D352C4E24DC4",
+    "UEO-231E973E2013",
+    "UEO-CBD7CA144472"
+  ],
+  "respect": [
+    "UEO-MAT-MATRIX-002"
+  ],
+  "to": [
+    "UEO-MAT-MATRIX-002",
+    "UEO-SP-VORONOI-004",
+    "UEO-NEU-MOE-011",
+    "UEO-AI-CONTRASTIVE-017",
+    "UEO-72952A383134",
+    "UEO-0F5791732BAC",
+    "UEO-012C9B1B50EC",
+    "UEO-B595106632DE",
+    "UEO-D352C4E24DC4",
+    "UEO-5E3895340187",
+    "UEO-CBD7CA144472",
+    "UEO-BA35019EF2E1"
+  ],
+  "ordered": [
+    "UEO-MAT-MATRIX-002"
+  ],
+  "bases": [
+    "UEO-MAT-MATRIX-002"
+  ],
+  "eigenvalue": [
+    "UEO-MAT-MATRIX-002"
+  ],
+  "quaternion": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "hamiltonian": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "algebra": [
+    "UEO-MAT-QUATERNION-003",
+    "UEO-5ED36C672BC5",
+    "UEO-4F47C1C18F40",
+    "UEO-E47A32D9D3B9",
+    "UEO-72952A383134"
+  ],
+  "unit": [
+    "UEO-MAT-QUATERNION-003",
+    "UEO-BA35019EF2E1"
+  ],
+  "versor": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "abstract": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "4-dimensional": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "non-commutative": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "associative": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "division": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "over": [
+    "UEO-MAT-QUATERNION-003",
+    "UEO-SCI-FVMNS-012"
+  ],
+  "the": [
+    "UEO-MAT-QUATERNION-003",
+    "UEO-SP-VORONOI-004",
+    "UEO-OP-FFT-007",
+    "UEO-CTL-KALMAN-009",
+    "UEO-SCI-FVMNS-012",
+    "UEO-10DBF3813214",
+    "UEO-4F47C1C18F40",
+    "UEO-60118AF4DC05",
+    "UEO-B595106632DE",
+    "UEO-5D8F187E0895",
+    "UEO-D352C4E24DC4",
+    "UEO-5E3895340187",
+    "UEO-231E973E2013",
+    "UEO-96576908C6F7",
+    "UEO-D31ECBE96A19",
+    "UEO-CBD7CA144472",
+    "UEO-BA35019EF2E1",
+    "UEO-8CB437AEE1BA",
+    "UEO-8D6B1573A4EB"
+  ],
+  "real": [
+    "UEO-MAT-QUATERNION-003",
+    "UEO-OP-SVD-006"
+  ],
+  "numbers": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "generated": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "by": [
+    "UEO-MAT-QUATERNION-003",
+    "UEO-OP-FFT-007",
+    "UEO-CTL-KALMAN-009",
+    "UEO-NEU-ATTN-010",
+    "UEO-AI-CONTRASTIVE-017",
+    "UEO-OPT-CONVEX-018",
+    "UEO-D3C3F31653D8",
+    "UEO-B595106632DE",
+    "UEO-96576908C6F7",
+    "UEO-CBD7CA144472",
+    "UEO-8CB437AEE1BA"
+  ],
+  "basis": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "satisfying": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "ijk": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "-1": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "so": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "rotation": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "group": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "attitude": [
+    "UEO-MAT-QUATERNION-003"
+  ],
+  "control": [
+    "UEO-MAT-QUATERNION-003",
+    "UEO-CTL-PID-008",
+    "UEO-CTL-KALMAN-009",
+    "UEO-SCI-FVMNS-012",
+    "UEO-10DBF3813214",
+    "UEO-0F5791732BAC",
+    "UEO-B595106632DE",
+    "UEO-4AE5265E53CE"
+  ],
+  "voronoi": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "diagram": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "delaunay": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "tessellation": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "dirichlet": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "spatial": [
+    "UEO-SP-VORONOI-004",
+    "UEO-SCI-FVMNS-012",
+    "UEO-5ED36C672BC5"
+  ],
+  "structural": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "systems": [
+    "UEO-SP-VORONOI-004",
+    "UEO-CTL-KALMAN-009",
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-0F5791732BAC",
+    "UEO-B595106632DE",
+    "UEO-18C0B1336FFF"
+  ],
+  "partitions": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "geometric": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "decompositions": [
+    "UEO-SP-VORONOI-004",
+    "UEO-60118AF4DC05",
+    "UEO-96576908C6F7"
+  ],
+  "partition": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "metric": [
+    "UEO-SP-VORONOI-004",
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "space": [
+    "UEO-SP-VORONOI-004",
+    "UEO-D3C3F31653D8",
+    "UEO-D352C4E24DC4",
+    "UEO-96576908C6F7"
+  ],
+  "relative": [
+    "UEO-SP-VORONOI-004",
+    "UEO-NEU-ATTN-010",
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "discrete": [
+    "UEO-SP-VORONOI-004",
+    "UEO-OP-FFT-007",
+    "UEO-ENG-SHANNON-014"
+  ],
+  "site": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "set": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "where": [
+    "UEO-SP-VORONOI-004",
+    "UEO-CMP-GRAPH-005",
+    "UEO-OP-SVD-006",
+    "UEO-012C9B1B50EC"
+  ],
+  "each": [
+    "UEO-SP-VORONOI-004",
+    "UEO-NEU-MOE-011",
+    "UEO-8CB437AEE1BA",
+    "UEO-8D6B1573A4EB"
+  ],
+  "cell": [
+    "UEO-SP-VORONOI-004",
+    "UEO-SCI-FVMNS-012",
+    "UEO-7A456B56D6DB"
+  ],
+  "contains": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "all": [
+    "UEO-SP-VORONOI-004",
+    "UEO-231E973E2013",
+    "UEO-8D6B1573A4EB"
+  ],
+  "points": [
+    "UEO-SP-VORONOI-004",
+    "UEO-8CB437AEE1BA"
+  ],
+  "strictly": [
+    "UEO-SP-VORONOI-004",
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "closer": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "than": [
+    "UEO-SP-VORONOI-004",
+    "UEO-CS-CONSENSUS-015",
+    "UEO-CBD7CA144472",
+    "UEO-8D6B1573A4EB"
+  ],
+  "any": [
+    "UEO-SP-VORONOI-004",
+    "UEO-OP-SVD-006",
+    "UEO-ENG-SHANNON-014",
+    "UEO-D31ECBE96A19",
+    "UEO-8D6B1573A4EB"
+  ],
+  "other": [
+    "UEO-SP-VORONOI-004",
+    "UEO-231E973E2013",
+    "UEO-BA35019EF2E1"
+  ],
+  "its": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "is": [
+    "UEO-SP-VORONOI-004",
+    "UEO-OP-SVD-006",
+    "UEO-ENG-SHANNON-014",
+    "UEO-10DBF3813214",
+    "UEO-012C9B1B50EC",
+    "UEO-60118AF4DC05",
+    "UEO-B595106632DE",
+    "UEO-5D8F187E0895",
+    "UEO-D352C4E24DC4",
+    "UEO-5E3895340187",
+    "UEO-96576908C6F7",
+    "UEO-D31ECBE96A19",
+    "UEO-CBD7CA144472",
+    "UEO-BA35019EF2E1",
+    "UEO-8CB437AEE1BA",
+    "UEO-8D6B1573A4EB"
+  ],
+  "triangulation": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "finite": [
+    "UEO-SP-VORONOI-004",
+    "UEO-SCI-FVMNS-012"
+  ],
+  "volume": [
+    "UEO-SP-VORONOI-004",
+    "UEO-SCI-FVMNS-012"
+  ],
+  "mesh": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "nearest": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "neighbor": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "search": [
+    "UEO-SP-VORONOI-004"
+  ],
+  "computational": [
+    "UEO-CMP-GRAPH-005",
+    "UEO-NEU-ATTN-010",
+    "UEO-NEU-MOE-011",
+    "UEO-B5EEEF33C96F",
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-72952A383134",
+    "UEO-18C0B1336FFF"
+  ],
+  "graph": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "differentiable": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "execution": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "dag": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "dataflow": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "operation": [
+    "UEO-CMP-GRAPH-005",
+    "UEO-4F47C1C18F40"
+  ],
+  "graphs": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "memory": [
+    "UEO-CMP-GRAPH-005",
+    "UEO-NEU-ATTN-010",
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-18C0B1336FFF"
+  ],
+  "architectures": [
+    "UEO-CMP-GRAPH-005",
+    "UEO-NEU-ATTN-010",
+    "UEO-NEU-MOE-011",
+    "UEO-72952A383134"
+  ],
+  "directed": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "acyclic": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "vertices": [
+    "UEO-CMP-GRAPH-005",
+    "UEO-8CB437AEE1BA"
+  ],
+  "represent": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "primitive": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "operators": [
+    "UEO-CMP-GRAPH-005",
+    "UEO-OP-FFT-007"
+  ],
+  "edges": [
+    "UEO-CMP-GRAPH-005",
+    "UEO-8CB437AEE1BA"
+  ],
+  "intermediate": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "dependencies": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "supporting": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "reverse-mode": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "automatic": [
+    "UEO-CMP-GRAPH-005",
+    "UEO-B595106632DE"
+  ],
+  "differentiation": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "backpropagation": [
+    "UEO-CMP-GRAPH-005"
+  ],
+  "sparse": [
+    "UEO-CMP-GRAPH-005",
+    "UEO-NEU-MOE-011"
+  ],
+  "mixture-of-experts": [
+    "UEO-CMP-GRAPH-005",
+    "UEO-NEU-MOE-011"
+  ],
+  "moe": [
+    "UEO-CMP-GRAPH-005",
+    "UEO-NEU-MOE-011"
+  ],
+  "compact": [
+    "UEO-OP-SVD-006"
+  ],
+  "eckart-young": [
+    "UEO-OP-SVD-006"
+  ],
+  "factorization": [
+    "UEO-OP-SVD-006"
+  ],
+  "operations": [
+    "UEO-OP-SVD-006",
+    "UEO-OP-FFT-007",
+    "UEO-OPT-CONVEX-018",
+    "UEO-5ED36C672BC5",
+    "UEO-4F47C1C18F40",
+    "UEO-E47A32D9D3B9",
+    "UEO-60118AF4DC05",
+    "UEO-96576908C6F7"
+  ],
+  "canonical": [
+    "UEO-OP-SVD-006"
+  ],
+  "or": [
+    "UEO-OP-SVD-006",
+    "UEO-D352C4E24DC4",
+    "UEO-D31ECBE96A19",
+    "UEO-CBD7CA144472",
+    "UEO-8CB437AEE1BA",
+    "UEO-8D6B1573A4EB"
+  ],
+  "complex": [
+    "UEO-OP-SVD-006"
+  ],
+  "as": [
+    "UEO-OP-SVD-006",
+    "UEO-4F47C1C18F40",
+    "UEO-B595106632DE",
+    "UEO-5E3895340187",
+    "UEO-231E973E2013",
+    "UEO-D31ECBE96A19",
+    "UEO-CBD7CA144472",
+    "UEO-BA35019EF2E1",
+    "UEO-8D6B1573A4EB"
+  ],
+  "sigma": [
+    "UEO-OP-SVD-006"
+  ],
+  "have": [
+    "UEO-OP-SVD-006",
+    "UEO-7A456B56D6DB",
+    "UEO-231E973E2013"
+  ],
+  "orthonormal": [
+    "UEO-OP-SVD-006"
+  ],
+  "columns": [
+    "UEO-OP-SVD-006"
+  ],
+  "diagonal": [
+    "UEO-OP-SVD-006"
+  ],
+  "nonnegative": [
+    "UEO-OP-SVD-006"
+  ],
+  "descending": [
+    "UEO-OP-SVD-006"
+  ],
+  "values": [
+    "UEO-OP-SVD-006"
+  ],
+  "principal": [
+    "UEO-OP-SVD-006"
+  ],
+  "component": [
+    "UEO-OP-SVD-006"
+  ],
+  "analysis": [
+    "UEO-OP-SVD-006",
+    "UEO-012C9B1B50EC"
+  ],
+  "low-rank": [
+    "UEO-OP-SVD-006"
+  ],
+  "adaptation": [
+    "UEO-OP-SVD-006"
+  ],
+  "lora": [
+    "UEO-OP-SVD-006"
+  ],
+  "cooley-tukey": [
+    "UEO-OP-FFT-007"
+  ],
+  "fast": [
+    "UEO-OP-FFT-007"
+  ],
+  "fourier": [
+    "UEO-OP-FFT-007"
+  ],
+  "transform": [
+    "UEO-OP-FFT-007"
+  ],
+  "fft": [
+    "UEO-OP-FFT-007"
+  ],
+  "radix-2": [
+    "UEO-OP-FFT-007"
+  ],
+  "spectral": [
+    "UEO-OP-FFT-007"
+  ],
+  "transforms": [
+    "UEO-OP-FFT-007"
+  ],
+  "differential": [
+    "UEO-OP-FFT-007",
+    "UEO-4F47C1C18F40",
+    "UEO-60118AF4DC05"
+  ],
+  "integral": [
+    "UEO-OP-FFT-007",
+    "UEO-CTL-PID-008",
+    "UEO-SCI-FVMNS-012",
+    "UEO-4F47C1C18F40"
+  ],
+  "divide-and-conquer": [
+    "UEO-OP-FFT-007"
+  ],
+  "algorithm": [
+    "UEO-OP-FFT-007",
+    "UEO-D3C3F31653D8"
+  ],
+  "computing": [
+    "UEO-OP-FFT-007",
+    "UEO-CTL-PID-008",
+    "UEO-NEU-ATTN-010",
+    "UEO-SCI-FVMNS-012",
+    "UEO-QNT-SURFACE-013",
+    "UEO-CS-CONSENSUS-015",
+    "UEO-10DBF3813214",
+    "UEO-E47A32D9D3B9",
+    "UEO-B5EEEF33C96F",
+    "UEO-D3C3F31653D8",
+    "UEO-012C9B1B50EC",
+    "UEO-5EB5A93F48D7",
+    "UEO-4AE5265E53CE",
+    "UEO-D352C4E24DC4",
+    "UEO-5E3895340187",
+    "UEO-7A456B56D6DB",
+    "UEO-231E973E2013",
+    "UEO-D31ECBE96A19",
+    "UEO-CBD7CA144472",
+    "UEO-BA35019EF2E1",
+    "UEO-8CB437AEE1BA",
+    "UEO-8D6B1573A4EB"
+  ],
+  "size": [
+    "UEO-OP-FFT-007"
+  ],
+  "in": [
+    "UEO-OP-FFT-007",
+    "UEO-B5EEEF33C96F",
+    "UEO-72952A383134",
+    "UEO-B595106632DE",
+    "UEO-D352C4E24DC4",
+    "UEO-5E3895340187",
+    "UEO-231E973E2013",
+    "UEO-96576908C6F7",
+    "UEO-CBD7CA144472",
+    "UEO-BA35019EF2E1",
+    "UEO-8CB437AEE1BA",
+    "UEO-8D6B1573A4EB"
+  ],
+  "log": [
+    "UEO-OP-FFT-007"
+  ],
+  "arithmetic": [
+    "UEO-OP-FFT-007",
+    "UEO-5ED36C672BC5"
+  ],
+  "instead": [
+    "UEO-OP-FFT-007",
+    "UEO-231E973E2013"
+  ],
+  "factoring": [
+    "UEO-OP-FFT-007"
+  ],
+  "recursively": [
+    "UEO-OP-FFT-007"
+  ],
+  "even": [
+    "UEO-OP-FFT-007",
+    "UEO-231E973E2013"
+  ],
+  "odd": [
+    "UEO-OP-FFT-007"
+  ],
+  "subtransforms": [
+    "UEO-OP-FFT-007"
+  ],
+  "wavelet": [
+    "UEO-OP-FFT-007"
+  ],
+  "ofdm": [
+    "UEO-OP-FFT-007"
+  ],
+  "modulation": [
+    "UEO-OP-FFT-007"
+  ],
+  "proportional-integral-derivative": [
+    "UEO-CTL-PID-008"
+  ],
+  "pid": [
+    "UEO-CTL-PID-008",
+    "UEO-CTL-KALMAN-009",
+    "UEO-0F5791732BAC"
+  ],
+  "feedback": [
+    "UEO-CTL-PID-008",
+    "UEO-0F5791732BAC",
+    "UEO-B595106632DE"
+  ],
+  "controller": [
+    "UEO-CTL-PID-008",
+    "UEO-CTL-KALMAN-009"
+  ],
+  "three-term": [
+    "UEO-CTL-PID-008"
+  ],
+  "loop": [
+    "UEO-CTL-PID-008"
+  ],
+  "engineering": [
+    "UEO-CTL-PID-008",
+    "UEO-CTL-KALMAN-009",
+    "UEO-QNT-SURFACE-013",
+    "UEO-ENG-SHANNON-014",
+    "UEO-CS-CONSENSUS-015",
+    "UEO-EE-MAXWELL-FDTD-016",
+    "UEO-AI-CONTRASTIVE-017",
+    "UEO-10DBF3813214",
+    "UEO-B5EEEF33C96F",
+    "UEO-0F5791732BAC",
+    "UEO-012C9B1B50EC",
+    "UEO-5EB5A93F48D7",
+    "UEO-B595106632DE",
+    "UEO-5D8F187E0895",
+    "UEO-4AE5265E53CE",
+    "UEO-D352C4E24DC4",
+    "UEO-5E3895340187",
+    "UEO-7A456B56D6DB",
+    "UEO-231E973E2013",
+    "UEO-D31ECBE96A19",
+    "UEO-CBD7CA144472",
+    "UEO-BA35019EF2E1",
+    "UEO-8CB437AEE1BA",
+    "UEO-8D6B1573A4EB"
+  ],
+  "cybernetics": [
+    "UEO-CTL-PID-008",
+    "UEO-CTL-KALMAN-009",
+    "UEO-10DBF3813214",
+    "UEO-0F5791732BAC"
+  ],
+  "closed-loop": [
+    "UEO-CTL-PID-008",
+    "UEO-0F5791732BAC"
+  ],
+  "law": [
+    "UEO-CTL-PID-008"
+  ],
+  "actuator": [
+    "UEO-CTL-PID-008"
+  ],
+  "effort": [
+    "UEO-CTL-PID-008"
+  ],
+  "tau": [
+    "UEO-CTL-PID-008",
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "de": [
+    "UEO-CTL-PID-008"
+  ],
+  "dt": [
+    "UEO-CTL-PID-008"
+  ],
+  "tracking": [
+    "UEO-CTL-PID-008"
+  ],
+  "error": [
+    "UEO-CTL-PID-008",
+    "UEO-QNT-SURFACE-013"
+  ],
+  "kalman": [
+    "UEO-CTL-PID-008",
+    "UEO-CTL-KALMAN-009"
+  ],
+  "filter": [
+    "UEO-CTL-PID-008",
+    "UEO-CTL-KALMAN-009"
+  ],
+  "lyapunov": [
+    "UEO-CTL-PID-008"
+  ],
+  "stability": [
+    "UEO-CTL-PID-008"
+  ],
+  "physiological": [
+    "UEO-CTL-PID-008"
+  ],
+  "homeostasis": [
+    "UEO-CTL-PID-008"
+  ],
+  "discrete-time": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "quadratic": [
+    "UEO-CTL-KALMAN-009",
+    "UEO-5ED36C672BC5"
+  ],
+  "gaussian": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "state": [
+    "UEO-CTL-KALMAN-009",
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "estimator": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "minimum": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "mean-square-error": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "recursive": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "bayesian": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "for": [
+    "UEO-CTL-KALMAN-009",
+    "UEO-ENG-SHANNON-014",
+    "UEO-OPT-CONVEX-018",
+    "UEO-B5EEEF33C96F",
+    "UEO-B595106632DE",
+    "UEO-D352C4E24DC4",
+    "UEO-5E3895340187"
+  ],
+  "stochastic": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "dynamical": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "driven": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "additive": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "process": [
+    "UEO-CTL-KALMAN-009",
+    "UEO-B595106632DE"
+  ],
+  "measurement": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "noise": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "slam": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "extended": [
+    "UEO-CTL-KALMAN-009"
+  ],
+  "transformer": [
+    "UEO-NEU-ATTN-010",
+    "UEO-AI-CONTRASTIVE-017",
+    "UEO-72952A383134"
+  ],
+  "scaled": [
+    "UEO-NEU-ATTN-010",
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "dot-product": [
+    "UEO-NEU-ATTN-010",
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "attention": [
+    "UEO-NEU-ATTN-010",
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "rope": [
+    "UEO-NEU-ATTN-010",
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "causal": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "self-attention": [
+    "UEO-NEU-ATTN-010",
+    "UEO-72952A383134"
+  ],
+  "rotary": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "position": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "embeddings": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "neural": [
+    "UEO-NEU-ATTN-010",
+    "UEO-NEU-MOE-011",
+    "UEO-4F47C1C18F40",
+    "UEO-E47A32D9D3B9",
+    "UEO-B5EEEF33C96F",
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-72952A383134",
+    "UEO-18C0B1336FFF"
+  ],
+  "sequence-mixing": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "mechanism": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "convex-weighted": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "aggregations": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "attn": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "softmax": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "qk": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "sqrt": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "modulated": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "phase": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "rotations": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "working": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "cognitive": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "load": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "theory": [
+    "UEO-NEU-ATTN-010",
+    "UEO-5ED36C672BC5",
+    "UEO-E47A32D9D3B9",
+    "UEO-B595106632DE"
+  ],
+  "kv": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "cache": [
+    "UEO-NEU-ATTN-010"
+  ],
+  "routing": [
+    "UEO-NEU-MOE-011"
+  ],
+  "top-k": [
+    "UEO-NEU-MOE-011"
+  ],
+  "gated": [
+    "UEO-NEU-MOE-011"
+  ],
+  "conditional": [
+    "UEO-NEU-MOE-011"
+  ],
+  "computation": [
+    "UEO-NEU-MOE-011"
+  ],
+  "architecture": [
+    "UEO-NEU-MOE-011",
+    "UEO-72952A383134"
+  ],
+  "dispatching": [
+    "UEO-NEU-MOE-011"
+  ],
+  "token": [
+    "UEO-NEU-MOE-011"
+  ],
+  "representation": [
+    "UEO-NEU-MOE-011",
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "only": [
+    "UEO-NEU-MOE-011",
+    "UEO-231E973E2013"
+  ],
+  "specialist": [
+    "UEO-NEU-MOE-011"
+  ],
+  "ffn": [
+    "UEO-NEU-MOE-011"
+  ],
+  "expert": [
+    "UEO-NEU-MOE-011"
+  ],
+  "subnetworks": [
+    "UEO-NEU-MOE-011"
+  ],
+  "via": [
+    "UEO-NEU-MOE-011",
+    "UEO-4F47C1C18F40"
+  ],
+  "learned": [
+    "UEO-NEU-MOE-011"
+  ],
+  "router": [
+    "UEO-NEU-MOE-011"
+  ],
+  "logits": [
+    "UEO-NEU-MOE-011"
+  ],
+  "plus": [
+    "UEO-NEU-MOE-011",
+    "UEO-OPT-CONVEX-018"
+  ],
+  "an": [
+    "UEO-NEU-MOE-011",
+    "UEO-B595106632DE",
+    "UEO-5E3895340187",
+    "UEO-CBD7CA144472",
+    "UEO-BA35019EF2E1",
+    "UEO-8D6B1573A4EB"
+  ],
+  "auxiliary": [
+    "UEO-NEU-MOE-011"
+  ],
+  "load-balancing": [
+    "UEO-NEU-MOE-011"
+  ],
+  "loss": [
+    "UEO-NEU-MOE-011",
+    "UEO-ENG-SHANNON-014",
+    "UEO-AI-CONTRASTIVE-017",
+    "UEO-OPT-CONVEX-018"
+  ],
+  "modular": [
+    "UEO-NEU-MOE-011"
+  ],
+  "intelligence": [
+    "UEO-NEU-MOE-011",
+    "UEO-AI-CONTRASTIVE-017",
+    "UEO-72952A383134",
+    "UEO-5D8F187E0895"
+  ],
+  "compute": [
+    "UEO-NEU-MOE-011"
+  ],
+  "navier-stokes": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "incompressible": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "solver": [
+    "UEO-SCI-FVMNS-012",
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "pressure-poisson": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "simple": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "piso": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "cfd": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "discretization": [
+    "UEO-SCI-FVMNS-012",
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "scientific": [
+    "UEO-SCI-FVMNS-012",
+    "UEO-10DBF3813214",
+    "UEO-96576908C6F7"
+  ],
+  "simulation": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "conservative": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "equations": [
+    "UEO-SCI-FVMNS-012",
+    "UEO-EE-MAXWELL-FDTD-016",
+    "UEO-5ED36C672BC5"
+  ],
+  "volumes": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "enforcing": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "mass": [
+    "UEO-SCI-FVMNS-012",
+    "UEO-BA35019EF2E1"
+  ],
+  "momentum": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "flux": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "balance": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "across": [
+    "UEO-SCI-FVMNS-012",
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "faces": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "thermohaline": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "ocean": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "circulation": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "reynolds-averaged": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "turbulence": [
+    "UEO-SCI-FVMNS-012"
+  ],
+  "surface": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "code": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "correction": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "planar": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "stabilizer": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "lattice": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "topological": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "error-correcting": [
+    "UEO-QNT-SURFACE-013",
+    "UEO-ENG-SHANNON-014"
+  ],
+  "defined": [
+    "UEO-QNT-SURFACE-013",
+    "UEO-5E3895340187",
+    "UEO-BA35019EF2E1"
+  ],
+  "on": [
+    "UEO-QNT-SURFACE-013",
+    "UEO-EE-MAXWELL-FDTD-016",
+    "UEO-B595106632DE",
+    "UEO-5D8F187E0895"
+  ],
+  "2d": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "square": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "physical": [
+    "UEO-QNT-SURFACE-013",
+    "UEO-10DBF3813214",
+    "UEO-BA35019EF2E1"
+  ],
+  "qubits": [
+    "UEO-QNT-SURFACE-013",
+    "UEO-B5EEEF33C96F"
+  ],
+  "local": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "four-body": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "x-": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "z-plaquette": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "parity": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "measurements": [
+    "UEO-QNT-SURFACE-013",
+    "UEO-B595106632DE"
+  ],
+  "encoding": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "logical": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "minimum-weight": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "perfect": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "matching": [
+    "UEO-QNT-SURFACE-013"
+  ],
+  "shannon": [
+    "UEO-ENG-SHANNON-014"
+  ],
+  "channel": [
+    "UEO-ENG-SHANNON-014"
+  ],
+  "capacity": [
+    "UEO-ENG-SHANNON-014"
+  ],
+  "theorem": [
+    "UEO-ENG-SHANNON-014",
+    "UEO-4F47C1C18F40",
+    "UEO-E47A32D9D3B9",
+    "UEO-18C0B1336FFF"
+  ],
+  "noisy-channel": [
+    "UEO-ENG-SHANNON-014"
+  ],
+  "coding": [
+    "UEO-ENG-SHANNON-014"
+  ],
+  "information": [
+    "UEO-ENG-SHANNON-014",
+    "UEO-B5EEEF33C96F"
+  ],
+  "communication": [
+    "UEO-ENG-SHANNON-014",
+    "UEO-CE48A587DD2B"
+  ],
+  "memoryless": [
+    "UEO-ENG-SHANNON-014"
+  ],
+  "max": [
+    "UEO-ENG-SHANNON-014"
+  ],
+  "arbitrarily": [
+    "UEO-ENG-SHANNON-014"
+  ],
+  "reliable": [
+    "UEO-ENG-SHANNON-014",
+    "UEO-CE48A587DD2B",
+    "UEO-0F5791732BAC"
+  ],
+  "achievable": [
+    "UEO-ENG-SHANNON-014"
+  ],
+  "at": [
+    "UEO-ENG-SHANNON-014",
+    "UEO-B595106632DE",
+    "UEO-8CB437AEE1BA"
+  ],
+  "rate": [
+    "UEO-ENG-SHANNON-014"
+  ],
+  "impossible": [
+    "UEO-ENG-SHANNON-014"
+  ],
+  "codes": [
+    "UEO-ENG-SHANNON-014"
+  ],
+  "cross-entropy": [
+    "UEO-ENG-SHANNON-014"
+  ],
+  "byzantine": [
+    "UEO-CS-CONSENSUS-015",
+    "UEO-18C0B1336FFF"
+  ],
+  "fault-tolerant": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "machine": [
+    "UEO-CS-CONSENSUS-015",
+    "UEO-72952A383134",
+    "UEO-5D8F187E0895"
+  ],
+  "replication": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "pbft": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "consensus": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "protocol": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "computer": [
+    "UEO-CS-CONSENSUS-015",
+    "UEO-B5EEEF33C96F",
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-012C9B1B50EC",
+    "UEO-4AE5265E53CE",
+    "UEO-D352C4E24DC4",
+    "UEO-5E3895340187",
+    "UEO-7A456B56D6DB",
+    "UEO-231E973E2013",
+    "UEO-D31ECBE96A19",
+    "UEO-CBD7CA144472",
+    "UEO-BA35019EF2E1",
+    "UEO-8CB437AEE1BA",
+    "UEO-8D6B1573A4EB"
+  ],
+  "science": [
+    "UEO-CS-CONSENSUS-015",
+    "UEO-10DBF3813214",
+    "UEO-B5EEEF33C96F",
+    "UEO-D3C3F31653D8",
+    "UEO-012C9B1B50EC",
+    "UEO-4AE5265E53CE",
+    "UEO-D352C4E24DC4",
+    "UEO-5E3895340187",
+    "UEO-7A456B56D6DB",
+    "UEO-231E973E2013",
+    "UEO-96576908C6F7",
+    "UEO-D31ECBE96A19",
+    "UEO-CBD7CA144472",
+    "UEO-BA35019EF2E1",
+    "UEO-8CB437AEE1BA",
+    "UEO-8D6B1573A4EB"
+  ],
+  "distributed": [
+    "UEO-CS-CONSENSUS-015",
+    "UEO-4AE5265E53CE",
+    "UEO-18C0B1336FFF"
+  ],
+  "guaranteeing": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "safety": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "liveness": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "asynchronous-networked": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "machines": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "provided": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "fewer": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "replicas": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "exhibit": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "arbitrary": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "faults": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "flp": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "impossibility": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "raft": [
+    "UEO-CS-CONSENSUS-015"
+  ],
+  "yee": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "finite-difference": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "time-domain": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "fdtd": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "electromagnetic": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "maxwell": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "curl": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "staggered": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "grid": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "method": [
+    "UEO-EE-MAXWELL-FDTD-016",
+    "UEO-OPT-CONVEX-018",
+    "UEO-10DBF3813214"
+  ],
+  "electrical": [
+    "UEO-EE-MAXWELL-FDTD-016",
+    "UEO-B595106632DE"
+  ],
+  "electronics": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "second-order": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "explicit": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "leapfrog": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "time-dependent": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "electric-e": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "magnetic-h": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "cartesian": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "grids": [
+    "UEO-EE-MAXWELL-FDTD-016",
+    "UEO-0F5791732BAC"
+  ],
+  "antenna": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "waveguide": [
+    "UEO-EE-MAXWELL-FDTD-016"
+  ],
+  "infonce": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "contrastive": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "objective": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "normalized": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "temperature-scaled": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "cross": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "entropy": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "artificial": [
+    "UEO-AI-CONTRASTIVE-017",
+    "UEO-72952A383134",
+    "UEO-5D8F187E0895"
+  ],
+  "self-supervised": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "learning": [
+    "UEO-AI-CONTRASTIVE-017",
+    "UEO-72952A383134",
+    "UEO-5D8F187E0895"
+  ],
+  "maximizing": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "cosine": [
+    "UEO-AI-CONTRASTIVE-017",
+    "UEO-5E3895340187"
+  ],
+  "similarity": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "aligned": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "anchor-positive": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "pairs": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "in-batch": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "negative": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "divided": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "temperature": [
+    "UEO-AI-CONTRASTIVE-017"
+  ],
+  "karush-kuhn-tucker": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "kkt": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "optimality": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "conditions": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "constrained": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "nonlinear": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "programming": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "first-order": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "optimization": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "research": [
+    "UEO-OPT-CONVEX-018",
+    "UEO-96576908C6F7"
+  ],
+  "necessary": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "sufficient": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "convexity": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "slater": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "constraint": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "qualification": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "characterized": [
+    "UEO-OPT-CONVEX-018",
+    "UEO-CBD7CA144472"
+  ],
+  "stationarity": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "feasibility": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "complementary": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "slackness": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "interior-point": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "deadweight": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "market": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "equilibrium": [
+    "UEO-OPT-CONVEX-018"
+  ],
+  "what": [
+    "UEO-10DBF3813214",
+    "UEO-012C9B1B50EC"
+  ],
+  "empirical": [
+    "UEO-10DBF3813214"
+  ],
+  "inquiry": [
+    "UEO-10DBF3813214"
+  ],
+  "laws": [
+    "UEO-10DBF3813214",
+    "UEO-4F47C1C18F40",
+    "UEO-0F5791732BAC"
+  ],
+  "hypothesis": [
+    "UEO-10DBF3813214"
+  ],
+  "systematic": [
+    "UEO-10DBF3813214",
+    "UEO-231E973E2013"
+  ],
+  "pursuit": [
+    "UEO-10DBF3813214"
+  ],
+  "verifiable": [
+    "UEO-10DBF3813214"
+  ],
+  "knowledge": [
+    "UEO-10DBF3813214"
+  ],
+  "about": [
+    "UEO-10DBF3813214"
+  ],
+  "natural": [
+    "UEO-10DBF3813214",
+    "UEO-D31ECBE96A19"
+  ],
+  "world": [
+    "UEO-10DBF3813214",
+    "UEO-B595106632DE",
+    "UEO-CBD7CA144472"
+  ],
+  "through": [
+    "UEO-10DBF3813214"
+  ],
+  "observation": [
+    "UEO-10DBF3813214"
+  ],
+  "experimentation": [
+    "UEO-10DBF3813214"
+  ],
+  "testable": [
+    "UEO-10DBF3813214"
+  ],
+  "hypotheses": [
+    "UEO-10DBF3813214"
+  ],
+  "kb": [
+    "UEO-10DBF3813214",
+    "UEO-5ED36C672BC5",
+    "UEO-4F47C1C18F40",
+    "UEO-E47A32D9D3B9",
+    "UEO-B5EEEF33C96F",
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-72952A383134",
+    "UEO-0F5791732BAC",
+    "UEO-18C0B1336FFF"
+  ],
+  "newton": [
+    "UEO-10DBF3813214",
+    "UEO-4F47C1C18F40",
+    "UEO-0F5791732BAC"
+  ],
+  "photosynthesis": [
+    "UEO-10DBF3813214"
+  ],
+  "euclidean": [
+    "UEO-5ED36C672BC5"
+  ],
+  "geometry": [
+    "UEO-5ED36C672BC5",
+    "UEO-8CB437AEE1BA"
+  ],
+  "trigonometry": [
+    "UEO-5ED36C672BC5"
+  ],
+  "pythagorean": [
+    "UEO-5ED36C672BC5"
+  ],
+  "manipulates": [
+    "UEO-5ED36C672BC5"
+  ],
+  "symbolic": [
+    "UEO-5ED36C672BC5"
+  ],
+  "while": [
+    "UEO-5ED36C672BC5",
+    "UEO-4F47C1C18F40",
+    "UEO-E47A32D9D3B9",
+    "UEO-CE48A587DD2B",
+    "UEO-8CB437AEE1BA"
+  ],
+  "quantify": [
+    "UEO-5ED36C672BC5"
+  ],
+  "shapes": [
+    "UEO-5ED36C672BC5",
+    "UEO-8CB437AEE1BA"
+  ],
+  "triangles": [
+    "UEO-5ED36C672BC5"
+  ],
+  "circles": [
+    "UEO-5ED36C672BC5"
+  ],
+  "periodic": [
+    "UEO-5ED36C672BC5"
+  ],
+  "ratios": [
+    "UEO-5ED36C672BC5"
+  ],
+  "number": [
+    "UEO-5ED36C672BC5"
+  ],
+  "calculus": [
+    "UEO-5ED36C672BC5",
+    "UEO-4F47C1C18F40",
+    "UEO-E47A32D9D3B9",
+    "UEO-72952A383134",
+    "UEO-60118AF4DC05"
+  ],
+  "fundamental": [
+    "UEO-5ED36C672BC5",
+    "UEO-4F47C1C18F40",
+    "UEO-E47A32D9D3B9",
+    "UEO-72952A383134"
+  ],
+  "limits": [
+    "UEO-4F47C1C18F40"
+  ],
+  "derivatives": [
+    "UEO-4F47C1C18F40"
+  ],
+  "integrals": [
+    "UEO-4F47C1C18F40"
+  ],
+  "derivative": [
+    "UEO-4F47C1C18F40",
+    "UEO-60118AF4DC05"
+  ],
+  "limit": [
+    "UEO-4F47C1C18F40"
+  ],
+  "measures": [
+    "UEO-4F47C1C18F40"
+  ],
+  "instantaneous": [
+    "UEO-4F47C1C18F40"
+  ],
+  "rates": [
+    "UEO-4F47C1C18F40"
+  ],
+  "change": [
+    "UEO-4F47C1C18F40",
+    "UEO-BA35019EF2E1"
+  ],
+  "computes": [
+    "UEO-4F47C1C18F40"
+  ],
+  "accumulated": [
+    "UEO-4F47C1C18F40"
+  ],
+  "quantities": [
+    "UEO-4F47C1C18F40"
+  ],
+  "inverse": [
+    "UEO-4F47C1C18F40"
+  ],
+  "ai": [
+    "UEO-4F47C1C18F40",
+    "UEO-E47A32D9D3B9",
+    "UEO-B5EEEF33C96F",
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-5EB5A93F48D7",
+    "UEO-18C0B1336FFF"
+  ],
+  "networks": [
+    "UEO-4F47C1C18F40",
+    "UEO-E47A32D9D3B9",
+    "UEO-B5EEEF33C96F",
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-18C0B1336FFF"
+  ],
+  "vectors": [
+    "UEO-E47A32D9D3B9"
+  ],
+  "matrices": [
+    "UEO-E47A32D9D3B9"
+  ],
+  "eigenvalues": [
+    "UEO-E47A32D9D3B9"
+  ],
+  "probability": [
+    "UEO-E47A32D9D3B9"
+  ],
+  "models": [
+    "UEO-E47A32D9D3B9",
+    "UEO-72952A383134"
+  ],
+  "quantifies": [
+    "UEO-E47A32D9D3B9"
+  ],
+  "uncertainty": [
+    "UEO-E47A32D9D3B9"
+  ],
+  "bayes": [
+    "UEO-E47A32D9D3B9"
+  ],
+  "statistical": [
+    "UEO-E47A32D9D3B9",
+    "UEO-72952A383134"
+  ],
+  "inference": [
+    "UEO-E47A32D9D3B9"
+  ],
+  "superposition": [
+    "UEO-B5EEEF33C96F"
+  ],
+  "entanglement": [
+    "UEO-B5EEEF33C96F"
+  ],
+  "gates": [
+    "UEO-B5EEEF33C96F"
+  ],
+  "qubit": [
+    "UEO-B5EEEF33C96F"
+  ],
+  "encodes": [
+    "UEO-B5EEEF33C96F"
+  ],
+  "capable": [
+    "UEO-B5EEEF33C96F"
+  ],
+  "enabling": [
+    "UEO-B5EEEF33C96F"
+  ],
+  "interference": [
+    "UEO-B5EEEF33C96F"
+  ],
+  "algorithms": [
+    "UEO-B5EEEF33C96F",
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-72952A383134",
+    "UEO-18C0B1336FFF"
+  ],
+  "specialized": [
+    "UEO-B5EEEF33C96F"
+  ],
+  "problems": [
+    "UEO-B5EEEF33C96F"
+  ],
+  "cs": [
+    "UEO-B5EEEF33C96F",
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-72952A383134",
+    "UEO-18C0B1336FFF"
+  ],
+  "electromagnetism": [
+    "UEO-B5EEEF33C96F",
+    "UEO-0F5791732BAC"
+  ],
+  "data": [
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-72952A383134",
+    "UEO-012C9B1B50EC",
+    "UEO-18C0B1336FFF"
+  ],
+  "complexity": [
+    "UEO-D3C3F31653D8"
+  ],
+  "big-o": [
+    "UEO-D3C3F31653D8"
+  ],
+  "structure": [
+    "UEO-D3C3F31653D8"
+  ],
+  "core": [
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-4AE5265E53CE",
+    "UEO-18C0B1336FFF"
+  ],
+  "indexed": [
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B",
+    "UEO-18C0B1336FFF"
+  ],
+  "designs": [
+    "UEO-D3C3F31653D8"
+  ],
+  "efficient": [
+    "UEO-D3C3F31653D8"
+  ],
+  "evaluated": [
+    "UEO-D3C3F31653D8"
+  ],
+  "asymptotic": [
+    "UEO-D3C3F31653D8"
+  ],
+  "time": [
+    "UEO-D3C3F31653D8"
+  ],
+  "using": [
+    "UEO-D3C3F31653D8"
+  ],
+  "notation": [
+    "UEO-D3C3F31653D8"
+  ],
+  "internet": [
+    "UEO-D3C3F31653D8",
+    "UEO-CE48A587DD2B"
+  ],
+  "operating": [
+    "UEO-CE48A587DD2B"
+  ],
+  "tcp": [
+    "UEO-CE48A587DD2B"
+  ],
+  "ip": [
+    "UEO-CE48A587DD2B"
+  ],
+  "http": [
+    "UEO-CE48A587DD2B"
+  ],
+  "cryptography": [
+    "UEO-CE48A587DD2B"
+  ],
+  "network": [
+    "UEO-CE48A587DD2B"
+  ],
+  "manage": [
+    "UEO-CE48A587DD2B"
+  ],
+  "cpu": [
+    "UEO-CE48A587DD2B"
+  ],
+  "processes": [
+    "UEO-CE48A587DD2B"
+  ],
+  "layered": [
+    "UEO-CE48A587DD2B"
+  ],
+  "https": [
+    "UEO-CE48A587DD2B",
+    "UEO-012C9B1B50EC",
+    "UEO-5EB5A93F48D7",
+    "UEO-4AE5265E53CE"
+  ],
+  "protocols": [
+    "UEO-CE48A587DD2B"
+  ],
+  "enable": [
+    "UEO-CE48A587DD2B"
+  ],
+  "encrypted": [
+    "UEO-CE48A587DD2B"
+  ],
+  "global": [
+    "UEO-CE48A587DD2B"
+  ],
+  "trains": [
+    "UEO-72952A383134"
+  ],
+  "modern": [
+    "UEO-72952A383134",
+    "UEO-96576908C6F7",
+    "UEO-BA35019EF2E1"
+  ],
+  "use": [
+    "UEO-72952A383134",
+    "UEO-CBD7CA144472"
+  ],
+  "model": [
+    "UEO-72952A383134"
+  ],
+  "long-range": [
+    "UEO-72952A383134"
+  ],
+  "context": [
+    "UEO-72952A383134",
+    "UEO-5E3895340187"
+  ],
+  "language": [
+    "UEO-72952A383134",
+    "UEO-8D6B1573A4EB"
+  ],
+  "reasoning": [
+    "UEO-72952A383134"
+  ],
+  "semiconductors": [
+    "UEO-0F5791732BAC"
+  ],
+  "mechanical": [
+    "UEO-0F5791732BAC",
+    "UEO-B595106632DE"
+  ],
+  "design": [
+    "UEO-0F5791732BAC",
+    "UEO-B595106632DE"
+  ],
+  "semiconductor": [
+    "UEO-0F5791732BAC"
+  ],
+  "applies": [
+    "UEO-0F5791732BAC"
+  ],
+  "physics": [
+    "UEO-0F5791732BAC",
+    "UEO-BA35019EF2E1"
+  ],
+  "mathematics": [
+    "UEO-0F5791732BAC",
+    "UEO-5E3895340187",
+    "UEO-96576908C6F7"
+  ],
+  "power": [
+    "UEO-0F5791732BAC"
+  ],
+  "microchips": [
+    "UEO-0F5791732BAC"
+  ],
+  "thermodynamics": [
+    "UEO-0F5791732BAC"
+  ],
+  "pandas": [
+    "UEO-012C9B1B50EC"
+  ],
+  "powerful": [
+    "UEO-012C9B1B50EC"
+  ],
+  "python": [
+    "UEO-012C9B1B50EC"
+  ],
+  "toolkit": [
+    "UEO-012C9B1B50EC"
+  ],
+  "it": [
+    "UEO-012C9B1B50EC",
+    "UEO-D352C4E24DC4",
+    "UEO-8CB437AEE1BA",
+    "UEO-8D6B1573A4EB"
+  ],
+  "table": [
+    "UEO-012C9B1B50EC"
+  ],
+  "contents": [
+    "UEO-012C9B1B50EC"
+  ],
+  "picture": [
+    "UEO-012C9B1B50EC"
+  ],
+  "align": [
+    "UEO-012C9B1B50EC",
+    "UEO-5EB5A93F48D7"
+  ],
+  "center": [
+    "UEO-012C9B1B50EC",
+    "UEO-5EB5A93F48D7"
+  ],
+  "source": [
+    "UEO-012C9B1B50EC"
+  ],
+  "media": [
+    "UEO-012C9B1B50EC"
+  ],
+  "prefers-color-scheme": [
+    "UEO-012C9B1B50EC"
+  ],
+  "dark": [
+    "UEO-012C9B1B50EC"
+  ],
+  "srcset": [
+    "UEO-012C9B1B50EC"
+  ],
+  "pydata": [
+    "UEO-012C9B1B50EC"
+  ],
+  "org": [
+    "UEO-012C9B1B50EC",
+    "UEO-5EB5A93F48D7"
+  ],
+  "static": [
+    "UEO-012C9B1B50EC"
+  ],
+  "img": [
+    "UEO-012C9B1B50EC",
+    "UEO-5EB5A93F48D7"
+  ],
+  "white": [
+    "UEO-012C9B1B50EC"
+  ],
+  "svg": [
+    "UEO-012C9B1B50EC",
+    "UEO-5EB5A93F48D7",
+    "UEO-4AE5265E53CE"
+  ],
+  "alt": [
+    "UEO-012C9B1B50EC"
+  ],
+  "logo": [
+    "UEO-012C9B1B50EC",
+    "UEO-5EB5A93F48D7"
+  ],
+  "src": [
+    "UEO-012C9B1B50EC",
+    "UEO-5EB5A93F48D7"
+  ],
+  "main": [
+    "UEO-012C9B1B50EC",
+    "UEO-5EB5A93F48D7"
+  ],
+  "features": [
+    "UEO-012C9B1B50EC",
+    "UEO-5EB5A93F48D7"
+  ],
+  "get": [
+    "UEO-012C9B1B50EC"
+  ],
+  "key": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "installation": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "docker": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "support": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "--": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "tests": [
+    "UEO-5EB5A93F48D7",
+    "UEO-18C0B1336FFF"
+  ],
+  "github": [
+    "UEO-5EB5A93F48D7",
+    "UEO-4AE5265E53CE"
+  ],
+  "actions": [
+    "UEO-5EB5A93F48D7",
+    "UEO-4AE5265E53CE"
+  ],
+  "href": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "com": [
+    "UEO-5EB5A93F48D7",
+    "UEO-4AE5265E53CE"
+  ],
+  "pennylaneai": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "pennylane": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "query": [
+    "UEO-5EB5A93F48D7",
+    "UEO-4AE5265E53CE"
+  ],
+  "workflow": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "3atests": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "shields": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "io": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "status": [
+    "UEO-5EB5A93F48D7",
+    "UEO-4AE5265E53CE"
+  ],
+  "yml": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "branch": [
+    "UEO-5EB5A93F48D7",
+    "UEO-4AE5265E53CE"
+  ],
+  "style": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "flat-square": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "codecov": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "gh": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "readthedocs": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "docs": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "en": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "latest": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "projects": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "xanaduai-pennylane": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "badge": [
+    "UEO-5EB5A93F48D7",
+    "UEO-4AE5265E53CE"
+  ],
+  "version": [
+    "UEO-5EB5A93F48D7",
+    "UEO-4AE5265E53CE"
+  ],
+  "pypi": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "project": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "forum": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "discuss": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "discourse": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "posts": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "license": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "www": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "apache": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "licenses": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "license-2": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "getting": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "started": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "resources": [
+    "UEO-5EB5A93F48D7"
+  ],
+  "study": [
+    "UEO-60118AF4DC05",
+    "UEO-5D8F187E0895"
+  ],
+  "definition": [
+    "UEO-60118AF4DC05"
+  ],
+  "properties": [
+    "UEO-60118AF4DC05"
+  ],
+  "applications": [
+    "UEO-60118AF4DC05"
+  ],
+  "function": [
+    "UEO-60118AF4DC05",
+    "UEO-CBD7CA144472"
+  ],
+  "also": [
+    "UEO-B595106632DE",
+    "UEO-231E973E2013",
+    "UEO-BA35019EF2E1",
+    "UEO-8CB437AEE1BA"
+  ],
+  "known": [
+    "UEO-B595106632DE"
+  ],
+  "some": [
+    "UEO-B595106632DE"
+  ],
+  "european": [
+    "UEO-B595106632DE"
+  ],
+  "countries": [
+    "UEO-B595106632DE"
+  ],
+  "automation": [
+    "UEO-B595106632DE"
+  ],
+  "discipline": [
+    "UEO-B595106632DE"
+  ],
+  "that": [
+    "UEO-B595106632DE",
+    "UEO-5D8F187E0895",
+    "UEO-5E3895340187",
+    "UEO-231E973E2013",
+    "UEO-D31ECBE96A19",
+    "UEO-8D6B1573A4EB"
+  ],
+  "deals": [
+    "UEO-B595106632DE"
+  ],
+  "applying": [
+    "UEO-B595106632DE"
+  ],
+  "equipment": [
+    "UEO-B595106632DE"
+  ],
+  "desired": [
+    "UEO-B595106632DE"
+  ],
+  "behaviors": [
+    "UEO-B595106632DE"
+  ],
+  "environments": [
+    "UEO-B595106632DE"
+  ],
+  "controls": [
+    "UEO-B595106632DE"
+  ],
+  "overlaps": [
+    "UEO-B595106632DE"
+  ],
+  "usually": [
+    "UEO-B595106632DE"
+  ],
+  "taught": [
+    "UEO-B595106632DE"
+  ],
+  "along": [
+    "UEO-B595106632DE"
+  ],
+  "chemical": [
+    "UEO-B595106632DE"
+  ],
+  "many": [
+    "UEO-B595106632DE"
+  ],
+  "institutions": [
+    "UEO-B595106632DE"
+  ],
+  "around": [
+    "UEO-B595106632DE"
+  ],
+  "practice": [
+    "UEO-B595106632DE"
+  ],
+  "uses": [
+    "UEO-B595106632DE"
+  ],
+  "sensors": [
+    "UEO-B595106632DE"
+  ],
+  "detectors": [
+    "UEO-B595106632DE"
+  ],
+  "measure": [
+    "UEO-B595106632DE",
+    "UEO-BA35019EF2E1"
+  ],
+  "output": [
+    "UEO-B595106632DE"
+  ],
+  "performance": [
+    "UEO-B595106632DE",
+    "UEO-5D8F187E0895"
+  ],
+  "being": [
+    "UEO-B595106632DE",
+    "UEO-231E973E2013"
+  ],
+  "controlled": [
+    "UEO-B595106632DE"
+  ],
+  "these": [
+    "UEO-B595106632DE",
+    "UEO-CBD7CA144472"
+  ],
+  "are": [
+    "UEO-B595106632DE",
+    "UEO-5E3895340187",
+    "UEO-7A456B56D6DB",
+    "UEO-231E973E2013",
+    "UEO-CBD7CA144472",
+    "UEO-8CB437AEE1BA",
+    "UEO-8D6B1573A4EB"
+  ],
+  "used": [
+    "UEO-B595106632DE",
+    "UEO-CBD7CA144472"
+  ],
+  "provide": [
+    "UEO-B595106632DE"
+  ],
+  "corrective": [
+    "UEO-B595106632DE"
+  ],
+  "helping": [
+    "UEO-B595106632DE"
+  ],
+  "achieve": [
+    "UEO-B595106632DE"
+  ],
+  "designed": [
+    "UEO-B595106632DE",
+    "UEO-D352C4E24DC4"
+  ],
+  "perform": [
+    "UEO-B595106632DE"
+  ],
+  "without": [
+    "UEO-B595106632DE"
+  ],
+  "requiring": [
+    "UEO-B595106632DE"
+  ],
+  "human": [
+    "UEO-B595106632DE"
+  ],
+  "input": [
+    "UEO-B595106632DE"
+  ],
+  "called": [
+    "UEO-B595106632DE",
+    "UEO-231E973E2013",
+    "UEO-8CB437AEE1BA"
+  ],
+  "such": [
+    "UEO-B595106632DE",
+    "UEO-231E973E2013",
+    "UEO-D31ECBE96A19",
+    "UEO-CBD7CA144472"
+  ],
+  "cruise": [
+    "UEO-B595106632DE"
+  ],
+  "regulating": [
+    "UEO-B595106632DE"
+  ],
+  "speed": [
+    "UEO-B595106632DE"
+  ],
+  "car": [
+    "UEO-B595106632DE"
+  ],
+  "multi-disciplinary": [
+    "UEO-B595106632DE"
+  ],
+  "nature": [
+    "UEO-B595106632DE",
+    "UEO-96576908C6F7"
+  ],
+  "activities": [
+    "UEO-B595106632DE"
+  ],
+  "focus": [
+    "UEO-B595106632DE"
+  ],
+  "implementation": [
+    "UEO-B595106632DE"
+  ],
+  "mainly": [
+    "UEO-B595106632DE"
+  ],
+  "derived": [
+    "UEO-B595106632DE"
+  ],
+  "modeling": [
+    "UEO-B595106632DE"
+  ],
+  "diverse": [
+    "UEO-B595106632DE"
+  ],
+  "range": [
+    "UEO-B595106632DE"
+  ],
+  "programs": [
+    "UEO-5D8F187E0895"
+  ],
+  "can": [
+    "UEO-5D8F187E0895",
+    "UEO-D31ECBE96A19",
+    "UEO-BA35019EF2E1"
+  ],
+  "improve": [
+    "UEO-5D8F187E0895"
+  ],
+  "their": [
+    "UEO-5D8F187E0895"
+  ],
+  "given": [
+    "UEO-5D8F187E0895"
+  ],
+  "task": [
+    "UEO-5D8F187E0895"
+  ],
+  "automatically": [
+    "UEO-5D8F187E0895"
+  ],
+  "git": [
+    "UEO-4AE5265E53CE"
+  ],
+  "reference": [
+    "UEO-4AE5265E53CE"
+  ],
+  "build": [
+    "UEO-4AE5265E53CE"
+  ],
+  "workflows": [
+    "UEO-4AE5265E53CE"
+  ],
+  "ci": [
+    "UEO-4AE5265E53CE"
+  ],
+  "3amaster": [
+    "UEO-4AE5265E53CE"
+  ],
+  "event": [
+    "UEO-4AE5265E53CE"
+  ],
+  "3apush": [
+    "UEO-4AE5265E53CE"
+  ],
+  "gitlab": [
+    "UEO-4AE5265E53CE"
+  ],
+  "git-scm": [
+    "UEO-4AE5265E53CE"
+  ],
+  "badges": [
+    "UEO-4AE5265E53CE"
+  ],
+  "master": [
+    "UEO-4AE5265E53CE"
+  ],
+  "pipeline": [
+    "UEO-4AE5265E53CE"
+  ],
+  "pipelines": [
+    "UEO-4AE5265E53CE"
+  ],
+  "ref": [
+    "UEO-4AE5265E53CE"
+  ],
+  "james": [
+    "UEO-D352C4E24DC4"
+  ],
+  "webb": [
+    "UEO-D352C4E24DC4"
+  ],
+  "telescope": [
+    "UEO-D352C4E24DC4"
+  ],
+  "jwst": [
+    "UEO-D352C4E24DC4"
+  ],
+  "conduct": [
+    "UEO-D352C4E24DC4"
+  ],
+  "infrared": [
+    "UEO-D352C4E24DC4"
+  ],
+  "astronomy": [
+    "UEO-D352C4E24DC4",
+    "UEO-96576908C6F7"
+  ],
+  "largest": [
+    "UEO-D352C4E24DC4"
+  ],
+  "equipped": [
+    "UEO-D352C4E24DC4"
+  ],
+  "high-resolution": [
+    "UEO-D352C4E24DC4"
+  ],
+  "high-sensitivity": [
+    "UEO-D352C4E24DC4"
+  ],
+  "instruments": [
+    "UEO-D352C4E24DC4"
+  ],
+  "allowing": [
+    "UEO-D352C4E24DC4"
+  ],
+  "view": [
+    "UEO-D352C4E24DC4"
+  ],
+  "too": [
+    "UEO-D352C4E24DC4"
+  ],
+  "old": [
+    "UEO-D352C4E24DC4"
+  ],
+  "distant": [
+    "UEO-D352C4E24DC4"
+  ],
+  "faint": [
+    "UEO-D352C4E24DC4"
+  ],
+  "hubble": [
+    "UEO-D352C4E24DC4"
+  ],
+  "sine": [
+    "UEO-5E3895340187"
+  ],
+  "trigonometric": [
+    "UEO-5E3895340187"
+  ],
+  "functions": [
+    "UEO-5E3895340187"
+  ],
+  "acute": [
+    "UEO-5E3895340187"
+  ],
+  "angle": [
+    "UEO-5E3895340187",
+    "UEO-8CB437AEE1BA"
+  ],
+  "right": [
+    "UEO-5E3895340187"
+  ],
+  "triangle": [
+    "UEO-5E3895340187",
+    "UEO-8CB437AEE1BA"
+  ],
+  "ratio": [
+    "UEO-5E3895340187"
+  ],
+  "length": [
+    "UEO-5E3895340187"
+  ],
+  "side": [
+    "UEO-5E3895340187"
+  ],
+  "opposite": [
+    "UEO-5E3895340187"
+  ],
+  "longest": [
+    "UEO-5E3895340187"
+  ],
+  "hypotenuse": [
+    "UEO-5E3895340187"
+  ],
+  "adjacent": [
+    "UEO-5E3895340187",
+    "UEO-8CB437AEE1BA"
+  ],
+  "denoted": [
+    "UEO-5E3895340187"
+  ],
+  "sin": [
+    "UEO-5E3895340187"
+  ],
+  "cos": [
+    "UEO-5E3895340187"
+  ],
+  "biology": [
+    "UEO-7A456B56D6DB"
+  ],
+  "eukaryotic": [
+    "UEO-7A456B56D6DB"
+  ],
+  "cells": [
+    "UEO-7A456B56D6DB"
+  ],
+  "possess": [
+    "UEO-7A456B56D6DB"
+  ],
+  "membrane-bound": [
+    "UEO-7A456B56D6DB"
+  ],
+  "nucleus": [
+    "UEO-7A456B56D6DB"
+  ],
+  "prokaryotic": [
+    "UEO-7A456B56D6DB"
+  ],
+  "lack": [
+    "UEO-7A456B56D6DB"
+  ],
+  "but": [
+    "UEO-7A456B56D6DB"
+  ],
+  "nucleoid": [
+    "UEO-7A456B56D6DB"
+  ],
+  "region": [
+    "UEO-7A456B56D6DB"
+  ],
+  "prokaryotes": [
+    "UEO-7A456B56D6DB"
+  ],
+  "single-celled": [
+    "UEO-7A456B56D6DB"
+  ],
+  "organisms": [
+    "UEO-7A456B56D6DB"
+  ],
+  "toothed": [
+    "UEO-231E973E2013"
+  ],
+  "whale": [
+    "UEO-231E973E2013"
+  ],
+  "whales": [
+    "UEO-231E973E2013"
+  ],
+  "odontocetes": [
+    "UEO-231E973E2013"
+  ],
+  "name": [
+    "UEO-231E973E2013"
+  ],
+  "odontoceti": [
+    "UEO-231E973E2013"
+  ],
+  "parvorder": [
+    "UEO-231E973E2013"
+  ],
+  "cetaceans": [
+    "UEO-231E973E2013"
+  ],
+  "includes": [
+    "UEO-231E973E2013"
+  ],
+  "dolphins": [
+    "UEO-231E973E2013"
+  ],
+  "porpoises": [
+    "UEO-231E973E2013"
+  ],
+  "teeth": [
+    "UEO-231E973E2013"
+  ],
+  "beaked": [
+    "UEO-231E973E2013"
+  ],
+  "though": [
+    "UEO-231E973E2013"
+  ],
+  "most": [
+    "UEO-231E973E2013"
+  ],
+  "species": [
+    "UEO-231E973E2013"
+  ],
+  "males": [
+    "UEO-231E973E2013"
+  ],
+  "few": [
+    "UEO-231E973E2013"
+  ],
+  "females": [
+    "UEO-231E973E2013"
+  ],
+  "none": [
+    "UEO-231E973E2013"
+  ],
+  "sperm": [
+    "UEO-231E973E2013"
+  ],
+  "described": [
+    "UEO-231E973E2013"
+  ],
+  "they": [
+    "UEO-231E973E2013"
+  ],
+  "one": [
+    "UEO-231E973E2013",
+    "UEO-8CB437AEE1BA"
+  ],
+  "two": [
+    "UEO-231E973E2013"
+  ],
+  "living": [
+    "UEO-231E973E2013"
+  ],
+  "groups": [
+    "UEO-231E973E2013"
+  ],
+  "baleen": [
+    "UEO-231E973E2013"
+  ],
+  "mysticeti": [
+    "UEO-231E973E2013"
+  ],
+  "which": [
+    "UEO-231E973E2013",
+    "UEO-BA35019EF2E1"
+  ],
+  "atomic": [
+    "UEO-96576908C6F7"
+  ],
+  "energy": [
+    "UEO-96576908C6F7",
+    "UEO-D31ECBE96A19",
+    "UEO-BA35019EF2E1"
+  ],
+  "achievements": [
+    "UEO-96576908C6F7"
+  ],
+  "india": [
+    "UEO-96576908C6F7"
+  ],
+  "ancient": [
+    "UEO-96576908C6F7"
+  ],
+  "foundations": [
+    "UEO-96576908C6F7"
+  ],
+  "raman": [
+    "UEO-96576908C6F7"
+  ],
+  "effect": [
+    "UEO-96576908C6F7"
+  ],
+  "inelastic": [
+    "UEO-96576908C6F7"
+  ],
+  "scattering": [
+    "UEO-96576908C6F7"
+  ],
+  "photons": [
+    "UEO-96576908C6F7"
+  ],
+  "matter": [
+    "UEO-96576908C6F7"
+  ],
+  "discovered": [
+    "UEO-96576908C6F7"
+  ],
+  "sir": [
+    "UEO-96576908C6F7"
+  ],
+  "proving": [
+    "UEO-96576908C6F7"
+  ],
+  "molecular": [
+    "UEO-96576908C6F7"
+  ],
+  "vibrations": [
+    "UEO-96576908C6F7"
+  ],
+  "programme": [
+    "UEO-96576908C6F7"
+  ],
+  "isro": [
+    "UEO-96576908C6F7"
+  ],
+  "pollution": [
+    "UEO-D31ECBE96A19"
+  ],
+  "introduction": [
+    "UEO-D31ECBE96A19"
+  ],
+  "contaminants": [
+    "UEO-D31ECBE96A19"
+  ],
+  "environment": [
+    "UEO-D31ECBE96A19"
+  ],
+  "cause": [
+    "UEO-D31ECBE96A19"
+  ],
+  "harm": [
+    "UEO-D31ECBE96A19"
+  ],
+  "take": [
+    "UEO-D31ECBE96A19"
+  ],
+  "form": [
+    "UEO-D31ECBE96A19"
+  ],
+  "substance": [
+    "UEO-D31ECBE96A19"
+  ],
+  "solid": [
+    "UEO-D31ECBE96A19"
+  ],
+  "liquid": [
+    "UEO-D31ECBE96A19"
+  ],
+  "gas": [
+    "UEO-D31ECBE96A19"
+  ],
+  "radioactivity": [
+    "UEO-D31ECBE96A19"
+  ],
+  "heat": [
+    "UEO-D31ECBE96A19"
+  ],
+  "sound": [
+    "UEO-D31ECBE96A19"
+  ],
+  "light": [
+    "UEO-D31ECBE96A19"
+  ],
+  "pollutants": [
+    "UEO-D31ECBE96A19"
+  ],
+  "components": [
+    "UEO-D31ECBE96A19"
+  ],
+  "be": [
+    "UEO-D31ECBE96A19",
+    "UEO-BA35019EF2E1"
+  ],
+  "either": [
+    "UEO-D31ECBE96A19"
+  ],
+  "foreign": [
+    "UEO-D31ECBE96A19"
+  ],
+  "substances": [
+    "UEO-D31ECBE96A19"
+  ],
+  "energies": [
+    "UEO-D31ECBE96A19"
+  ],
+  "naturally": [
+    "UEO-D31ECBE96A19"
+  ],
+  "occurring": [
+    "UEO-D31ECBE96A19"
+  ],
+  "forest": [
+    "UEO-CBD7CA144472"
+  ],
+  "ecosystem": [
+    "UEO-CBD7CA144472"
+  ],
+  "dense": [
+    "UEO-CBD7CA144472"
+  ],
+  "community": [
+    "UEO-CBD7CA144472"
+  ],
+  "trees": [
+    "UEO-CBD7CA144472"
+  ],
+  "hundreds": [
+    "UEO-CBD7CA144472"
+  ],
+  "definitions": [
+    "UEO-CBD7CA144472"
+  ],
+  "throughout": [
+    "UEO-CBD7CA144472"
+  ],
+  "incorporating": [
+    "UEO-CBD7CA144472"
+  ],
+  "factors": [
+    "UEO-CBD7CA144472"
+  ],
+  "tree": [
+    "UEO-CBD7CA144472"
+  ],
+  "density": [
+    "UEO-CBD7CA144472"
+  ],
+  "height": [
+    "UEO-CBD7CA144472"
+  ],
+  "land": [
+    "UEO-CBD7CA144472"
+  ],
+  "legal": [
+    "UEO-CBD7CA144472"
+  ],
+  "standing": [
+    "UEO-CBD7CA144472"
+  ],
+  "ecological": [
+    "UEO-CBD7CA144472"
+  ],
+  "united": [
+    "UEO-CBD7CA144472"
+  ],
+  "nations": [
+    "UEO-CBD7CA144472"
+  ],
+  "food": [
+    "UEO-CBD7CA144472"
+  ],
+  "agriculture": [
+    "UEO-CBD7CA144472"
+  ],
+  "organization": [
+    "UEO-CBD7CA144472"
+  ],
+  "fao": [
+    "UEO-CBD7CA144472"
+  ],
+  "defines": [
+    "UEO-CBD7CA144472"
+  ],
+  "spanning": [
+    "UEO-CBD7CA144472"
+  ],
+  "more": [
+    "UEO-CBD7CA144472"
+  ],
+  "hectares": [
+    "UEO-CBD7CA144472"
+  ],
+  "higher": [
+    "UEO-CBD7CA144472"
+  ],
+  "meters": [
+    "UEO-CBD7CA144472"
+  ],
+  "canopy": [
+    "UEO-CBD7CA144472"
+  ],
+  "cover": [
+    "UEO-CBD7CA144472"
+  ],
+  "percent": [
+    "UEO-CBD7CA144472"
+  ],
+  "able": [
+    "UEO-CBD7CA144472"
+  ],
+  "reach": [
+    "UEO-CBD7CA144472"
+  ],
+  "thresholds": [
+    "UEO-CBD7CA144472"
+  ],
+  "situ": [
+    "UEO-CBD7CA144472"
+  ],
+  "intrinsic": [
+    "UEO-BA35019EF2E1"
+  ],
+  "quantity": [
+    "UEO-BA35019EF2E1"
+  ],
+  "body": [
+    "UEO-BA35019EF2E1"
+  ],
+  "generally": [
+    "UEO-BA35019EF2E1"
+  ],
+  "strength": [
+    "UEO-BA35019EF2E1"
+  ],
+  "gravitational": [
+    "UEO-BA35019EF2E1"
+  ],
+  "attraction": [
+    "UEO-BA35019EF2E1"
+  ],
+  "bodies": [
+    "UEO-BA35019EF2E1"
+  ],
+  "international": [
+    "UEO-BA35019EF2E1"
+  ],
+  "system": [
+    "UEO-BA35019EF2E1"
+  ],
+  "units": [
+    "UEO-BA35019EF2E1"
+  ],
+  "si": [
+    "UEO-BA35019EF2E1"
+  ],
+  "kilogram": [
+    "UEO-BA35019EF2E1"
+  ],
+  "kg": [
+    "UEO-BA35019EF2E1"
+  ],
+  "understood": [
+    "UEO-BA35019EF2E1"
+  ],
+  "content": [
+    "UEO-BA35019EF2E1"
+  ],
+  "see": [
+    "UEO-BA35019EF2E1"
+  ],
+  "mc": [
+    "UEO-BA35019EF2E1"
+  ],
+  "experimentally": [
+    "UEO-BA35019EF2E1"
+  ],
+  "inertia": [
+    "UEO-BA35019EF2E1"
+  ],
+  "meaning": [
+    "UEO-BA35019EF2E1",
+    "UEO-8D6B1573A4EB"
+  ],
+  "resistance": [
+    "UEO-BA35019EF2E1"
+  ],
+  "acceleration": [
+    "UEO-BA35019EF2E1"
+  ],
+  "velocity": [
+    "UEO-BA35019EF2E1"
+  ],
+  "when": [
+    "UEO-BA35019EF2E1"
+  ],
+  "net": [
+    "UEO-BA35019EF2E1"
+  ],
+  "force": [
+    "UEO-BA35019EF2E1"
+  ],
+  "applied": [
+    "UEO-BA35019EF2E1"
+  ],
+  "trigon": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "polygon": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "consisting": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "three": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "sides": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "connected": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "corners": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "basic": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "simplest": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "polygons": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "zero-dimensional": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "connecting": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "them": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "one-dimensional": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "line": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "segments": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "has": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "internal": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "angles": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "bounded": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "pair": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "sum": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "always": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "equals": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "straight": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "degrees": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "radians": [
+    "UEO-8CB437AEE1BA"
+  ],
+  "idiom": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "phrase": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "expression": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "largely": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "exclusively": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "carries": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "figurative": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "non-literal": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "rather": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "making": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "literal": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "sense": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "categorized": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "formulaic": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "idiomatic": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "different": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "meanings": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "word": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "inside": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "idioms": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "occur": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "frequently": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "languages": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "english": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "alone": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "there": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "estimated": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "twenty-five": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "thousand": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "expressions": [
+    "UEO-8D6B1573A4EB"
+  ],
+  "databases": [
+    "UEO-18C0B1336FFF"
+  ],
+  "acid": [
+    "UEO-18C0B1336FFF"
+  ],
+  "cap": [
+    "UEO-18C0B1336FFF"
+  ],
+  "bft": [
+    "UEO-18C0B1336FFF"
+  ],
+  "hashing": [
+    "UEO-18C0B1336FFF"
+  ],
+  "backprop": [
+    "UEO-18C0B1336FFF"
+  ],
+  "turing": [
+    "UEO-18C0B1336FFF"
+  ],
+  "test": [
+    "UEO-18C0B1336FFF"
+  ],
+  "atomicity": [
+    "UEO-18C0B1336FFF"
+  ],
+  "consistency": [
+    "UEO-18C0B1336FFF"
+  ],
+  "isolation": [
+    "UEO-18C0B1336FFF"
+  ],
+  "relational": [
+    "UEO-18C0B1336FFF"
+  ],
+  "database": [
+    "UEO-18C0B1336FFF"
+  ],
+  "transactions": [
+    "UEO-18C0B1336FFF"
+  ],
+  "guarantee": [
+    "UEO-18C0B1336FFF"
+  ],
+  "durability": [
+    "UEO-18C0B1336FFF"
+  ],
+  "proves": [
+    "UEO-18C0B1336FFF"
+  ],
+  "partition-tolerant": [
+    "UEO-18C0B1336FFF"
+  ],
+  "stores": [
+    "UEO-18C0B1336FFF"
+  ],
+  "trade": [
+    "UEO-18C0B1336FFF"
+  ],
+  "vs": [
+    "UEO-18C0B1336FFF"
+  ],
+  "availability": [
+    "UEO-18C0B1336FFF"
+  ],
+  "fault": [
+    "UEO-18C0B1336FFF"
+  ],
+  "tolerance": [
+    "UEO-18C0B1336FFF"
+  ],
+  "tolerates": [
+    "UEO-18C0B1336FFF"
+  ],
+  "malicious": [
+    "UEO-18C0B1336FFF"
+  ],
+  "nodes": [
+    "UEO-18C0B1336FFF"
+  ],
+  "human-indistinguishable": [
+    "UEO-18C0B1336FFF"
+  ],
+  "conversation": [
+    "UEO-18C0B1336FFF"
+  ]
+}

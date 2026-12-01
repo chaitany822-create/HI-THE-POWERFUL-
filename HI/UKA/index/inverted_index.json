@@ -1,0 +1,5439 @@
+{
+  "10": [
+    "UKA-A5587230295A"
+  ],
+  "12": [
+    "UKA-937194F118A0",
+    "UKA-544BD8B5BF16"
+  ],
+  "26": [
+    "UKA-544BD8B5BF16",
+    "UKA-39501E29E3FA"
+  ],
+  "28": [
+    "UKA-25FEF61A8E84"
+  ],
+  "29": [
+    "UKA-A1212690D0C6"
+  ],
+  "35": [
+    "UKA-544BD8B5BF16"
+  ],
+  "36": [
+    "UKA-544BD8B5BF16"
+  ],
+  "44": [
+    "UKA-9F449591A3D4"
+  ],
+  "51": [
+    "UKA-544BD8B5BF16"
+  ],
+  "66": [
+    "UKA-A5587230295A"
+  ],
+  "92": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "108": [
+    "UKA-B97F61371AB0"
+  ],
+  "1300": [
+    "UKA-458BB7885F02"
+  ],
+  "1608": [
+    "UKA-F9367CC91C2D"
+  ],
+  "1609": [
+    "UKA-F9367CC91C2D"
+  ],
+  "1789": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "1857": [
+    "UKA-F3D8B64839BF"
+  ],
+  "1900": [
+    "UKA-ARC-IVC-007"
+  ],
+  "1903": [
+    "UKA-8189C7E20F9F"
+  ],
+  "1904": [
+    "UKA-B97F61371AB0"
+  ],
+  "1911": [
+    "UKA-25FEF61A8E84"
+  ],
+  "1931": [
+    "UKA-25FEF61A8E84"
+  ],
+  "1947": [
+    "UKA-F3D8B64839BF",
+    "UKA-B97F61371AB0"
+  ],
+  "1949": [
+    "UKA-39501E29E3FA"
+  ],
+  "1950": [
+    "UKA-544BD8B5BF16",
+    "UKA-39501E29E3FA"
+  ],
+  "1958": [
+    "UKA-B97F61371AB0"
+  ],
+  "1998": [
+    "UKA-1822006126D8"
+  ],
+  "2021": [
+    "UKA-A5587230295A"
+  ],
+  "2022": [
+    "UKA-A5587230295A"
+  ],
+  "2023": [
+    "UKA-9F449591A3D4",
+    "UKA-A5587230295A"
+  ],
+  "2024": [
+    "UKA-A5587230295A"
+  ],
+  "2025": [
+    "UKA-A5587230295A"
+  ],
+  "2026": [
+    "UKA-9F449591A3D4"
+  ],
+  "2600": [
+    "UKA-ARC-IVC-007"
+  ],
+  "3300": [
+    "UKA-458BB7885F02"
+  ],
+  "1425423212": [
+    "UKA-A5587230295A"
+  ],
+  "1438069596": [
+    "UKA-A5587230295A"
+  ],
+  "1450935791": [
+    "UKA-A5587230295A"
+  ],
+  "1463865525": [
+    "UKA-A5587230295A"
+  ],
+  "del": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "first": [
+    "UKA-MTH-GODEL-001",
+    "UKA-6CE491DB0977",
+    "UKA-B97F61371AB0"
+  ],
+  "and": [
+    "UKA-MTH-GODEL-001",
+    "UKA-PHY-QED-003",
+    "UKA-BIO-PHOTO-004",
+    "UKA-GEN-CRISPR-005",
+    "UKA-OCE-THC-006",
+    "UKA-ARC-IVC-007",
+    "UKA-LAW-SEPPOW-009",
+    "UKA-COG-CLT-010",
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-B0F4B7D3D09E",
+    "UKA-54F127C3EE32",
+    "UKA-34839B2FD250",
+    "UKA-C4EFCA8EA646",
+    "UKA-6CE491DB0977",
+    "UKA-F15095D20212",
+    "UKA-5EA2FF079757",
+    "UKA-618A25BF7594",
+    "UKA-31156F924599",
+    "UKA-97510FBC9DDB",
+    "UKA-A1212690D0C6",
+    "UKA-CF7FE3B93B0D",
+    "UKA-DD50772FA2F5",
+    "UKA-0F596E4DDF45",
+    "UKA-8E62EA4D1A58",
+    "UKA-07A93C7F9E14",
+    "UKA-F3D8B64839BF",
+    "UKA-6F70CEDC02BA",
+    "UKA-C852596EEF18",
+    "UKA-9F449591A3D4",
+    "UKA-FFEA87F4B39E",
+    "UKA-417F9709D271",
+    "UKA-E70AB2302BB3",
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8",
+    "UKA-445849E996F9",
+    "UKA-5CA27EEF935A",
+    "UKA-21155B884324",
+    "UKA-7431E2690FA8",
+    "UKA-B97F61371AB0",
+    "UKA-1A8FD8DECA9B",
+    "UKA-9D90DA1D7946",
+    "UKA-C3F2D8437648",
+    "UKA-6AD640AF8BBD",
+    "UKA-DAA5CCE2547F",
+    "UKA-544BD8B5BF16",
+    "UKA-25FEF61A8E84",
+    "UKA-458BB7885F02",
+    "UKA-FF68326DDFFC",
+    "UKA-61BF89B35642",
+    "UKA-39501E29E3FA",
+    "UKA-123FDF7230E5",
+    "UKA-F9367CC91C2D"
+  ],
+  "second": [
+    "UKA-MTH-GODEL-001",
+    "UKA-6CE491DB0977"
+  ],
+  "incompleteness": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "theorems": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "limits": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "of": [
+    "UKA-MTH-GODEL-001",
+    "UKA-PHY-GR-002",
+    "UKA-PHY-QED-003",
+    "UKA-GEN-CRISPR-005",
+    "UKA-OCE-THC-006",
+    "UKA-ARC-IVC-007",
+    "UKA-ECO-DWL-008",
+    "UKA-LAW-SEPPOW-009",
+    "UKA-34839B2FD250",
+    "UKA-C4EFCA8EA646",
+    "UKA-6CE491DB0977",
+    "UKA-CF7FE3B93B0D",
+    "UKA-8E62EA4D1A58",
+    "UKA-F3D8B64839BF",
+    "UKA-9F449591A3D4",
+    "UKA-E70AB2302BB3",
+    "UKA-3BE851D20B61",
+    "UKA-1EB433699373",
+    "UKA-937194F118A0",
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8",
+    "UKA-445849E996F9",
+    "UKA-5CA27EEF935A",
+    "UKA-7431E2690FA8",
+    "UKA-56288C429957",
+    "UKA-B97F61371AB0",
+    "UKA-FEC9B78F0FC9",
+    "UKA-1A8FD8DECA9B",
+    "UKA-DAA5CCE2547F",
+    "UKA-544BD8B5BF16",
+    "UKA-25FEF61A8E84",
+    "UKA-458BB7885F02",
+    "UKA-39501E29E3FA"
+  ],
+  "formal": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "axiomatic": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "arithmetic": [
+    "UKA-MTH-GODEL-001",
+    "UKA-DD50772FA2F5"
+  ],
+  "pure": [
+    "UKA-MTH-GODEL-001",
+    "UKA-DD50772FA2F5"
+  ],
+  "applied": [
+    "UKA-MTH-GODEL-001",
+    "UKA-DD50772FA2F5"
+  ],
+  "mathematics": [
+    "UKA-MTH-GODEL-001",
+    "UKA-DD50772FA2F5",
+    "UKA-4749948D78BD"
+  ],
+  "number": [
+    "UKA-MTH-GODEL-001",
+    "UKA-DD50772FA2F5",
+    "UKA-B97F61371AB0"
+  ],
+  "theory": [
+    "UKA-MTH-GODEL-001",
+    "UKA-PHY-GR-002",
+    "UKA-PHY-QED-003",
+    "UKA-COG-CLT-010",
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "foundations": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "any": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "consistent": [
+    "UKA-MTH-GODEL-001",
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "effectively": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "axiomatized": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "system": [
+    "UKA-MTH-GODEL-001",
+    "UKA-A1212690D0C6",
+    "UKA-F9367CC91C2D"
+  ],
+  "capable": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "expressing": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "peano": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "contains": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "true": [
+    "UKA-MTH-GODEL-001",
+    "UKA-4749948D78BD",
+    "UKA-F0F935D1FC19"
+  ],
+  "statements": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "unprovable": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "within": [
+    "UKA-MTH-GODEL-001",
+    "UKA-B97F61371AB0",
+    "UKA-DAA5CCE2547F",
+    "UKA-25FEF61A8E84"
+  ],
+  "the": [
+    "UKA-MTH-GODEL-001",
+    "UKA-PHY-GR-002",
+    "UKA-PHY-QED-003",
+    "UKA-BIO-PHOTO-004",
+    "UKA-ARC-IVC-007",
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-B0F4B7D3D09E",
+    "UKA-54F127C3EE32",
+    "UKA-34839B2FD250",
+    "UKA-C4EFCA8EA646",
+    "UKA-5EA2FF079757",
+    "UKA-A1212690D0C6",
+    "UKA-0F596E4DDF45",
+    "UKA-8E62EA4D1A58",
+    "UKA-F3D8B64839BF",
+    "UKA-C852596EEF18",
+    "UKA-9F449591A3D4",
+    "UKA-E70AB2302BB3",
+    "UKA-3BE851D20B61",
+    "UKA-1EB433699373",
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8",
+    "UKA-5CA27EEF935A",
+    "UKA-21155B884324",
+    "UKA-7431E2690FA8",
+    "UKA-56288C429957",
+    "UKA-B97F61371AB0",
+    "UKA-FEC9B78F0FC9",
+    "UKA-1A8FD8DECA9B",
+    "UKA-9D90DA1D7946",
+    "UKA-DAA5CCE2547F",
+    "UKA-544BD8B5BF16",
+    "UKA-25FEF61A8E84",
+    "UKA-458BB7885F02",
+    "UKA-39501E29E3FA",
+    "UKA-123FDF7230E5"
+  ],
+  "cannot": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "prove": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "its": [
+    "UKA-MTH-GODEL-001",
+    "UKA-B97F61371AB0"
+  ],
+  "own": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "consistency": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "turing": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "halting": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "problem": [
+    "UKA-MTH-GODEL-001",
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "epistemic": [
+    "UKA-MTH-GODEL-001"
+  ],
+  "general": [
+    "UKA-PHY-GR-002",
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-9D90DA1D7946",
+    "UKA-DAA5CCE2547F"
+  ],
+  "relativity": [
+    "UKA-PHY-GR-002",
+    "UKA-PHY-QED-003",
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "einstein": [
+    "UKA-PHY-GR-002"
+  ],
+  "field": [
+    "UKA-PHY-GR-002",
+    "UKA-PHY-QED-003",
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-8189C7E20F9F",
+    "UKA-7431E2690FA8"
+  ],
+  "equations": [
+    "UKA-PHY-GR-002",
+    "UKA-F15095D20212"
+  ],
+  "metric": [
+    "UKA-PHY-GR-002"
+  ],
+  "gravitation": [
+    "UKA-PHY-GR-002",
+    "UKA-C4EFCA8EA646"
+  ],
+  "physics": [
+    "UKA-PHY-GR-002",
+    "UKA-PHY-QED-003",
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-C4EFCA8EA646",
+    "UKA-6CE491DB0977",
+    "UKA-E70AB2302BB3",
+    "UKA-B97F61371AB0"
+  ],
+  "quantum": [
+    "UKA-PHY-GR-002",
+    "UKA-PHY-QED-003",
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-F15095D20212",
+    "UKA-B97F61371AB0",
+    "UKA-FF68326DDFFC",
+    "UKA-F9367CC91C2D"
+  ],
+  "relativistic": [
+    "UKA-PHY-GR-002",
+    "UKA-PHY-QED-003"
+  ],
+  "identifying": [
+    "UKA-PHY-GR-002"
+  ],
+  "not": [
+    "UKA-PHY-GR-002",
+    "UKA-4749948D78BD"
+  ],
+  "as": [
+    "UKA-PHY-GR-002",
+    "UKA-ECO-DWL-008",
+    "UKA-F15095D20212",
+    "UKA-1EB433699373",
+    "UKA-8189C7E20F9F",
+    "UKA-5CA27EEF935A",
+    "UKA-7431E2690FA8",
+    "UKA-B97F61371AB0",
+    "UKA-1A8FD8DECA9B",
+    "UKA-9D90DA1D7946"
+  ],
+  "newtonian": [
+    "UKA-PHY-GR-002"
+  ],
+  "force": [
+    "UKA-PHY-GR-002",
+    "UKA-C4EFCA8EA646",
+    "UKA-FF68326DDFFC"
+  ],
+  "in": [
+    "UKA-PHY-GR-002",
+    "UKA-ARC-IVC-007",
+    "UKA-B0F4B7D3D09E",
+    "UKA-31156F924599",
+    "UKA-8E817F30287F",
+    "UKA-07A93C7F9E14",
+    "UKA-F3D8B64839BF",
+    "UKA-9F449591A3D4",
+    "UKA-4749948D78BD",
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8",
+    "UKA-7431E2690FA8",
+    "UKA-B97F61371AB0",
+    "UKA-FEC9B78F0FC9",
+    "UKA-9D90DA1D7946",
+    "UKA-A5587230295A",
+    "UKA-25FEF61A8E84",
+    "UKA-123FDF7230E5"
+  ],
+  "flat": [
+    "UKA-PHY-GR-002"
+  ],
+  "space": [
+    "UKA-PHY-GR-002"
+  ],
+  "but": [
+    "UKA-PHY-GR-002"
+  ],
+  "manifestation": [
+    "UKA-PHY-GR-002"
+  ],
+  "4d": [
+    "UKA-PHY-GR-002"
+  ],
+  "lorentzian": [
+    "UKA-PHY-GR-002"
+  ],
+  "spacetime": [
+    "UKA-PHY-GR-002"
+  ],
+  "curvature": [
+    "UKA-PHY-GR-002"
+  ],
+  "sourced": [
+    "UKA-PHY-GR-002"
+  ],
+  "by": [
+    "UKA-PHY-GR-002",
+    "UKA-BIO-PHOTO-004",
+    "UKA-OCE-THC-006",
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-F15095D20212",
+    "UKA-97510FBC9DDB",
+    "UKA-07A93C7F9E14",
+    "UKA-F3D8B64839BF",
+    "UKA-6F70CEDC02BA",
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8",
+    "UKA-21155B884324",
+    "UKA-B97F61371AB0",
+    "UKA-458BB7885F02",
+    "UKA-61BF89B35642"
+  ],
+  "stress-energy-momentum": [
+    "UKA-PHY-GR-002"
+  ],
+  "tensor": [
+    "UKA-PHY-GR-002"
+  ],
+  "black": [
+    "UKA-PHY-GR-002",
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-A1212690D0C6",
+    "UKA-B97F61371AB0"
+  ],
+  "hole": [
+    "UKA-PHY-GR-002",
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "thermodynamics": [
+    "UKA-PHY-GR-002",
+    "UKA-C4EFCA8EA646",
+    "UKA-6CE491DB0977",
+    "UKA-618A25BF7594",
+    "UKA-E70AB2302BB3"
+  ],
+  "lambda-cdm": [
+    "UKA-PHY-GR-002"
+  ],
+  "cosmology": [
+    "UKA-PHY-GR-002"
+  ],
+  "electrodynamics": [
+    "UKA-PHY-QED-003"
+  ],
+  "qed": [
+    "UKA-PHY-QED-003"
+  ],
+  "gauge": [
+    "UKA-PHY-QED-003"
+  ],
+  "electromagnetism": [
+    "UKA-PHY-QED-003",
+    "UKA-C4EFCA8EA646",
+    "UKA-5EA2FF079757",
+    "UKA-FF68326DDFFC"
+  ],
+  "renormalizable": [
+    "UKA-PHY-QED-003"
+  ],
+  "abelian": [
+    "UKA-PHY-QED-003"
+  ],
+  "describing": [
+    "UKA-PHY-QED-003"
+  ],
+  "interactions": [
+    "UKA-PHY-QED-003"
+  ],
+  "between": [
+    "UKA-PHY-QED-003",
+    "UKA-B97F61371AB0"
+  ],
+  "electrically": [
+    "UKA-PHY-QED-003"
+  ],
+  "charged": [
+    "UKA-PHY-QED-003"
+  ],
+  "spin-1": [
+    "UKA-PHY-QED-003"
+  ],
+  "dirac": [
+    "UKA-PHY-QED-003"
+  ],
+  "fermions": [
+    "UKA-PHY-QED-003"
+  ],
+  "quantized": [
+    "UKA-PHY-QED-003"
+  ],
+  "photon": [
+    "UKA-PHY-QED-003"
+  ],
+  "bosons": [
+    "UKA-PHY-QED-003"
+  ],
+  "yee": [
+    "UKA-PHY-QED-003"
+  ],
+  "fdtd": [
+    "UKA-PHY-QED-003"
+  ],
+  "electromagnetic": [
+    "UKA-PHY-QED-003",
+    "UKA-BIO-PHOTO-004",
+    "UKA-F15095D20212"
+  ],
+  "solver": [
+    "UKA-PHY-QED-003",
+    "UKA-OCE-THC-006"
+  ],
+  "surface": [
+    "UKA-PHY-QED-003",
+    "UKA-OCE-THC-006",
+    "UKA-C852596EEF18",
+    "UKA-937194F118A0"
+  ],
+  "code": [
+    "UKA-PHY-QED-003",
+    "UKA-8E817F30287F"
+  ],
+  "qec": [
+    "UKA-PHY-QED-003"
+  ],
+  "oxygenic": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-1EB433699373"
+  ],
+  "photosynthesis": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-B0F4B7D3D09E",
+    "UKA-54F127C3EE32",
+    "UKA-34839B2FD250",
+    "UKA-31156F924599",
+    "UKA-CF7FE3B93B0D",
+    "UKA-1EB433699373"
+  ],
+  "calvin-benson": [
+    "UKA-BIO-PHOTO-004"
+  ],
+  "cycle": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-B0F4B7D3D09E",
+    "UKA-54F127C3EE32"
+  ],
+  "light-dependent": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-B0F4B7D3D09E"
+  ],
+  "z-scheme": [
+    "UKA-BIO-PHOTO-004"
+  ],
+  "carbon": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-B0F4B7D3D09E",
+    "UKA-54F127C3EE32",
+    "UKA-CF7FE3B93B0D",
+    "UKA-B97F61371AB0"
+  ],
+  "fixation": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-B0F4B7D3D09E"
+  ],
+  "biology": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-GEN-CRISPR-005",
+    "UKA-97510FBC9DDB",
+    "UKA-417F9709D271",
+    "UKA-1EB433699373",
+    "UKA-7431E2690FA8",
+    "UKA-61BF89B35642",
+    "UKA-B4AC1DADF3F4",
+    "UKA-F9367CC91C2D"
+  ],
+  "cellular": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-B0F4B7D3D09E",
+    "UKA-54F127C3EE32",
+    "UKA-34839B2FD250"
+  ],
+  "bioenergetics": [
+    "UKA-BIO-PHOTO-004"
+  ],
+  "biochemical": [
+    "UKA-BIO-PHOTO-004"
+  ],
+  "process": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-3BE851D20B61",
+    "UKA-1EB433699373",
+    "UKA-B97F61371AB0",
+    "UKA-FEC9B78F0FC9"
+  ],
+  "which": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-8189C7E20F9F",
+    "UKA-21155B884324",
+    "UKA-B97F61371AB0",
+    "UKA-FEC9B78F0FC9"
+  ],
+  "photoautotrophs": [
+    "UKA-BIO-PHOTO-004"
+  ],
+  "convert": [
+    "UKA-BIO-PHOTO-004"
+  ],
+  "solar": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-B0F4B7D3D09E",
+    "UKA-A1212690D0C6",
+    "UKA-B97F61371AB0",
+    "UKA-F9367CC91C2D"
+  ],
+  "energy": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-B0F4B7D3D09E",
+    "UKA-54F127C3EE32",
+    "UKA-6CE491DB0977",
+    "UKA-E70AB2302BB3",
+    "UKA-B97F61371AB0",
+    "UKA-5AC0FA80CA38",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "water": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-OCE-THC-006",
+    "UKA-54F127C3EE32",
+    "UKA-31156F924599",
+    "UKA-CF7FE3B93B0D",
+    "UKA-1EB433699373",
+    "UKA-5AC0FA80CA38"
+  ],
+  "atmospheric": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-5EA2FF079757"
+  ],
+  "co2": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-FEC9B78F0FC9"
+  ],
+  "into": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-B0F4B7D3D09E",
+    "UKA-54F127C3EE32",
+    "UKA-34839B2FD250",
+    "UKA-A1212690D0C6",
+    "UKA-07A93C7F9E14",
+    "UKA-6F70CEDC02BA",
+    "UKA-61BF89B35642"
+  ],
+  "chemical": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-B0F4B7D3D09E",
+    "UKA-618A25BF7594",
+    "UKA-31156F924599",
+    "UKA-3BE851D20B61"
+  ],
+  "atp": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-54F127C3EE32"
+  ],
+  "nadph": [
+    "UKA-BIO-PHOTO-004"
+  ],
+  "carriers": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-B97F61371AB0"
+  ],
+  "hexose": [
+    "UKA-BIO-PHOTO-004"
+  ],
+  "carbohydrates": [
+    "UKA-BIO-PHOTO-004"
+  ],
+  "molecular": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-GEN-CRISPR-005"
+  ],
+  "o2": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-5EA2FF079757"
+  ],
+  "global": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-OCE-THC-006",
+    "UKA-417F9709D271",
+    "UKA-6AD640AF8BBD",
+    "UKA-AF26A5D62CD6"
+  ],
+  "sequestration": [
+    "UKA-BIO-PHOTO-004"
+  ],
+  "respiration": [
+    "UKA-BIO-PHOTO-004",
+    "UKA-B0F4B7D3D09E",
+    "UKA-54F127C3EE32",
+    "UKA-34839B2FD250"
+  ],
+  "dna": [
+    "UKA-GEN-CRISPR-005",
+    "UKA-34839B2FD250",
+    "UKA-8E817F30287F",
+    "UKA-97510FBC9DDB",
+    "UKA-5AC0FA80CA38",
+    "UKA-61BF89B35642"
+  ],
+  "double": [
+    "UKA-GEN-CRISPR-005",
+    "UKA-8E817F30287F"
+  ],
+  "helix": [
+    "UKA-GEN-CRISPR-005",
+    "UKA-8E817F30287F"
+  ],
+  "crispr-cas9": [
+    "UKA-GEN-CRISPR-005",
+    "UKA-61BF89B35642"
+  ],
+  "programmable": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "cleavage": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "antiparallel": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "nucleic": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "acid": [
+    "UKA-GEN-CRISPR-005",
+    "UKA-31156F924599"
+  ],
+  "encoding": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "rna-guided": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "endonuclease": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "genetics": [
+    "UKA-GEN-CRISPR-005",
+    "UKA-8E817F30287F",
+    "UKA-7431E2690FA8"
+  ],
+  "complementary": [
+    "UKA-GEN-CRISPR-005",
+    "UKA-8E817F30287F"
+  ],
+  "watson-crick": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "base-paired": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "polynucleotide": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "storage": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "genetic": [
+    "UKA-GEN-CRISPR-005",
+    "UKA-8E817F30287F",
+    "UKA-97510FBC9DDB"
+  ],
+  "information": [
+    "UKA-GEN-CRISPR-005",
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-9D90DA1D7946"
+  ],
+  "paired": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "with": [
+    "UKA-GEN-CRISPR-005",
+    "UKA-LAW-SEPPOW-009",
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-31156F924599",
+    "UKA-CF7FE3B93B0D",
+    "UKA-0F596E4DDF45",
+    "UKA-E70AB2302BB3",
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8",
+    "UKA-5CA27EEF935A",
+    "UKA-7431E2690FA8",
+    "UKA-56288C429957",
+    "UKA-B97F61371AB0"
+  ],
+  "cas9": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "site-specific": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "double-strand": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "next": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "to": [
+    "UKA-GEN-CRISPR-005",
+    "UKA-LAW-SEPPOW-009",
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-618A25BF7594",
+    "UKA-31156F924599",
+    "UKA-8E62EA4D1A58",
+    "UKA-F3D8B64839BF",
+    "UKA-E70AB2302BB3",
+    "UKA-3BE851D20B61",
+    "UKA-1EB433699373",
+    "UKA-937194F118A0",
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8",
+    "UKA-F0F935D1FC19",
+    "UKA-21155B884324",
+    "UKA-7431E2690FA8",
+    "UKA-56288C429957",
+    "UKA-B97F61371AB0",
+    "UKA-FEC9B78F0FC9",
+    "UKA-9D90DA1D7946",
+    "UKA-458BB7885F02",
+    "UKA-5AC0FA80CA38"
+  ],
+  "ngg": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "pam": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "motif": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "diagnostics": [
+    "UKA-GEN-CRISPR-005"
+  ],
+  "prime": [
+    "UKA-GEN-CRISPR-005",
+    "UKA-DD50772FA2F5"
+  ],
+  "editing": [
+    "UKA-GEN-CRISPR-005",
+    "UKA-61BF89B35642"
+  ],
+  "atlantic": [
+    "UKA-OCE-THC-006"
+  ],
+  "meridional": [
+    "UKA-OCE-THC-006"
+  ],
+  "overturning": [
+    "UKA-OCE-THC-006"
+  ],
+  "thermohaline": [
+    "UKA-OCE-THC-006"
+  ],
+  "circulation": [
+    "UKA-OCE-THC-006"
+  ],
+  "density-driven": [
+    "UKA-OCE-THC-006"
+  ],
+  "ocean": [
+    "UKA-OCE-THC-006",
+    "UKA-417F9709D271"
+  ],
+  "conveyor": [
+    "UKA-OCE-THC-006"
+  ],
+  "oceanography": [
+    "UKA-OCE-THC-006"
+  ],
+  "planetary-scale": [
+    "UKA-OCE-THC-006"
+  ],
+  "driven": [
+    "UKA-OCE-THC-006",
+    "UKA-6F70CEDC02BA"
+  ],
+  "buoyancy": [
+    "UKA-OCE-THC-006"
+  ],
+  "fluxes": [
+    "UKA-OCE-THC-006"
+  ],
+  "temperature": [
+    "UKA-OCE-THC-006",
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-C852596EEF18",
+    "UKA-E70AB2302BB3",
+    "UKA-B97F61371AB0",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "thermo": [
+    "UKA-OCE-THC-006"
+  ],
+  "salinity": [
+    "UKA-OCE-THC-006"
+  ],
+  "haline": [
+    "UKA-OCE-THC-006"
+  ],
+  "sinking": [
+    "UKA-OCE-THC-006"
+  ],
+  "cold": [
+    "UKA-OCE-THC-006"
+  ],
+  "saline": [
+    "UKA-OCE-THC-006"
+  ],
+  "at": [
+    "UKA-OCE-THC-006",
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-B97F61371AB0"
+  ],
+  "high": [
+    "UKA-OCE-THC-006",
+    "UKA-B97F61371AB0"
+  ],
+  "latitudes": [
+    "UKA-OCE-THC-006"
+  ],
+  "finite": [
+    "UKA-OCE-THC-006"
+  ],
+  "volume": [
+    "UKA-OCE-THC-006"
+  ],
+  "navier-stokes": [
+    "UKA-OCE-THC-006"
+  ],
+  "incompressible": [
+    "UKA-OCE-THC-006"
+  ],
+  "paleoclimate": [
+    "UKA-OCE-THC-006"
+  ],
+  "tipping": [
+    "UKA-OCE-THC-006"
+  ],
+  "points": [
+    "UKA-OCE-THC-006"
+  ],
+  "indus": [
+    "UKA-ARC-IVC-007",
+    "UKA-0F596E4DDF45",
+    "UKA-458BB7885F02"
+  ],
+  "valley": [
+    "UKA-ARC-IVC-007",
+    "UKA-0F596E4DDF45",
+    "UKA-458BB7885F02"
+  ],
+  "harappan": [
+    "UKA-ARC-IVC-007",
+    "UKA-458BB7885F02"
+  ],
+  "urban": [
+    "UKA-ARC-IVC-007",
+    "UKA-0F596E4DDF45",
+    "UKA-458BB7885F02"
+  ],
+  "civilization": [
+    "UKA-ARC-IVC-007",
+    "UKA-0F596E4DDF45",
+    "UKA-458BB7885F02"
+  ],
+  "mature": [
+    "UKA-ARC-IVC-007"
+  ],
+  "bce": [
+    "UKA-ARC-IVC-007",
+    "UKA-458BB7885F02"
+  ],
+  "archaeology": [
+    "UKA-ARC-IVC-007"
+  ],
+  "one": [
+    "UKA-ARC-IVC-007",
+    "UKA-3BE851D20B61",
+    "UKA-B97F61371AB0"
+  ],
+  "earliest": [
+    "UKA-ARC-IVC-007"
+  ],
+  "bronze": [
+    "UKA-ARC-IVC-007",
+    "UKA-458BB7885F02"
+  ],
+  "age": [
+    "UKA-ARC-IVC-007",
+    "UKA-458BB7885F02"
+  ],
+  "civilizations": [
+    "UKA-ARC-IVC-007",
+    "UKA-0F596E4DDF45",
+    "UKA-F3D8B64839BF",
+    "UKA-123FDF7230E5"
+  ],
+  "centered": [
+    "UKA-ARC-IVC-007"
+  ],
+  "ghaggar-hakra": [
+    "UKA-ARC-IVC-007"
+  ],
+  "alluvial": [
+    "UKA-ARC-IVC-007"
+  ],
+  "plains": [
+    "UKA-ARC-IVC-007",
+    "UKA-9F449591A3D4"
+  ],
+  "noted": [
+    "UKA-ARC-IVC-007"
+  ],
+  "for": [
+    "UKA-ARC-IVC-007",
+    "UKA-B97F61371AB0",
+    "UKA-FEC9B78F0FC9"
+  ],
+  "grid-planned": [
+    "UKA-ARC-IVC-007"
+  ],
+  "fired-brick": [
+    "UKA-ARC-IVC-007"
+  ],
+  "cities": [
+    "UKA-ARC-IVC-007",
+    "UKA-0F596E4DDF45"
+  ],
+  "standardized": [
+    "UKA-ARC-IVC-007"
+  ],
+  "weights": [
+    "UKA-ARC-IVC-007"
+  ],
+  "covered": [
+    "UKA-ARC-IVC-007"
+  ],
+  "municipal": [
+    "UKA-ARC-IVC-007"
+  ],
+  "drainage": [
+    "UKA-ARC-IVC-007"
+  ],
+  "hydraulic": [
+    "UKA-ARC-IVC-007",
+    "UKA-458BB7885F02"
+  ],
+  "engineering": [
+    "UKA-ARC-IVC-007",
+    "UKA-F15095D20212",
+    "UKA-07A93C7F9E14",
+    "UKA-458BB7885F02"
+  ],
+  "morphology": [
+    "UKA-ARC-IVC-007"
+  ],
+  "market": [
+    "UKA-ECO-DWL-008"
+  ],
+  "equilibrium": [
+    "UKA-ECO-DWL-008",
+    "UKA-6CE491DB0977",
+    "UKA-FFEA87F4B39E"
+  ],
+  "marshallian": [
+    "UKA-ECO-DWL-008"
+  ],
+  "deadweight": [
+    "UKA-ECO-DWL-008"
+  ],
+  "loss": [
+    "UKA-ECO-DWL-008"
+  ],
+  "allocative": [
+    "UKA-ECO-DWL-008"
+  ],
+  "inefficiency": [
+    "UKA-ECO-DWL-008"
+  ],
+  "triangle": [
+    "UKA-ECO-DWL-008"
+  ],
+  "harberger": [
+    "UKA-ECO-DWL-008"
+  ],
+  "welfare": [
+    "UKA-ECO-DWL-008"
+  ],
+  "economics": [
+    "UKA-ECO-DWL-008",
+    "UKA-FFEA87F4B39E",
+    "UKA-5CA27EEF935A",
+    "UKA-7431E2690FA8",
+    "UKA-A5587230295A",
+    "UKA-AF26A5D62CD6"
+  ],
+  "measure": [
+    "UKA-ECO-DWL-008"
+  ],
+  "lost": [
+    "UKA-ECO-DWL-008"
+  ],
+  "total": [
+    "UKA-ECO-DWL-008",
+    "UKA-A5587230295A"
+  ],
+  "economic": [
+    "UKA-ECO-DWL-008"
+  ],
+  "surplus": [
+    "UKA-ECO-DWL-008"
+  ],
+  "consumer": [
+    "UKA-ECO-DWL-008"
+  ],
+  "plus": [
+    "UKA-ECO-DWL-008",
+    "UKA-AF26A5D62CD6"
+  ],
+  "producer": [
+    "UKA-ECO-DWL-008"
+  ],
+  "occurring": [
+    "UKA-ECO-DWL-008"
+  ],
+  "whenever": [
+    "UKA-ECO-DWL-008"
+  ],
+  "distortion": [
+    "UKA-ECO-DWL-008"
+  ],
+  "such": [
+    "UKA-ECO-DWL-008",
+    "UKA-8189C7E20F9F",
+    "UKA-7431E2690FA8",
+    "UKA-B97F61371AB0",
+    "UKA-9D90DA1D7946"
+  ],
+  "taxation": [
+    "UKA-ECO-DWL-008"
+  ],
+  "monopoly": [
+    "UKA-ECO-DWL-008"
+  ],
+  "pricing": [
+    "UKA-ECO-DWL-008"
+  ],
+  "or": [
+    "UKA-ECO-DWL-008",
+    "UKA-618A25BF7594",
+    "UKA-31156F924599",
+    "UKA-7431E2690FA8",
+    "UKA-56288C429957",
+    "UKA-B97F61371AB0"
+  ],
+  "binding": [
+    "UKA-ECO-DWL-008",
+    "UKA-F9367CC91C2D"
+  ],
+  "price": [
+    "UKA-ECO-DWL-008"
+  ],
+  "ceilings": [
+    "UKA-ECO-DWL-008"
+  ],
+  "floors": [
+    "UKA-ECO-DWL-008"
+  ],
+  "prevents": [
+    "UKA-ECO-DWL-008"
+  ],
+  "mutually": [
+    "UKA-ECO-DWL-008"
+  ],
+  "beneficial": [
+    "UKA-ECO-DWL-008"
+  ],
+  "trades": [
+    "UKA-ECO-DWL-008"
+  ],
+  "where": [
+    "UKA-ECO-DWL-008"
+  ],
+  "marginal": [
+    "UKA-ECO-DWL-008"
+  ],
+  "benefit": [
+    "UKA-ECO-DWL-008"
+  ],
+  "exceeds": [
+    "UKA-ECO-DWL-008"
+  ],
+  "cost": [
+    "UKA-ECO-DWL-008"
+  ],
+  "karush-kuhn-tucker": [
+    "UKA-ECO-DWL-008"
+  ],
+  "kkt": [
+    "UKA-ECO-DWL-008"
+  ],
+  "optimality": [
+    "UKA-ECO-DWL-008"
+  ],
+  "conditions": [
+    "UKA-ECO-DWL-008",
+    "UKA-B97F61371AB0"
+  ],
+  "pigouvian": [
+    "UKA-ECO-DWL-008"
+  ],
+  "externalities": [
+    "UKA-ECO-DWL-008"
+  ],
+  "constitutional": [
+    "UKA-LAW-SEPPOW-009",
+    "UKA-8E62EA4D1A58",
+    "UKA-F3D8B64839BF",
+    "UKA-417F9709D271",
+    "UKA-445849E996F9"
+  ],
+  "separation": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "powers": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "checks": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "balances": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "trias": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "politica": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "doctrine": [
+    "UKA-LAW-SEPPOW-009",
+    "UKA-39501E29E3FA"
+  ],
+  "political": [
+    "UKA-LAW-SEPPOW-009",
+    "UKA-8189C7E20F9F",
+    "UKA-544BD8B5BF16",
+    "UKA-25FEF61A8E84"
+  ],
+  "science": [
+    "UKA-LAW-SEPPOW-009",
+    "UKA-COG-CLT-010",
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8",
+    "UKA-7431E2690FA8",
+    "UKA-FEC9B78F0FC9",
+    "UKA-9D90DA1D7946",
+    "UKA-C3F2D8437648",
+    "UKA-544BD8B5BF16",
+    "UKA-25FEF61A8E84",
+    "UKA-B4AC1DADF3F4",
+    "UKA-F9367CC91C2D"
+  ],
+  "structural": [
+    "UKA-LAW-SEPPOW-009",
+    "UKA-34839B2FD250"
+  ],
+  "governance": [
+    "UKA-LAW-SEPPOW-009",
+    "UKA-417F9709D271",
+    "UKA-8189C7E20F9F",
+    "UKA-544BD8B5BF16"
+  ],
+  "principle": [
+    "UKA-LAW-SEPPOW-009",
+    "UKA-FF68326DDFFC"
+  ],
+  "partitioning": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "state": [
+    "UKA-LAW-SEPPOW-009",
+    "UKA-544BD8B5BF16"
+  ],
+  "authority": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "across": [
+    "UKA-LAW-SEPPOW-009",
+    "UKA-54F127C3EE32",
+    "UKA-97510FBC9DDB",
+    "UKA-5AC0FA80CA38",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "distinct": [
+    "UKA-LAW-SEPPOW-009",
+    "UKA-8189C7E20F9F"
+  ],
+  "legislative": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "executive": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "judicial": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "institutions": [
+    "UKA-LAW-SEPPOW-009",
+    "UKA-417F9709D271"
+  ],
+  "equipped": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "mutual": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "institutional": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "prevent": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "tyrannical": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "concentration": [
+    "UKA-LAW-SEPPOW-009",
+    "UKA-B97F61371AB0"
+  ],
+  "review": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "federalism": [
+    "UKA-LAW-SEPPOW-009"
+  ],
+  "working": [
+    "UKA-COG-CLT-010"
+  ],
+  "memory": [
+    "UKA-COG-CLT-010"
+  ],
+  "capacity": [
+    "UKA-COG-CLT-010",
+    "UKA-B97F61371AB0"
+  ],
+  "cognitive": [
+    "UKA-COG-CLT-010",
+    "UKA-21155B884324"
+  ],
+  "load": [
+    "UKA-COG-CLT-010"
+  ],
+  "sweller": [
+    "UKA-COG-CLT-010"
+  ],
+  "intrinsic": [
+    "UKA-COG-CLT-010"
+  ],
+  "extraneous": [
+    "UKA-COG-CLT-010"
+  ],
+  "framework": [
+    "UKA-COG-CLT-010"
+  ],
+  "architecture": [
+    "UKA-COG-CLT-010",
+    "UKA-458BB7885F02",
+    "UKA-F9367CC91C2D"
+  ],
+  "model": [
+    "UKA-COG-CLT-010",
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "demonstrating": [
+    "UKA-COG-CLT-010"
+  ],
+  "that": [
+    "UKA-COG-CLT-010",
+    "UKA-4749948D78BD",
+    "UKA-E70AB2302BB3",
+    "UKA-3BE851D20B61",
+    "UKA-1EB433699373",
+    "UKA-937194F118A0",
+    "UKA-1822006126D8",
+    "UKA-5CA27EEF935A",
+    "UKA-F0F935D1FC19",
+    "UKA-B97F61371AB0",
+    "UKA-FEC9B78F0FC9",
+    "UKA-1A8FD8DECA9B"
+  ],
+  "human": [
+    "UKA-COG-CLT-010",
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8"
+  ],
+  "problem-solving": [
+    "UKA-COG-CLT-010"
+  ],
+  "holds": [
+    "UKA-COG-CLT-010"
+  ],
+  "novel": [
+    "UKA-COG-CLT-010"
+  ],
+  "chunks": [
+    "UKA-COG-CLT-010"
+  ],
+  "simultaneously": [
+    "UKA-COG-CLT-010"
+  ],
+  "making": [
+    "UKA-COG-CLT-010"
+  ],
+  "instructional": [
+    "UKA-COG-CLT-010"
+  ],
+  "efficiency": [
+    "UKA-COG-CLT-010"
+  ],
+  "dependent": [
+    "UKA-COG-CLT-010"
+  ],
+  "on": [
+    "UKA-COG-CLT-010",
+    "UKA-1822006126D8",
+    "UKA-7431E2690FA8",
+    "UKA-B97F61371AB0",
+    "UKA-544BD8B5BF16",
+    "UKA-5AC0FA80CA38",
+    "UKA-AF26A5D62CD6"
+  ],
+  "managing": [
+    "UKA-COG-CLT-010",
+    "UKA-9D90DA1D7946"
+  ],
+  "minimizing": [
+    "UKA-COG-CLT-010"
+  ],
+  "transformer": [
+    "UKA-COG-CLT-010"
+  ],
+  "scaled": [
+    "UKA-COG-CLT-010"
+  ],
+  "dot-product": [
+    "UKA-COG-CLT-010"
+  ],
+  "attention": [
+    "UKA-COG-CLT-010"
+  ],
+  "rope": [
+    "UKA-COG-CLT-010"
+  ],
+  "spaced": [
+    "UKA-COG-CLT-010"
+  ],
+  "repetition": [
+    "UKA-COG-CLT-010"
+  ],
+  "physiological": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "homeostasis": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "endocrine": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "negative": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "feedback": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "claude": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "bernard": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "milieu": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "interieur": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "cannon": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "anatomy": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "physiology": [
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-7431E2690FA8"
+  ],
+  "dynamic": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "self-regulating": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "control": [
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-B97F61371AB0"
+  ],
+  "biological": [
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-97510FBC9DDB",
+    "UKA-5AC0FA80CA38"
+  ],
+  "organisms": [
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-34839B2FD250"
+  ],
+  "stabilize": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "core": [
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-FF68326DDFFC",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "internal": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "variables": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "arterial": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "ph": [
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-31156F924599"
+  ],
+  "plasma": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "glucose": [
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-54F127C3EE32"
+  ],
+  "osmolarity": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "via": [
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-618A25BF7594",
+    "UKA-C852596EEF18",
+    "UKA-5AC0FA80CA38"
+  ],
+  "sensory": [
+    "UKA-PHY-PHYSIOL-011",
+    "UKA-21155B884324"
+  ],
+  "receptors": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "antagonistic": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "effectors": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "proportional-integral-derivative": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "pid": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "controller": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "allostasis": [
+    "UKA-PHY-PHYSIOL-011"
+  ],
+  "reconciling": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "gravity": [
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-A1212690D0C6",
+    "UKA-F9367CC91C2D"
+  ],
+  "uv-complete": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "graviton": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "renormalization": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "paradox": [
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-F9367CC91C2D"
+  ],
+  "unsolved": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "problems": [
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-F9367CC91C2D"
+  ],
+  "emerging": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "research": [
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-F15095D20212",
+    "UKA-A1212690D0C6",
+    "UKA-0F596E4DDF45",
+    "UKA-8E62EA4D1A58",
+    "UKA-07A93C7F9E14",
+    "UKA-F3D8B64839BF",
+    "UKA-4749948D78BD",
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8",
+    "UKA-7431E2690FA8",
+    "UKA-56288C429957",
+    "UKA-B97F61371AB0",
+    "UKA-1A8FD8DECA9B",
+    "UKA-9D90DA1D7946",
+    "UKA-458BB7885F02",
+    "UKA-FF68326DDFFC",
+    "UKA-39501E29E3FA",
+    "UKA-123FDF7230E5"
+  ],
+  "an": [
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-8189C7E20F9F",
+    "UKA-5CA27EEF935A",
+    "UKA-B97F61371AB0",
+    "UKA-61BF89B35642"
+  ],
+  "unresolved": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "foundational": [
+    "UKA-RES-QUANTUMGRAV-012",
+    "UKA-DD50772FA2F5"
+  ],
+  "seeking": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "mathematically": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "experimentally": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "testable": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "reducing": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "macroscopic": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "scales": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "standard": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "qft": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "microscopic": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "energies": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "holographic": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "ads": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "cft": [
+    "UKA-RES-QUANTUMGRAV-012"
+  ],
+  "plants": [
+    "UKA-B0F4B7D3D09E"
+  ],
+  "c3": [
+    "UKA-B0F4B7D3D09E"
+  ],
+  "c4": [
+    "UKA-B0F4B7D3D09E"
+  ],
+  "cam": [
+    "UKA-B0F4B7D3D09E"
+  ],
+  "mechanisms": [
+    "UKA-B0F4B7D3D09E"
+  ],
+  "chlorophyll": [
+    "UKA-B0F4B7D3D09E"
+  ],
+  "chloroplast": [
+    "UKA-B0F4B7D3D09E"
+  ],
+  "calvin": [
+    "UKA-B0F4B7D3D09E"
+  ],
+  "chemistry": [
+    "UKA-B0F4B7D3D09E",
+    "UKA-54F127C3EE32",
+    "UKA-6CE491DB0977",
+    "UKA-5EA2FF079757",
+    "UKA-618A25BF7594",
+    "UKA-31156F924599",
+    "UKA-8E817F30287F",
+    "UKA-3BE851D20B61",
+    "UKA-7431E2690FA8",
+    "UKA-5AC0FA80CA38"
+  ],
+  "converts": [
+    "UKA-B0F4B7D3D09E"
+  ],
+  "through": [
+    "UKA-B0F4B7D3D09E",
+    "UKA-97510FBC9DDB",
+    "UKA-DD50772FA2F5",
+    "UKA-F3D8B64839BF",
+    "UKA-C852596EEF18",
+    "UKA-8189C7E20F9F"
+  ],
+  "reactions": [
+    "UKA-B0F4B7D3D09E",
+    "UKA-618A25BF7594",
+    "UKA-31156F924599",
+    "UKA-61BF89B35642"
+  ],
+  "thylakoids": [
+    "UKA-B0F4B7D3D09E"
+  ],
+  "kb": [
+    "UKA-B0F4B7D3D09E",
+    "UKA-54F127C3EE32",
+    "UKA-34839B2FD250",
+    "UKA-C4EFCA8EA646",
+    "UKA-6CE491DB0977",
+    "UKA-F15095D20212",
+    "UKA-5EA2FF079757",
+    "UKA-618A25BF7594",
+    "UKA-31156F924599",
+    "UKA-8E817F30287F",
+    "UKA-97510FBC9DDB",
+    "UKA-A1212690D0C6",
+    "UKA-CF7FE3B93B0D",
+    "UKA-DD50772FA2F5",
+    "UKA-0F596E4DDF45",
+    "UKA-8E62EA4D1A58",
+    "UKA-07A93C7F9E14",
+    "UKA-F3D8B64839BF",
+    "UKA-6F70CEDC02BA",
+    "UKA-C852596EEF18",
+    "UKA-9F449591A3D4",
+    "UKA-FFEA87F4B39E",
+    "UKA-417F9709D271",
+    "UKA-DAA5CCE2547F",
+    "UKA-5AC0FA80CA38",
+    "UKA-FF68326DDFFC",
+    "UKA-61BF89B35642",
+    "UKA-39501E29E3FA",
+    "UKA-123FDF7230E5",
+    "UKA-AF26A5D62CD6",
+    "UKA-B4AC1DADF3F4",
+    "UKA-F9367CC91C2D"
+  ],
+  "cell": [
+    "UKA-B0F4B7D3D09E",
+    "UKA-54F127C3EE32",
+    "UKA-34839B2FD250",
+    "UKA-8E817F30287F"
+  ],
+  "structure": [
+    "UKA-B0F4B7D3D09E",
+    "UKA-54F127C3EE32",
+    "UKA-34839B2FD250",
+    "UKA-618A25BF7594",
+    "UKA-8E817F30287F",
+    "UKA-5CA27EEF935A",
+    "UKA-B97F61371AB0",
+    "UKA-544BD8B5BF16",
+    "UKA-39501E29E3FA"
+  ],
+  "ecology": [
+    "UKA-B0F4B7D3D09E",
+    "UKA-97510FBC9DDB",
+    "UKA-C852596EEF18",
+    "UKA-7431E2690FA8"
+  ],
+  "cycles": [
+    "UKA-B0F4B7D3D09E",
+    "UKA-97510FBC9DDB",
+    "UKA-CF7FE3B93B0D",
+    "UKA-C852596EEF18"
+  ],
+  "glycolysis": [
+    "UKA-54F127C3EE32"
+  ],
+  "krebs": [
+    "UKA-54F127C3EE32"
+  ],
+  "synthesis": [
+    "UKA-54F127C3EE32",
+    "UKA-61BF89B35642"
+  ],
+  "mitochondria": [
+    "UKA-54F127C3EE32"
+  ],
+  "breaks": [
+    "UKA-54F127C3EE32"
+  ],
+  "down": [
+    "UKA-54F127C3EE32"
+  ],
+  "dioxide": [
+    "UKA-54F127C3EE32"
+  ],
+  "usable": [
+    "UKA-54F127C3EE32"
+  ],
+  "cytosol": [
+    "UKA-54F127C3EE32"
+  ],
+  "prokaryotic": [
+    "UKA-34839B2FD250"
+  ],
+  "vs": [
+    "UKA-34839B2FD250",
+    "UKA-AF26A5D62CD6",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "eukaryotic": [
+    "UKA-34839B2FD250"
+  ],
+  "organelles": [
+    "UKA-34839B2FD250"
+  ],
+  "organelle": [
+    "UKA-34839B2FD250"
+  ],
+  "nucleus": [
+    "UKA-34839B2FD250"
+  ],
+  "education": [
+    "UKA-34839B2FD250",
+    "UKA-618A25BF7594",
+    "UKA-31156F924599",
+    "UKA-CF7FE3B93B0D"
+  ],
+  "learning": [
+    "UKA-34839B2FD250",
+    "UKA-618A25BF7594",
+    "UKA-31156F924599",
+    "UKA-CF7FE3B93B0D",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "sciences": [
+    "UKA-34839B2FD250",
+    "UKA-618A25BF7594",
+    "UKA-31156F924599",
+    "UKA-CF7FE3B93B0D",
+    "UKA-7431E2690FA8",
+    "UKA-6AD640AF8BBD"
+  ],
+  "is": [
+    "UKA-34839B2FD250",
+    "UKA-5EA2FF079757",
+    "UKA-6F70CEDC02BA",
+    "UKA-4749948D78BD",
+    "UKA-E70AB2302BB3",
+    "UKA-3BE851D20B61",
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8",
+    "UKA-5CA27EEF935A",
+    "UKA-F0F935D1FC19",
+    "UKA-21155B884324",
+    "UKA-7431E2690FA8",
+    "UKA-56288C429957",
+    "UKA-B97F61371AB0",
+    "UKA-FEC9B78F0FC9",
+    "UKA-DAA5CCE2547F",
+    "UKA-544BD8B5BF16",
+    "UKA-25FEF61A8E84",
+    "UKA-AF26A5D62CD6"
+  ],
+  "fundamental": [
+    "UKA-34839B2FD250",
+    "UKA-C4EFCA8EA646",
+    "UKA-DD50772FA2F5",
+    "UKA-544BD8B5BF16",
+    "UKA-39501E29E3FA"
+  ],
+  "functional": [
+    "UKA-34839B2FD250"
+  ],
+  "unit": [
+    "UKA-34839B2FD250",
+    "UKA-A5587230295A"
+  ],
+  "living": [
+    "UKA-34839B2FD250"
+  ],
+  "classified": [
+    "UKA-34839B2FD250"
+  ],
+  "lacking": [
+    "UKA-34839B2FD250"
+  ],
+  "membrane-bound": [
+    "UKA-34839B2FD250"
+  ],
+  "nuclei": [
+    "UKA-34839B2FD250"
+  ],
+  "cells": [
+    "UKA-34839B2FD250",
+    "UKA-B97F61371AB0"
+  ],
+  "replication": [
+    "UKA-34839B2FD250",
+    "UKA-8E817F30287F",
+    "UKA-97510FBC9DDB",
+    "UKA-5AC0FA80CA38",
+    "UKA-61BF89B35642"
+  ],
+  "newton": [
+    "UKA-C4EFCA8EA646",
+    "UKA-6CE491DB0977",
+    "UKA-A1212690D0C6",
+    "UKA-FF68326DDFFC"
+  ],
+  "laws": [
+    "UKA-C4EFCA8EA646",
+    "UKA-6CE491DB0977",
+    "UKA-A1212690D0C6",
+    "UKA-8189C7E20F9F",
+    "UKA-FF68326DDFFC"
+  ],
+  "motion": [
+    "UKA-C4EFCA8EA646"
+  ],
+  "classical": [
+    "UKA-C4EFCA8EA646",
+    "UKA-0F596E4DDF45"
+  ],
+  "inertia": [
+    "UKA-C4EFCA8EA646"
+  ],
+  "three": [
+    "UKA-C4EFCA8EA646",
+    "UKA-445849E996F9",
+    "UKA-FF68326DDFFC"
+  ],
+  "relate": [
+    "UKA-C4EFCA8EA646"
+  ],
+  "net": [
+    "UKA-C4EFCA8EA646",
+    "UKA-6AD640AF8BBD"
+  ],
+  "mass": [
+    "UKA-C4EFCA8EA646",
+    "UKA-F3D8B64839BF",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "acceleration": [
+    "UKA-C4EFCA8EA646"
+  ],
+  "forming": [
+    "UKA-C4EFCA8EA646"
+  ],
+  "foundation": [
+    "UKA-C4EFCA8EA646"
+  ],
+  "mechanics": [
+    "UKA-C4EFCA8EA646"
+  ],
+  "alongside": [
+    "UKA-C4EFCA8EA646"
+  ],
+  "universal": [
+    "UKA-C4EFCA8EA646"
+  ],
+  "calculus": [
+    "UKA-C4EFCA8EA646",
+    "UKA-DD50772FA2F5"
+  ],
+  "heat": [
+    "UKA-6CE491DB0977",
+    "UKA-C852596EEF18",
+    "UKA-E70AB2302BB3",
+    "UKA-B97F61371AB0",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "entropy": [
+    "UKA-6CE491DB0977",
+    "UKA-E70AB2302BB3"
+  ],
+  "governs": [
+    "UKA-6CE491DB0977",
+    "UKA-A1212690D0C6"
+  ],
+  "conservation": [
+    "UKA-6CE491DB0977",
+    "UKA-FF68326DDFFC"
+  ],
+  "law": [
+    "UKA-6CE491DB0977",
+    "UKA-8189C7E20F9F",
+    "UKA-445849E996F9",
+    "UKA-544BD8B5BF16",
+    "UKA-FF68326DDFFC"
+  ],
+  "spontaneous": [
+    "UKA-6CE491DB0977"
+  ],
+  "increase": [
+    "UKA-6CE491DB0977",
+    "UKA-B97F61371AB0"
+  ],
+  "thermal": [
+    "UKA-6CE491DB0977"
+  ],
+  "zeroth": [
+    "UKA-6CE491DB0977"
+  ],
+  "absolute": [
+    "UKA-6CE491DB0977",
+    "UKA-8E62EA4D1A58"
+  ],
+  "zero": [
+    "UKA-6CE491DB0977",
+    "UKA-123FDF7230E5"
+  ],
+  "third": [
+    "UKA-6CE491DB0977"
+  ],
+  "bonding": [
+    "UKA-6CE491DB0977",
+    "UKA-618A25BF7594",
+    "UKA-31156F924599",
+    "UKA-5AC0FA80CA38"
+  ],
+  "electricity": [
+    "UKA-F15095D20212"
+  ],
+  "magnetism": [
+    "UKA-F15095D20212"
+  ],
+  "faraday": [
+    "UKA-F15095D20212"
+  ],
+  "induction": [
+    "UKA-F15095D20212"
+  ],
+  "interdisciplinary": [
+    "UKA-F15095D20212",
+    "UKA-A1212690D0C6",
+    "UKA-4749948D78BD",
+    "UKA-7431E2690FA8",
+    "UKA-56288C429957",
+    "UKA-B97F61371AB0",
+    "UKA-9D90DA1D7946",
+    "UKA-FF68326DDFFC"
+  ],
+  "moving": [
+    "UKA-F15095D20212",
+    "UKA-6F70CEDC02BA"
+  ],
+  "electric": [
+    "UKA-F15095D20212"
+  ],
+  "charges": [
+    "UKA-F15095D20212"
+  ],
+  "create": [
+    "UKA-F15095D20212"
+  ],
+  "magnetic": [
+    "UKA-F15095D20212"
+  ],
+  "fields": [
+    "UKA-F15095D20212",
+    "UKA-B97F61371AB0"
+  ],
+  "changing": [
+    "UKA-F15095D20212"
+  ],
+  "flux": [
+    "UKA-F15095D20212"
+  ],
+  "induces": [
+    "UKA-F15095D20212"
+  ],
+  "electromotive": [
+    "UKA-F15095D20212"
+  ],
+  "voltage": [
+    "UKA-F15095D20212"
+  ],
+  "unified": [
+    "UKA-F15095D20212"
+  ],
+  "maxwell": [
+    "UKA-F15095D20212"
+  ],
+  "rayleigh": [
+    "UKA-F15095D20212",
+    "UKA-5EA2FF079757",
+    "UKA-C852596EEF18"
+  ],
+  "sky": [
+    "UKA-F15095D20212",
+    "UKA-5EA2FF079757",
+    "UKA-C852596EEF18"
+  ],
+  "electrical": [
+    "UKA-F15095D20212",
+    "UKA-B97F61371AB0"
+  ],
+  "computing": [
+    "UKA-F15095D20212",
+    "UKA-FF68326DDFFC",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "why": [
+    "UKA-5EA2FF079757"
+  ],
+  "blue": [
+    "UKA-5EA2FF079757"
+  ],
+  "scattering": [
+    "UKA-5EA2FF079757"
+  ],
+  "optics": [
+    "UKA-5EA2FF079757"
+  ],
+  "earth": [
+    "UKA-5EA2FF079757",
+    "UKA-6F70CEDC02BA",
+    "UKA-C852596EEF18",
+    "UKA-417F9709D271",
+    "UKA-937194F118A0",
+    "UKA-7431E2690FA8",
+    "UKA-FEC9B78F0FC9"
+  ],
+  "daytime": [
+    "UKA-5EA2FF079757"
+  ],
+  "appears": [
+    "UKA-5EA2FF079757"
+  ],
+  "because": [
+    "UKA-5EA2FF079757",
+    "UKA-B97F61371AB0"
+  ],
+  "n2": [
+    "UKA-5EA2FF079757",
+    "UKA-61BF89B35642"
+  ],
+  "molecules": [
+    "UKA-5EA2FF079757"
+  ],
+  "scatter": [
+    "UKA-5EA2FF079757"
+  ],
+  "short-wavelength": [
+    "UKA-5EA2FF079757"
+  ],
+  "sunlight": [
+    "UKA-5EA2FF079757"
+  ],
+  "much": [
+    "UKA-5EA2FF079757"
+  ],
+  "more": [
+    "UKA-5EA2FF079757",
+    "UKA-B97F61371AB0"
+  ],
+  "strongly": [
+    "UKA-5EA2FF079757"
+  ],
+  "than": [
+    "UKA-5EA2FF079757",
+    "UKA-B97F61371AB0"
+  ],
+  "long-wavelength": [
+    "UKA-5EA2FF079757"
+  ],
+  "red": [
+    "UKA-5EA2FF079757"
+  ],
+  "light": [
+    "UKA-5EA2FF079757",
+    "UKA-B97F61371AB0"
+  ],
+  "atmosphere": [
+    "UKA-5EA2FF079757",
+    "UKA-A1212690D0C6",
+    "UKA-CF7FE3B93B0D",
+    "UKA-6F70CEDC02BA",
+    "UKA-C852596EEF18",
+    "UKA-FEC9B78F0FC9"
+  ],
+  "climate": [
+    "UKA-5EA2FF079757",
+    "UKA-A1212690D0C6",
+    "UKA-CF7FE3B93B0D",
+    "UKA-6F70CEDC02BA",
+    "UKA-C852596EEF18",
+    "UKA-FEC9B78F0FC9",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "periodic": [
+    "UKA-618A25BF7594",
+    "UKA-B97F61371AB0"
+  ],
+  "table": [
+    "UKA-618A25BF7594",
+    "UKA-B97F61371AB0"
+  ],
+  "atomic": [
+    "UKA-618A25BF7594"
+  ],
+  "atom": [
+    "UKA-618A25BF7594"
+  ],
+  "atoms": [
+    "UKA-618A25BF7594",
+    "UKA-B97F61371AB0"
+  ],
+  "form": [
+    "UKA-618A25BF7594",
+    "UKA-31156F924599",
+    "UKA-B97F61371AB0"
+  ],
+  "ionic": [
+    "UKA-618A25BF7594"
+  ],
+  "covalent": [
+    "UKA-618A25BF7594"
+  ],
+  "metallic": [
+    "UKA-618A25BF7594"
+  ],
+  "bonds": [
+    "UKA-618A25BF7594"
+  ],
+  "valence": [
+    "UKA-618A25BF7594"
+  ],
+  "electron": [
+    "UKA-618A25BF7594",
+    "UKA-B97F61371AB0"
+  ],
+  "transfer": [
+    "UKA-618A25BF7594"
+  ],
+  "sharing": [
+    "UKA-618A25BF7594"
+  ],
+  "delocalization": [
+    "UKA-618A25BF7594"
+  ],
+  "attain": [
+    "UKA-618A25BF7594"
+  ],
+  "stable": [
+    "UKA-618A25BF7594"
+  ],
+  "electronic": [
+    "UKA-618A25BF7594",
+    "UKA-B97F61371AB0"
+  ],
+  "configurations": [
+    "UKA-618A25BF7594"
+  ],
+  "acids": [
+    "UKA-618A25BF7594",
+    "UKA-31156F924599",
+    "UKA-61BF89B35642"
+  ],
+  "bases": [
+    "UKA-618A25BF7594",
+    "UKA-31156F924599",
+    "UKA-61BF89B35642"
+  ],
+  "scale": [
+    "UKA-31156F924599"
+  ],
+  "base": [
+    "UKA-31156F924599"
+  ],
+  "salt": [
+    "UKA-31156F924599"
+  ],
+  "donate": [
+    "UKA-31156F924599"
+  ],
+  "protons": [
+    "UKA-31156F924599"
+  ],
+  "yield": [
+    "UKA-31156F924599"
+  ],
+  "below": [
+    "UKA-31156F924599"
+  ],
+  "while": [
+    "UKA-31156F924599",
+    "UKA-FFEA87F4B39E",
+    "UKA-9D90DA1D7946",
+    "UKA-AF26A5D62CD6"
+  ],
+  "accept": [
+    "UKA-31156F924599"
+  ],
+  "oh-": [
+    "UKA-31156F924599"
+  ],
+  "above": [
+    "UKA-31156F924599"
+  ],
+  "reacting": [
+    "UKA-31156F924599"
+  ],
+  "neutralization": [
+    "UKA-31156F924599"
+  ],
+  "semiconservative": [
+    "UKA-8E817F30287F"
+  ],
+  "gene": [
+    "UKA-8E817F30287F",
+    "UKA-61BF89B35642"
+  ],
+  "stores": [
+    "UKA-8E817F30287F"
+  ],
+  "hereditary": [
+    "UKA-8E817F30287F"
+  ],
+  "duplicated": [
+    "UKA-8E817F30287F"
+  ],
+  "semiconservatively": [
+    "UKA-8E817F30287F"
+  ],
+  "before": [
+    "UKA-8E817F30287F"
+  ],
+  "division": [
+    "UKA-8E817F30287F"
+  ],
+  "evolution": [
+    "UKA-8E817F30287F",
+    "UKA-97510FBC9DDB"
+  ],
+  "natural": [
+    "UKA-97510FBC9DDB",
+    "UKA-DD50772FA2F5"
+  ],
+  "selection": [
+    "UKA-97510FBC9DDB"
+  ],
+  "heredity": [
+    "UKA-97510FBC9DDB"
+  ],
+  "biodiversity": [
+    "UKA-97510FBC9DDB"
+  ],
+  "darwin": [
+    "UKA-97510FBC9DDB"
+  ],
+  "shifts": [
+    "UKA-97510FBC9DDB"
+  ],
+  "heritable": [
+    "UKA-97510FBC9DDB"
+  ],
+  "variation": [
+    "UKA-97510FBC9DDB"
+  ],
+  "generations": [
+    "UKA-97510FBC9DDB"
+  ],
+  "mutation": [
+    "UKA-97510FBC9DDB"
+  ],
+  "drift": [
+    "UKA-97510FBC9DDB"
+  ],
+  "speciation": [
+    "UKA-97510FBC9DDB"
+  ],
+  "astronomy": [
+    "UKA-A1212690D0C6",
+    "UKA-C3F2D8437648",
+    "UKA-F9367CC91C2D"
+  ],
+  "stars": [
+    "UKA-A1212690D0C6"
+  ],
+  "holes": [
+    "UKA-A1212690D0C6",
+    "UKA-B97F61371AB0"
+  ],
+  "moon": [
+    "UKA-A1212690D0C6"
+  ],
+  "binds": [
+    "UKA-A1212690D0C6",
+    "UKA-5AC0FA80CA38"
+  ],
+  "planets": [
+    "UKA-A1212690D0C6"
+  ],
+  "around": [
+    "UKA-A1212690D0C6"
+  ],
+  "like": [
+    "UKA-A1212690D0C6",
+    "UKA-B97F61371AB0"
+  ],
+  "sun": [
+    "UKA-A1212690D0C6"
+  ],
+  "lunar": [
+    "UKA-A1212690D0C6",
+    "UKA-123FDF7230E5"
+  ],
+  "phases": [
+    "UKA-A1212690D0C6"
+  ],
+  "over": [
+    "UKA-A1212690D0C6",
+    "UKA-8189C7E20F9F",
+    "UKA-56288C429957",
+    "UKA-61BF89B35642"
+  ],
+  "days": [
+    "UKA-A1212690D0C6"
+  ],
+  "collapses": [
+    "UKA-A1212690D0C6"
+  ],
+  "massive": [
+    "UKA-A1212690D0C6"
+  ],
+  "beyond": [
+    "UKA-A1212690D0C6"
+  ],
+  "tolman-oppenheimer-volkoff": [
+    "UKA-A1212690D0C6"
+  ],
+  "limit": [
+    "UKA-A1212690D0C6"
+  ],
+  "ecosystems": [
+    "UKA-CF7FE3B93B0D"
+  ],
+  "environmental": [
+    "UKA-CF7FE3B93B0D",
+    "UKA-FEC9B78F0FC9"
+  ],
+  "sustainability": [
+    "UKA-CF7FE3B93B0D"
+  ],
+  "ecosystem": [
+    "UKA-CF7FE3B93B0D"
+  ],
+  "environment": [
+    "UKA-CF7FE3B93B0D"
+  ],
+  "link": [
+    "UKA-CF7FE3B93B0D"
+  ],
+  "biotic": [
+    "UKA-CF7FE3B93B0D"
+  ],
+  "producers": [
+    "UKA-CF7FE3B93B0D"
+  ],
+  "consumers": [
+    "UKA-CF7FE3B93B0D"
+  ],
+  "decomposers": [
+    "UKA-CF7FE3B93B0D"
+  ],
+  "abiotic": [
+    "UKA-CF7FE3B93B0D"
+  ],
+  "nitrogen": [
+    "UKA-CF7FE3B93B0D",
+    "UKA-61BF89B35642"
+  ],
+  "systems": [
+    "UKA-DD50772FA2F5",
+    "UKA-8189C7E20F9F",
+    "UKA-9D90DA1D7946",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "operations": [
+    "UKA-DD50772FA2F5"
+  ],
+  "primes": [
+    "UKA-DD50772FA2F5"
+  ],
+  "percentages": [
+    "UKA-DD50772FA2F5"
+  ],
+  "percentage": [
+    "UKA-DD50772FA2F5"
+  ],
+  "builds": [
+    "UKA-DD50772FA2F5"
+  ],
+  "from": [
+    "UKA-DD50772FA2F5",
+    "UKA-F3D8B64839BF",
+    "UKA-8189C7E20F9F",
+    "UKA-B97F61371AB0",
+    "UKA-FEC9B78F0FC9",
+    "UKA-1A8FD8DECA9B",
+    "UKA-458BB7885F02",
+    "UKA-61BF89B35642"
+  ],
+  "integer": [
+    "UKA-DD50772FA2F5"
+  ],
+  "rational": [
+    "UKA-DD50772FA2F5"
+  ],
+  "real": [
+    "UKA-DD50772FA2F5"
+  ],
+  "numbers": [
+    "UKA-DD50772FA2F5"
+  ],
+  "divisibility": [
+    "UKA-DD50772FA2F5"
+  ],
+  "ratios": [
+    "UKA-DD50772FA2F5"
+  ],
+  "algebra": [
+    "UKA-DD50772FA2F5"
+  ],
+  "geometry": [
+    "UKA-DD50772FA2F5"
+  ],
+  "ancient": [
+    "UKA-0F596E4DDF45",
+    "UKA-F3D8B64839BF",
+    "UKA-123FDF7230E5"
+  ],
+  "mesopotamia": [
+    "UKA-0F596E4DDF45"
+  ],
+  "egypt": [
+    "UKA-0F596E4DDF45"
+  ],
+  "world": [
+    "UKA-0F596E4DDF45",
+    "UKA-07A93C7F9E14",
+    "UKA-9F449591A3D4",
+    "UKA-417F9709D271",
+    "UKA-A5587230295A",
+    "UKA-DAA5CCE2547F"
+  ],
+  "harappa": [
+    "UKA-0F596E4DDF45"
+  ],
+  "history": [
+    "UKA-0F596E4DDF45",
+    "UKA-8E62EA4D1A58",
+    "UKA-07A93C7F9E14",
+    "UKA-F3D8B64839BF",
+    "UKA-9F449591A3D4",
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8",
+    "UKA-56288C429957",
+    "UKA-1A8FD8DECA9B",
+    "UKA-458BB7885F02",
+    "UKA-39501E29E3FA",
+    "UKA-123FDF7230E5",
+    "UKA-F9367CC91C2D"
+  ],
+  "historical": [
+    "UKA-0F596E4DDF45",
+    "UKA-8E62EA4D1A58",
+    "UKA-07A93C7F9E14",
+    "UKA-F3D8B64839BF",
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8",
+    "UKA-56288C429957",
+    "UKA-1A8FD8DECA9B",
+    "UKA-458BB7885F02",
+    "UKA-39501E29E3FA",
+    "UKA-123FDF7230E5"
+  ],
+  "early": [
+    "UKA-0F596E4DDF45",
+    "UKA-B97F61371AB0"
+  ],
+  "river-valley": [
+    "UKA-0F596E4DDF45"
+  ],
+  "emerged": [
+    "UKA-0F596E4DDF45",
+    "UKA-8189C7E20F9F"
+  ],
+  "along": [
+    "UKA-0F596E4DDF45"
+  ],
+  "tigris-euphrates": [
+    "UKA-0F596E4DDF45"
+  ],
+  "nile": [
+    "UKA-0F596E4DDF45"
+  ],
+  "yellow": [
+    "UKA-0F596E4DDF45"
+  ],
+  "rivers": [
+    "UKA-0F596E4DDF45"
+  ],
+  "grid": [
+    "UKA-0F596E4DDF45"
+  ],
+  "writing": [
+    "UKA-0F596E4DDF45"
+  ],
+  "metallurgy": [
+    "UKA-0F596E4DDF45"
+  ],
+  "trade": [
+    "UKA-0F596E4DDF45",
+    "UKA-458BB7885F02",
+    "UKA-123FDF7230E5"
+  ],
+  "indian": [
+    "UKA-0F596E4DDF45",
+    "UKA-8E62EA4D1A58",
+    "UKA-07A93C7F9E14",
+    "UKA-F3D8B64839BF",
+    "UKA-9F449591A3D4",
+    "UKA-39501E29E3FA",
+    "UKA-123FDF7230E5",
+    "UKA-F9367CC91C2D"
+  ],
+  "freedom": [
+    "UKA-0F596E4DDF45",
+    "UKA-8E62EA4D1A58",
+    "UKA-07A93C7F9E14",
+    "UKA-F3D8B64839BF",
+    "UKA-9F449591A3D4",
+    "UKA-39501E29E3FA",
+    "UKA-123FDF7230E5"
+  ],
+  "french": [
+    "UKA-0F596E4DDF45",
+    "UKA-8E62EA4D1A58",
+    "UKA-07A93C7F9E14"
+  ],
+  "revolution": [
+    "UKA-0F596E4DDF45",
+    "UKA-8E62EA4D1A58",
+    "UKA-07A93C7F9E14",
+    "UKA-FFEA87F4B39E",
+    "UKA-417F9709D271",
+    "UKA-8189C7E20F9F",
+    "UKA-123FDF7230E5"
+  ],
+  "causes": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "events": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "impact": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "bastille": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "abolished": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "feudalism": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "monarchy": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "due": [
+    "UKA-8E62EA4D1A58",
+    "UKA-5AC0FA80CA38"
+  ],
+  "sovereign": [
+    "UKA-8E62EA4D1A58",
+    "UKA-DAA5CCE2547F",
+    "UKA-544BD8B5BF16",
+    "UKA-25FEF61A8E84"
+  ],
+  "debt": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "estate": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "tax": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "inequality": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "famine": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "enlightenment": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "ideas": [
+    "UKA-8E62EA4D1A58"
+  ],
+  "industrial": [
+    "UKA-8E62EA4D1A58",
+    "UKA-07A93C7F9E14",
+    "UKA-FFEA87F4B39E",
+    "UKA-417F9709D271",
+    "UKA-7431E2690FA8"
+  ],
+  "modern": [
+    "UKA-07A93C7F9E14",
+    "UKA-F3D8B64839BF",
+    "UKA-B97F61371AB0",
+    "UKA-458BB7885F02"
+  ],
+  "transformations": [
+    "UKA-07A93C7F9E14"
+  ],
+  "wars": [
+    "UKA-07A93C7F9E14"
+  ],
+  "steam": [
+    "UKA-07A93C7F9E14"
+  ],
+  "engine": [
+    "UKA-07A93C7F9E14"
+  ],
+  "beginning": [
+    "UKA-07A93C7F9E14"
+  ],
+  "18th-century": [
+    "UKA-07A93C7F9E14"
+  ],
+  "britain": [
+    "UKA-07A93C7F9E14"
+  ],
+  "mechanization": [
+    "UKA-07A93C7F9E14"
+  ],
+  "powered": [
+    "UKA-07A93C7F9E14"
+  ],
+  "engines": [
+    "UKA-07A93C7F9E14"
+  ],
+  "coal": [
+    "UKA-07A93C7F9E14"
+  ],
+  "iron": [
+    "UKA-07A93C7F9E14",
+    "UKA-5AC0FA80CA38",
+    "UKA-61BF89B35642"
+  ],
+  "railways": [
+    "UKA-07A93C7F9E14"
+  ],
+  "transformed": [
+    "UKA-07A93C7F9E14",
+    "UKA-21155B884324"
+  ],
+  "agrarian": [
+    "UKA-07A93C7F9E14"
+  ],
+  "societies": [
+    "UKA-07A93C7F9E14"
+  ],
+  "economies": [
+    "UKA-07A93C7F9E14"
+  ],
+  "mechanical": [
+    "UKA-07A93C7F9E14"
+  ],
+  "independence": [
+    "UKA-F3D8B64839BF"
+  ],
+  "movement": [
+    "UKA-F3D8B64839BF",
+    "UKA-B97F61371AB0"
+  ],
+  "india": [
+    "UKA-F3D8B64839BF",
+    "UKA-6F70CEDC02BA",
+    "UKA-9F449591A3D4",
+    "UKA-FFEA87F4B39E",
+    "UKA-417F9709D271",
+    "UKA-A5587230295A",
+    "UKA-DAA5CCE2547F",
+    "UKA-544BD8B5BF16",
+    "UKA-25FEF61A8E84",
+    "UKA-458BB7885F02",
+    "UKA-39501E29E3FA",
+    "UKA-123FDF7230E5"
+  ],
+  "gandhi": [
+    "UKA-F3D8B64839BF"
+  ],
+  "struggle": [
+    "UKA-F3D8B64839BF"
+  ],
+  "evolved": [
+    "UKA-F3D8B64839BF"
+  ],
+  "uprising": [
+    "UKA-F3D8B64839BF"
+  ],
+  "movements": [
+    "UKA-F3D8B64839BF"
+  ],
+  "led": [
+    "UKA-F3D8B64839BF",
+    "UKA-B97F61371AB0"
+  ],
+  "nehru": [
+    "UKA-F3D8B64839BF"
+  ],
+  "patel": [
+    "UKA-F3D8B64839BF"
+  ],
+  "bose": [
+    "UKA-F3D8B64839BF"
+  ],
+  "countless": [
+    "UKA-F3D8B64839BF"
+  ],
+  "revolutionaries": [
+    "UKA-F3D8B64839BF"
+  ],
+  "demographics": [
+    "UKA-F3D8B64839BF",
+    "UKA-6F70CEDC02BA",
+    "UKA-9F449591A3D4",
+    "UKA-FFEA87F4B39E",
+    "UKA-417F9709D271",
+    "UKA-DAA5CCE2547F",
+    "UKA-39501E29E3FA",
+    "UKA-123FDF7230E5"
+  ],
+  "plate": [
+    "UKA-6F70CEDC02BA",
+    "UKA-C852596EEF18",
+    "UKA-9F449591A3D4",
+    "UKA-417F9709D271",
+    "UKA-937194F118A0"
+  ],
+  "tectonics": [
+    "UKA-6F70CEDC02BA",
+    "UKA-C852596EEF18",
+    "UKA-9F449591A3D4",
+    "UKA-417F9709D271",
+    "UKA-937194F118A0"
+  ],
+  "earthquakes": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "volcanoes": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "mountain": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "building": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "earthquake": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "volcano": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "geography": [
+    "UKA-6F70CEDC02BA",
+    "UKA-C852596EEF18",
+    "UKA-9F449591A3D4",
+    "UKA-417F9709D271",
+    "UKA-937194F118A0",
+    "UKA-DAA5CCE2547F",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "outer": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "lithosphere": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "fragmented": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "tectonic": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "plates": [
+    "UKA-6F70CEDC02BA",
+    "UKA-937194F118A0"
+  ],
+  "mantle": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "convection": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "slab": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "pull": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "shaping": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "continents": [
+    "UKA-6F70CEDC02BA",
+    "UKA-417F9709D271"
+  ],
+  "mountains": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "seismic": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "belts": [
+    "UKA-6F70CEDC02BA"
+  ],
+  "zones": [
+    "UKA-C852596EEF18"
+  ],
+  "monsoons": [
+    "UKA-C852596EEF18"
+  ],
+  "greenhouse": [
+    "UKA-C852596EEF18"
+  ],
+  "effect": [
+    "UKA-C852596EEF18",
+    "UKA-FF68326DDFFC"
+  ],
+  "weather": [
+    "UKA-C852596EEF18",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "monsoon": [
+    "UKA-C852596EEF18"
+  ],
+  "layered": [
+    "UKA-C852596EEF18"
+  ],
+  "regulates": [
+    "UKA-C852596EEF18"
+  ],
+  "circulates": [
+    "UKA-C852596EEF18"
+  ],
+  "globally": [
+    "UKA-C852596EEF18"
+  ],
+  "winds": [
+    "UKA-C852596EEF18"
+  ],
+  "jet": [
+    "UKA-C852596EEF18"
+  ],
+  "streams": [
+    "UKA-C852596EEF18"
+  ],
+  "physical": [
+    "UKA-9F449591A3D4",
+    "UKA-E70AB2302BB3",
+    "UKA-B97F61371AB0",
+    "UKA-FF68326DDFFC"
+  ],
+  "features": [
+    "UKA-9F449591A3D4"
+  ],
+  "population": [
+    "UKA-9F449591A3D4",
+    "UKA-A5587230295A"
+  ],
+  "spans": [
+    "UKA-9F449591A3D4"
+  ],
+  "himalayas": [
+    "UKA-9F449591A3D4"
+  ],
+  "indo-gangetic": [
+    "UKA-9F449591A3D4"
+  ],
+  "peninsular": [
+    "UKA-9F449591A3D4"
+  ],
+  "plateau": [
+    "UKA-9F449591A3D4"
+  ],
+  "coasts": [
+    "UKA-9F449591A3D4"
+  ],
+  "became": [
+    "UKA-9F449591A3D4"
+  ],
+  "most": [
+    "UKA-9F449591A3D4",
+    "UKA-B97F61371AB0"
+  ],
+  "populous": [
+    "UKA-9F449591A3D4"
+  ],
+  "nation": [
+    "UKA-9F449591A3D4"
+  ],
+  "billion": [
+    "UKA-9F449591A3D4"
+  ],
+  "supply": [
+    "UKA-FFEA87F4B39E"
+  ],
+  "demand": [
+    "UKA-FFEA87F4B39E"
+  ],
+  "gdp": [
+    "UKA-FFEA87F4B39E"
+  ],
+  "inflation": [
+    "UKA-FFEA87F4B39E",
+    "UKA-AF26A5D62CD6"
+  ],
+  "monetary": [
+    "UKA-FFEA87F4B39E",
+    "UKA-AF26A5D62CD6"
+  ],
+  "policy": [
+    "UKA-FFEA87F4B39E",
+    "UKA-544BD8B5BF16",
+    "UKA-AF26A5D62CD6"
+  ],
+  "studies": [
+    "UKA-FFEA87F4B39E"
+  ],
+  "resource": [
+    "UKA-FFEA87F4B39E"
+  ],
+  "allocation": [
+    "UKA-FFEA87F4B39E"
+  ],
+  "microeconomics": [
+    "UKA-FFEA87F4B39E"
+  ],
+  "models": [
+    "UKA-FFEA87F4B39E"
+  ],
+  "supply-demand": [
+    "UKA-FFEA87F4B39E"
+  ],
+  "macroeconomics": [
+    "UKA-FFEA87F4B39E",
+    "UKA-5CA27EEF935A",
+    "UKA-A5587230295A"
+  ],
+  "tracks": [
+    "UKA-FFEA87F4B39E"
+  ],
+  "unemployment": [
+    "UKA-FFEA87F4B39E"
+  ],
+  "central": [
+    "UKA-FFEA87F4B39E",
+    "UKA-AF26A5D62CD6"
+  ],
+  "banking": [
+    "UKA-FFEA87F4B39E"
+  ],
+  "constitutions": [
+    "UKA-417F9709D271",
+    "UKA-8189C7E20F9F"
+  ],
+  "nobel": [
+    "UKA-417F9709D271"
+  ],
+  "prizes": [
+    "UKA-417F9709D271"
+  ],
+  "continent": [
+    "UKA-417F9709D271"
+  ],
+  "united": [
+    "UKA-417F9709D271"
+  ],
+  "nations": [
+    "UKA-417F9709D271",
+    "UKA-1A8FD8DECA9B"
+  ],
+  "reference": [
+    "UKA-417F9709D271",
+    "UKA-DAA5CCE2547F"
+  ],
+  "covering": [
+    "UKA-417F9709D271"
+  ],
+  "oceans": [
+    "UKA-417F9709D271"
+  ],
+  "un": [
+    "UKA-417F9709D271"
+  ],
+  "multilateral": [
+    "UKA-417F9709D271"
+  ],
+  "agencies": [
+    "UKA-417F9709D271"
+  ],
+  "international": [
+    "UKA-417F9709D271"
+  ],
+  "scientific": [
+    "UKA-417F9709D271",
+    "UKA-4749948D78BD",
+    "UKA-8189C7E20F9F",
+    "UKA-B4AC1DADF3F4",
+    "UKA-F9367CC91C2D"
+  ],
+  "standards": [
+    "UKA-417F9709D271"
+  ],
+  "si": [
+    "UKA-417F9709D271"
+  ],
+  "units": [
+    "UKA-417F9709D271"
+  ],
+  "method": [
+    "UKA-4749948D78BD",
+    "UKA-B4AC1DADF3F4",
+    "UKA-F9367CC91C2D"
+  ],
+  "this": [
+    "UKA-4749948D78BD",
+    "UKA-F0F935D1FC19",
+    "UKA-B97F61371AB0",
+    "UKA-9D90DA1D7946"
+  ],
+  "means": [
+    "UKA-4749948D78BD",
+    "UKA-8189C7E20F9F",
+    "UKA-F0F935D1FC19"
+  ],
+  "non-axiomatic": [
+    "UKA-4749948D78BD"
+  ],
+  "we": [
+    "UKA-4749948D78BD"
+  ],
+  "should": [
+    "UKA-4749948D78BD"
+  ],
+  "think": [
+    "UKA-4749948D78BD"
+  ],
+  "theorem": [
+    "UKA-4749948D78BD"
+  ],
+  "ultimately": [
+    "UKA-4749948D78BD"
+  ],
+  "only": [
+    "UKA-4749948D78BD",
+    "UKA-FEC9B78F0FC9"
+  ],
+  "no": [
+    "UKA-4749948D78BD"
+  ],
+  "counterexample": [
+    "UKA-4749948D78BD"
+  ],
+  "has": [
+    "UKA-4749948D78BD",
+    "UKA-7431E2690FA8"
+  ],
+  "yet": [
+    "UKA-4749948D78BD"
+  ],
+  "been": [
+    "UKA-4749948D78BD"
+  ],
+  "found": [
+    "UKA-4749948D78BD",
+    "UKA-9D90DA1D7946"
+  ],
+  "branch": [
+    "UKA-E70AB2302BB3",
+    "UKA-1822006126D8",
+    "UKA-5CA27EEF935A"
+  ],
+  "deals": [
+    "UKA-E70AB2302BB3",
+    "UKA-8189C7E20F9F",
+    "UKA-5CA27EEF935A"
+  ],
+  "work": [
+    "UKA-E70AB2302BB3",
+    "UKA-B97F61371AB0"
+  ],
+  "their": [
+    "UKA-E70AB2302BB3",
+    "UKA-B97F61371AB0"
+  ],
+  "relation": [
+    "UKA-E70AB2302BB3"
+  ],
+  "properties": [
+    "UKA-E70AB2302BB3",
+    "UKA-B97F61371AB0"
+  ],
+  "matter": [
+    "UKA-E70AB2302BB3",
+    "UKA-F9367CC91C2D"
+  ],
+  "radiation": [
+    "UKA-E70AB2302BB3"
+  ],
+  "reaction": [
+    "UKA-3BE851D20B61",
+    "UKA-1822006126D8"
+  ],
+  "leads": [
+    "UKA-3BE851D20B61"
+  ],
+  "transformation": [
+    "UKA-3BE851D20B61"
+  ],
+  "set": [
+    "UKA-3BE851D20B61"
+  ],
+  "substances": [
+    "UKA-3BE851D20B61"
+  ],
+  "another": [
+    "UKA-3BE851D20B61"
+  ],
+  "term": [
+    "UKA-1EB433699373",
+    "UKA-21155B884324",
+    "UKA-B97F61371AB0",
+    "UKA-FEC9B78F0FC9"
+  ],
+  "usually": [
+    "UKA-1EB433699373"
+  ],
+  "refers": [
+    "UKA-1EB433699373",
+    "UKA-21155B884324",
+    "UKA-9D90DA1D7946"
+  ],
+  "releases": [
+    "UKA-1EB433699373"
+  ],
+  "oxygen": [
+    "UKA-1EB433699373",
+    "UKA-5AC0FA80CA38"
+  ],
+  "byproduct": [
+    "UKA-1EB433699373"
+  ],
+  "splitting": [
+    "UKA-1EB433699373"
+  ],
+  "jason": [
+    "UKA-937194F118A0"
+  ],
+  "morgan": [
+    "UKA-937194F118A0"
+  ],
+  "proposed": [
+    "UKA-937194F118A0"
+  ],
+  "consists": [
+    "UKA-937194F118A0",
+    "UKA-445849E996F9",
+    "UKA-1A8FD8DECA9B"
+  ],
+  "rigid": [
+    "UKA-937194F118A0"
+  ],
+  "move": [
+    "UKA-937194F118A0"
+  ],
+  "relative": [
+    "UKA-937194F118A0"
+  ],
+  "each": [
+    "UKA-937194F118A0"
+  ],
+  "other": [
+    "UKA-937194F118A0",
+    "UKA-B97F61371AB0",
+    "UKA-9D90DA1D7946"
+  ],
+  "sometimes": [
+    "UKA-8189C7E20F9F",
+    "UKA-B97F61371AB0"
+  ],
+  "abbreviated": [
+    "UKA-8189C7E20F9F"
+  ],
+  "poli": [
+    "UKA-8189C7E20F9F"
+  ],
+  "sci": [
+    "UKA-8189C7E20F9F"
+  ],
+  "aims": [
+    "UKA-8189C7E20F9F"
+  ],
+  "study": [
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8",
+    "UKA-56288C429957"
+  ],
+  "aspect": [
+    "UKA-8189C7E20F9F"
+  ],
+  "politics": [
+    "UKA-8189C7E20F9F"
+  ],
+  "it": [
+    "UKA-8189C7E20F9F",
+    "UKA-F0F935D1FC19",
+    "UKA-7431E2690FA8",
+    "UKA-FEC9B78F0FC9"
+  ],
+  "power": [
+    "UKA-8189C7E20F9F"
+  ],
+  "analysis": [
+    "UKA-8189C7E20F9F"
+  ],
+  "activities": [
+    "UKA-8189C7E20F9F"
+  ],
+  "thought": [
+    "UKA-8189C7E20F9F"
+  ],
+  "behavior": [
+    "UKA-8189C7E20F9F",
+    "UKA-5CA27EEF935A",
+    "UKA-B97F61371AB0"
+  ],
+  "associated": [
+    "UKA-8189C7E20F9F"
+  ],
+  "specialists": [
+    "UKA-8189C7E20F9F"
+  ],
+  "are": [
+    "UKA-8189C7E20F9F",
+    "UKA-7431E2690FA8",
+    "UKA-B97F61371AB0",
+    "UKA-9D90DA1D7946"
+  ],
+  "scientists": [
+    "UKA-8189C7E20F9F"
+  ],
+  "unlike": [
+    "UKA-8189C7E20F9F"
+  ],
+  "philosophy": [
+    "UKA-8189C7E20F9F",
+    "UKA-F0F935D1FC19"
+  ],
+  "primarily": [
+    "UKA-8189C7E20F9F"
+  ],
+  "normative": [
+    "UKA-8189C7E20F9F"
+  ],
+  "evaluates": [
+    "UKA-8189C7E20F9F"
+  ],
+  "value": [
+    "UKA-8189C7E20F9F",
+    "UKA-A5587230295A"
+  ],
+  "judgments": [
+    "UKA-8189C7E20F9F"
+  ],
+  "emphasizes": [
+    "UKA-8189C7E20F9F"
+  ],
+  "descriptive": [
+    "UKA-8189C7E20F9F"
+  ],
+  "explanatory": [
+    "UKA-8189C7E20F9F"
+  ],
+  "articulating": [
+    "UKA-8189C7E20F9F"
+  ],
+  "what": [
+    "UKA-8189C7E20F9F"
+  ],
+  "favors": [
+    "UKA-8189C7E20F9F"
+  ],
+  "empirical": [
+    "UKA-8189C7E20F9F"
+  ],
+  "evidence": [
+    "UKA-8189C7E20F9F"
+  ],
+  "ethical": [
+    "UKA-8189C7E20F9F"
+  ],
+  "judgements": [
+    "UKA-8189C7E20F9F"
+  ],
+  "academic": [
+    "UKA-8189C7E20F9F"
+  ],
+  "discipline": [
+    "UKA-8189C7E20F9F"
+  ],
+  "late": [
+    "UKA-8189C7E20F9F"
+  ],
+  "19th": [
+    "UKA-8189C7E20F9F"
+  ],
+  "century": [
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8",
+    "UKA-B97F61371AB0"
+  ],
+  "influenced": [
+    "UKA-8189C7E20F9F"
+  ],
+  "rise": [
+    "UKA-8189C7E20F9F",
+    "UKA-458BB7885F02"
+  ],
+  "empiricism": [
+    "UKA-8189C7E20F9F"
+  ],
+  "positivism": [
+    "UKA-8189C7E20F9F"
+  ],
+  "amid": [
+    "UKA-8189C7E20F9F"
+  ],
+  "university": [
+    "UKA-8189C7E20F9F",
+    "UKA-9D90DA1D7946"
+  ],
+  "professionalization": [
+    "UKA-8189C7E20F9F"
+  ],
+  "founding": [
+    "UKA-8189C7E20F9F"
+  ],
+  "bodies": [
+    "UKA-8189C7E20F9F"
+  ],
+  "american": [
+    "UKA-8189C7E20F9F"
+  ],
+  "association": [
+    "UKA-8189C7E20F9F"
+  ],
+  "behavioral": [
+    "UKA-8189C7E20F9F"
+  ],
+  "1950s": [
+    "UKA-8189C7E20F9F"
+  ],
+  "played": [
+    "UKA-8189C7E20F9F"
+  ],
+  "significant": [
+    "UKA-8189C7E20F9F"
+  ],
+  "role": [
+    "UKA-8189C7E20F9F"
+  ],
+  "shifting": [
+    "UKA-8189C7E20F9F"
+  ],
+  "emphasis": [
+    "UKA-8189C7E20F9F",
+    "UKA-1822006126D8"
+  ],
+  "scientifically": [
+    "UKA-8189C7E20F9F"
+  ],
+  "explaining": [
+    "UKA-8189C7E20F9F"
+  ],
+  "unbiased": [
+    "UKA-8189C7E20F9F"
+  ],
+  "neutral": [
+    "UKA-8189C7E20F9F"
+  ],
+  "point": [
+    "UKA-8189C7E20F9F"
+  ],
+  "view": [
+    "UKA-8189C7E20F9F"
+  ],
+  "using": [
+    "UKA-8189C7E20F9F",
+    "UKA-B97F61371AB0"
+  ],
+  "quantitative": [
+    "UKA-8189C7E20F9F"
+  ],
+  "methods": [
+    "UKA-8189C7E20F9F",
+    "UKA-7431E2690FA8"
+  ],
+  "surveys": [
+    "UKA-8189C7E20F9F"
+  ],
+  "testing": [
+    "UKA-8189C7E20F9F"
+  ],
+  "positive": [
+    "UKA-1822006126D8"
+  ],
+  "psychology": [
+    "UKA-1822006126D8",
+    "UKA-21155B884324"
+  ],
+  "founded": [
+    "UKA-1822006126D8"
+  ],
+  "martin": [
+    "UKA-1822006126D8"
+  ],
+  "seligman": [
+    "UKA-1822006126D8"
+  ],
+  "concerned": [
+    "UKA-1822006126D8"
+  ],
+  "happiness": [
+    "UKA-1822006126D8"
+  ],
+  "mental": [
+    "UKA-1822006126D8"
+  ],
+  "well-being": [
+    "UKA-1822006126D8"
+  ],
+  "functioning": [
+    "UKA-1822006126D8"
+  ],
+  "20th": [
+    "UKA-1822006126D8",
+    "UKA-B97F61371AB0"
+  ],
+  "illness": [
+    "UKA-1822006126D8"
+  ],
+  "dysfunction": [
+    "UKA-1822006126D8"
+  ],
+  "jurisprudence": [
+    "UKA-445849E996F9"
+  ],
+  "dicey": [
+    "UKA-445849E996F9"
+  ],
+  "rule": [
+    "UKA-445849E996F9"
+  ],
+  "formula": [
+    "UKA-445849E996F9"
+  ],
+  "classic": [
+    "UKA-445849E996F9"
+  ],
+  "tenets": [
+    "UKA-445849E996F9"
+  ],
+  "performance": [
+    "UKA-5CA27EEF935A"
+  ],
+  "decision-making": [
+    "UKA-5CA27EEF935A"
+  ],
+  "economy": [
+    "UKA-5CA27EEF935A",
+    "UKA-FFEA87F4B39E"
+  ],
+  "whole": [
+    "UKA-5CA27EEF935A"
+  ],
+  "epistemology": [
+    "UKA-F0F935D1FC19",
+    "UKA-F9367CC91C2D"
+  ],
+  "truth": [
+    "UKA-F0F935D1FC19"
+  ],
+  "objective": [
+    "UKA-F0F935D1FC19"
+  ],
+  "belief": [
+    "UKA-F0F935D1FC19"
+  ],
+  "if": [
+    "UKA-F0F935D1FC19"
+  ],
+  "corresponds": [
+    "UKA-F0F935D1FC19"
+  ],
+  "fact": [
+    "UKA-F0F935D1FC19"
+  ],
+  "cognition": [
+    "UKA-21155B884324"
+  ],
+  "all": [
+    "UKA-21155B884324",
+    "UKA-25FEF61A8E84"
+  ],
+  "processes": [
+    "UKA-21155B884324"
+  ],
+  "input": [
+    "UKA-21155B884324"
+  ],
+  "reduced": [
+    "UKA-21155B884324"
+  ],
+  "elaborated": [
+    "UKA-21155B884324"
+  ],
+  "stored": [
+    "UKA-21155B884324",
+    "UKA-FEC9B78F0FC9"
+  ],
+  "recovered": [
+    "UKA-21155B884324"
+  ],
+  "used": [
+    "UKA-21155B884324",
+    "UKA-B97F61371AB0"
+  ],
+  "agronomy": [
+    "UKA-7431E2690FA8"
+  ],
+  "sub-discipline": [
+    "UKA-7431E2690FA8"
+  ],
+  "plant": [
+    "UKA-7431E2690FA8"
+  ],
+  "agriculture": [
+    "UKA-7431E2690FA8"
+  ],
+  "focused": [
+    "UKA-7431E2690FA8"
+  ],
+  "technology": [
+    "UKA-7431E2690FA8"
+  ],
+  "crop": [
+    "UKA-7431E2690FA8"
+  ],
+  "production": [
+    "UKA-7431E2690FA8"
+  ],
+  "soil": [
+    "UKA-7431E2690FA8"
+  ],
+  "management": [
+    "UKA-7431E2690FA8"
+  ],
+  "pertains": [
+    "UKA-7431E2690FA8"
+  ],
+  "crops": [
+    "UKA-7431E2690FA8"
+  ],
+  "context": [
+    "UKA-7431E2690FA8",
+    "UKA-6AD640AF8BBD"
+  ],
+  "cultivation": [
+    "UKA-7431E2690FA8"
+  ],
+  "intensive": [
+    "UKA-7431E2690FA8"
+  ],
+  "farming": [
+    "UKA-7431E2690FA8"
+  ],
+  "come": [
+    "UKA-7431E2690FA8"
+  ],
+  "include": [
+    "UKA-7431E2690FA8",
+    "UKA-B97F61371AB0",
+    "UKA-DAA5CCE2547F"
+  ],
+  "meteorology": [
+    "UKA-7431E2690FA8"
+  ],
+  "application": [
+    "UKA-7431E2690FA8",
+    "UKA-B97F61371AB0"
+  ],
+  "combination": [
+    "UKA-7431E2690FA8"
+  ],
+  "professionals": [
+    "UKA-7431E2690FA8"
+  ],
+  "known": [
+    "UKA-7431E2690FA8",
+    "UKA-B97F61371AB0"
+  ],
+  "agriculturists": [
+    "UKA-7431E2690FA8"
+  ],
+  "better": [
+    "UKA-7431E2690FA8"
+  ],
+  "agronomists": [
+    "UKA-7431E2690FA8"
+  ],
+  "well": [
+    "UKA-7431E2690FA8",
+    "UKA-1A8FD8DECA9B"
+  ],
+  "certified": [
+    "UKA-7431E2690FA8"
+  ],
+  "advisors": [
+    "UKA-7431E2690FA8"
+  ],
+  "cca": [
+    "UKA-7431E2690FA8"
+  ],
+  "us": [
+    "UKA-7431E2690FA8"
+  ],
+  "linguistics": [
+    "UKA-56288C429957"
+  ],
+  "how": [
+    "UKA-56288C429957"
+  ],
+  "language": [
+    "UKA-56288C429957"
+  ],
+  "changes": [
+    "UKA-56288C429957"
+  ],
+  "particularly": [
+    "UKA-56288C429957"
+  ],
+  "regard": [
+    "UKA-56288C429957"
+  ],
+  "specific": [
+    "UKA-56288C429957",
+    "UKA-9D90DA1D7946"
+  ],
+  "group": [
+    "UKA-56288C429957",
+    "UKA-B97F61371AB0"
+  ],
+  "languages": [
+    "UKA-56288C429957"
+  ],
+  "semiconductor": [
+    "UKA-B97F61371AB0"
+  ],
+  "material": [
+    "UKA-B97F61371AB0"
+  ],
+  "conductivity": [
+    "UKA-B97F61371AB0"
+  ],
+  "conductor": [
+    "UKA-B97F61371AB0",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "insulator": [
+    "UKA-B97F61371AB0",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "can": [
+    "UKA-B97F61371AB0",
+    "UKA-FEC9B78F0FC9"
+  ],
+  "be": [
+    "UKA-B97F61371AB0"
+  ],
+  "modified": [
+    "UKA-B97F61371AB0"
+  ],
+  "adding": [
+    "UKA-B97F61371AB0"
+  ],
+  "impurities": [
+    "UKA-B97F61371AB0"
+  ],
+  "doping": [
+    "UKA-B97F61371AB0"
+  ],
+  "crystal": [
+    "UKA-B97F61371AB0"
+  ],
+  "when": [
+    "UKA-B97F61371AB0",
+    "UKA-FEC9B78F0FC9"
+  ],
+  "two": [
+    "UKA-B97F61371AB0"
+  ],
+  "regions": [
+    "UKA-B97F61371AB0"
+  ],
+  "different": [
+    "UKA-B97F61371AB0"
+  ],
+  "levels": [
+    "UKA-B97F61371AB0"
+  ],
+  "present": [
+    "UKA-B97F61371AB0"
+  ],
+  "same": [
+    "UKA-B97F61371AB0"
+  ],
+  "they": [
+    "UKA-B97F61371AB0",
+    "UKA-9D90DA1D7946"
+  ],
+  "junction": [
+    "UKA-B97F61371AB0"
+  ],
+  "semiconductors": [
+    "UKA-B97F61371AB0"
+  ],
+  "refer": [
+    "UKA-B97F61371AB0"
+  ],
+  "devices": [
+    "UKA-B97F61371AB0"
+  ],
+  "microchips": [
+    "UKA-B97F61371AB0"
+  ],
+  "computer": [
+    "UKA-B97F61371AB0"
+  ],
+  "processors": [
+    "UKA-B97F61371AB0"
+  ],
+  "charge": [
+    "UKA-B97F61371AB0"
+  ],
+  "electrons": [
+    "UKA-B97F61371AB0"
+  ],
+  "ions": [
+    "UKA-B97F61371AB0"
+  ],
+  "these": [
+    "UKA-B97F61371AB0"
+  ],
+  "junctions": [
+    "UKA-B97F61371AB0"
+  ],
+  "basis": [
+    "UKA-B97F61371AB0"
+  ],
+  "diodes": [
+    "UKA-B97F61371AB0"
+  ],
+  "transistors": [
+    "UKA-B97F61371AB0"
+  ],
+  "electronics": [
+    "UKA-B97F61371AB0"
+  ],
+  "some": [
+    "UKA-B97F61371AB0"
+  ],
+  "examples": [
+    "UKA-B97F61371AB0"
+  ],
+  "silicon": [
+    "UKA-B97F61371AB0"
+  ],
+  "germanium": [
+    "UKA-B97F61371AB0"
+  ],
+  "gallium": [
+    "UKA-B97F61371AB0"
+  ],
+  "arsenide": [
+    "UKA-B97F61371AB0"
+  ],
+  "elements": [
+    "UKA-B97F61371AB0"
+  ],
+  "near": [
+    "UKA-B97F61371AB0"
+  ],
+  "so-called": [
+    "UKA-B97F61371AB0"
+  ],
+  "metalloid": [
+    "UKA-B97F61371AB0"
+  ],
+  "staircase": [
+    "UKA-B97F61371AB0"
+  ],
+  "after": [
+    "UKA-B97F61371AB0",
+    "UKA-123FDF7230E5"
+  ],
+  "second-most": [
+    "UKA-B97F61371AB0"
+  ],
+  "common": [
+    "UKA-B97F61371AB0"
+  ],
+  "laser": [
+    "UKA-B97F61371AB0"
+  ],
+  "microwave-frequency": [
+    "UKA-B97F61371AB0"
+  ],
+  "integrated": [
+    "UKA-B97F61371AB0"
+  ],
+  "circuits": [
+    "UKA-B97F61371AB0"
+  ],
+  "others": [
+    "UKA-B97F61371AB0"
+  ],
+  "critical": [
+    "UKA-B97F61371AB0"
+  ],
+  "element": [
+    "UKA-B97F61371AB0"
+  ],
+  "fabricating": [
+    "UKA-B97F61371AB0"
+  ],
+  "display": [
+    "UKA-B97F61371AB0"
+  ],
+  "range": [
+    "UKA-B97F61371AB0"
+  ],
+  "useful": [
+    "UKA-B97F61371AB0"
+  ],
+  "passing": [
+    "UKA-B97F61371AB0"
+  ],
+  "current": [
+    "UKA-B97F61371AB0"
+  ],
+  "easily": [
+    "UKA-B97F61371AB0"
+  ],
+  "direction": [
+    "UKA-B97F61371AB0"
+  ],
+  "showing": [
+    "UKA-B97F61371AB0"
+  ],
+  "variable": [
+    "UKA-B97F61371AB0"
+  ],
+  "resistance": [
+    "UKA-B97F61371AB0"
+  ],
+  "having": [
+    "UKA-B97F61371AB0"
+  ],
+  "sensitivity": [
+    "UKA-B97F61371AB0"
+  ],
+  "made": [
+    "UKA-B97F61371AB0"
+  ],
+  "amplification": [
+    "UKA-B97F61371AB0"
+  ],
+  "switching": [
+    "UKA-B97F61371AB0"
+  ],
+  "conversion": [
+    "UKA-B97F61371AB0"
+  ],
+  "also": [
+    "UKA-B97F61371AB0",
+    "UKA-9D90DA1D7946"
+  ],
+  "describe": [
+    "UKA-B97F61371AB0"
+  ],
+  "materials": [
+    "UKA-B97F61371AB0"
+  ],
+  "medium-": [
+    "UKA-B97F61371AB0"
+  ],
+  "high-voltage": [
+    "UKA-B97F61371AB0"
+  ],
+  "cables": [
+    "UKA-B97F61371AB0"
+  ],
+  "part": [
+    "UKA-B97F61371AB0",
+    "UKA-544BD8B5BF16"
+  ],
+  "insulation": [
+    "UKA-B97F61371AB0"
+  ],
+  "often": [
+    "UKA-B97F61371AB0"
+  ],
+  "plastic": [
+    "UKA-B97F61371AB0"
+  ],
+  "xlpe": [
+    "UKA-B97F61371AB0"
+  ],
+  "cross-linked": [
+    "UKA-B97F61371AB0"
+  ],
+  "polyethylene": [
+    "UKA-B97F61371AB0"
+  ],
+  "increased": [
+    "UKA-B97F61371AB0"
+  ],
+  "small": [
+    "UKA-B97F61371AB0"
+  ],
+  "amount": [
+    "UKA-B97F61371AB0"
+  ],
+  "order": [
+    "UKA-B97F61371AB0"
+  ],
+  "pentavalent": [
+    "UKA-B97F61371AB0"
+  ],
+  "antimony": [
+    "UKA-B97F61371AB0"
+  ],
+  "phosphorus": [
+    "UKA-B97F61371AB0"
+  ],
+  "arsenic": [
+    "UKA-B97F61371AB0"
+  ],
+  "trivalent": [
+    "UKA-B97F61371AB0"
+  ],
+  "boron": [
+    "UKA-B97F61371AB0"
+  ],
+  "indium": [
+    "UKA-B97F61371AB0"
+  ],
+  "resulting": [
+    "UKA-B97F61371AB0"
+  ],
+  "doped": [
+    "UKA-B97F61371AB0"
+  ],
+  "extrinsic": [
+    "UKA-B97F61371AB0"
+  ],
+  "apart": [
+    "UKA-B97F61371AB0"
+  ],
+  "improved": [
+    "UKA-B97F61371AB0"
+  ],
+  "increasing": [
+    "UKA-B97F61371AB0"
+  ],
+  "contrary": [
+    "UKA-B97F61371AB0"
+  ],
+  "metal": [
+    "UKA-B97F61371AB0"
+  ],
+  "decreases": [
+    "UKA-B97F61371AB0"
+  ],
+  "understanding": [
+    "UKA-B97F61371AB0"
+  ],
+  "relies": [
+    "UKA-B97F61371AB0"
+  ],
+  "explain": [
+    "UKA-B97F61371AB0"
+  ],
+  "lattice": [
+    "UKA-B97F61371AB0",
+    "UKA-5AC0FA80CA38"
+  ],
+  "greatly": [
+    "UKA-B97F61371AB0"
+  ],
+  "increases": [
+    "UKA-B97F61371AB0"
+  ],
+  "will": [
+    "UKA-B97F61371AB0"
+  ],
+  "behave": [
+    "UKA-B97F61371AB0"
+  ],
+  "donors": [
+    "UKA-B97F61371AB0"
+  ],
+  "creating": [
+    "UKA-B97F61371AB0"
+  ],
+  "free": [
+    "UKA-B97F61371AB0"
+  ],
+  "n-type": [
+    "UKA-B97F61371AB0"
+  ],
+  "iii": [
+    "UKA-B97F61371AB0",
+    "UKA-544BD8B5BF16"
+  ],
+  "acceptors": [
+    "UKA-B97F61371AB0"
+  ],
+  "p-type": [
+    "UKA-B97F61371AB0"
+  ],
+  "under": [
+    "UKA-B97F61371AB0",
+    "UKA-39501E29E3FA"
+  ],
+  "precise": [
+    "UKA-B97F61371AB0"
+  ],
+  "p-": [
+    "UKA-B97F61371AB0"
+  ],
+  "dopants": [
+    "UKA-B97F61371AB0"
+  ],
+  "single": [
+    "UKA-B97F61371AB0"
+  ],
+  "device": [
+    "UKA-B97F61371AB0"
+  ],
+  "have": [
+    "UKA-B97F61371AB0"
+  ],
+  "many": [
+    "UKA-B97F61371AB0"
+  ],
+  "responsible": [
+    "UKA-B97F61371AB0"
+  ],
+  "hot-point": [
+    "UKA-B97F61371AB0"
+  ],
+  "probe": [
+    "UKA-B97F61371AB0"
+  ],
+  "determine": [
+    "UKA-B97F61371AB0"
+  ],
+  "quickly": [
+    "UKA-B97F61371AB0"
+  ],
+  "whether": [
+    "UKA-B97F61371AB0"
+  ],
+  "sample": [
+    "UKA-B97F61371AB0"
+  ],
+  "few": [
+    "UKA-B97F61371AB0"
+  ],
+  "were": [
+    "UKA-B97F61371AB0"
+  ],
+  "observed": [
+    "UKA-B97F61371AB0"
+  ],
+  "throughout": [
+    "UKA-B97F61371AB0"
+  ],
+  "mid-19th": [
+    "UKA-B97F61371AB0"
+  ],
+  "decades": [
+    "UKA-B97F61371AB0"
+  ],
+  "practical": [
+    "UKA-B97F61371AB0"
+  ],
+  "was": [
+    "UKA-B97F61371AB0",
+    "UKA-458BB7885F02"
+  ],
+  "development": [
+    "UKA-B97F61371AB0"
+  ],
+  "cat": [
+    "UKA-B97F61371AB0"
+  ],
+  "s-whisker": [
+    "UKA-B97F61371AB0"
+  ],
+  "detector": [
+    "UKA-B97F61371AB0"
+  ],
+  "primitive": [
+    "UKA-B97F61371AB0"
+  ],
+  "diode": [
+    "UKA-B97F61371AB0"
+  ],
+  "radio": [
+    "UKA-B97F61371AB0"
+  ],
+  "receivers": [
+    "UKA-B97F61371AB0"
+  ],
+  "developments": [
+    "UKA-B97F61371AB0"
+  ],
+  "turn": [
+    "UKA-B97F61371AB0"
+  ],
+  "invention": [
+    "UKA-B97F61371AB0"
+  ],
+  "transistor": [
+    "UKA-B97F61371AB0"
+  ],
+  "circuit": [
+    "UKA-B97F61371AB0"
+  ],
+  "change": [
+    "UKA-FEC9B78F0FC9"
+  ],
+  "removed": [
+    "UKA-FEC9B78F0FC9"
+  ],
+  "long": [
+    "UKA-FEC9B78F0FC9"
+  ],
+  "crust": [
+    "UKA-FEC9B78F0FC9"
+  ],
+  "take": [
+    "UKA-FEC9B78F0FC9"
+  ],
+  "millions": [
+    "UKA-FEC9B78F0FC9"
+  ],
+  "years": [
+    "UKA-FEC9B78F0FC9"
+  ],
+  "complete": [
+    "UKA-FEC9B78F0FC9",
+    "UKA-25FEF61A8E84"
+  ],
+  "art": [
+    "UKA-1A8FD8DECA9B"
+  ],
+  "byzantine": [
+    "UKA-1A8FD8DECA9B"
+  ],
+  "body": [
+    "UKA-1A8FD8DECA9B"
+  ],
+  "christian": [
+    "UKA-1A8FD8DECA9B"
+  ],
+  "greek": [
+    "UKA-1A8FD8DECA9B"
+  ],
+  "artistic": [
+    "UKA-1A8FD8DECA9B"
+  ],
+  "products": [
+    "UKA-1A8FD8DECA9B"
+  ],
+  "eastern": [
+    "UKA-1A8FD8DECA9B"
+  ],
+  "roman": [
+    "UKA-1A8FD8DECA9B"
+  ],
+  "empire": [
+    "UKA-1A8FD8DECA9B",
+    "UKA-458BB7885F02",
+    "UKA-123FDF7230E5"
+  ],
+  "states": [
+    "UKA-1A8FD8DECA9B",
+    "UKA-25FEF61A8E84"
+  ],
+  "inherited": [
+    "UKA-1A8FD8DECA9B"
+  ],
+  "culturally": [
+    "UKA-1A8FD8DECA9B"
+  ],
+  "library": [
+    "UKA-9D90DA1D7946"
+  ],
+  "addition": [
+    "UKA-9D90DA1D7946"
+  ],
+  "typically": [
+    "UKA-9D90DA1D7946"
+  ],
+  "community": [
+    "UKA-9D90DA1D7946"
+  ],
+  "engaged": [
+    "UKA-9D90DA1D7946"
+  ],
+  "holdings": [
+    "UKA-9D90DA1D7946"
+  ],
+  "government": [
+    "UKA-9D90DA1D7946",
+    "UKA-AF26A5D62CD6"
+  ],
+  "libraries": [
+    "UKA-9D90DA1D7946"
+  ],
+  "knowledge": [
+    "UKA-9D90DA1D7946",
+    "UKA-DAA5CCE2547F"
+  ],
+  "organization": [
+    "UKA-9D90DA1D7946"
+  ],
+  "communities": [
+    "UKA-9D90DA1D7946"
+  ],
+  "publishers": [
+    "UKA-9D90DA1D7946"
+  ],
+  "internet": [
+    "UKA-9D90DA1D7946",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "bank": [
+    "UKA-A5587230295A",
+    "UKA-AF26A5D62CD6"
+  ],
+  "open": [
+    "UKA-A5587230295A",
+    "UKA-6AD640AF8BBD",
+    "UKA-F9367CC91C2D"
+  ],
+  "indicators": [
+    "UKA-A5587230295A",
+    "UKA-6AD640AF8BBD"
+  ],
+  "page": [
+    "UKA-A5587230295A",
+    "UKA-C3F2D8437648"
+  ],
+  "pages": [
+    "UKA-A5587230295A"
+  ],
+  "per": [
+    "UKA-A5587230295A"
+  ],
+  "sourceid": [
+    "UKA-A5587230295A"
+  ],
+  "lastupdated": [
+    "UKA-A5587230295A"
+  ],
+  "2026-11-11": [
+    "UKA-A5587230295A"
+  ],
+  "id": [
+    "UKA-A5587230295A"
+  ],
+  "sp": [
+    "UKA-A5587230295A"
+  ],
+  "pop": [
+    "UKA-A5587230295A"
+  ],
+  "totl": [
+    "UKA-A5587230295A"
+  ],
+  "countryiso3code": [
+    "UKA-A5587230295A"
+  ],
+  "ind": [
+    "UKA-A5587230295A"
+  ],
+  "date": [
+    "UKA-A5587230295A"
+  ],
+  "obs": [
+    "UKA-A5587230295A"
+  ],
+  "status": [
+    "UKA-A5587230295A"
+  ],
+  "decimal": [
+    "UKA-A5587230295A"
+  ],
+  "valu": [
+    "UKA-A5587230295A"
+  ],
+  "nasa": [
+    "UKA-C3F2D8437648"
+  ],
+  "jwst": [
+    "UKA-C3F2D8437648"
+  ],
+  "planetary": [
+    "UKA-C3F2D8437648"
+  ],
+  "archive": [
+    "UKA-C3F2D8437648"
+  ],
+  "feed": [
+    "UKA-C3F2D8437648"
+  ],
+  "astrophysics": [
+    "UKA-C3F2D8437648"
+  ],
+  "href": [
+    "UKA-C3F2D8437648"
+  ],
+  "http": [
+    "UKA-C3F2D8437648",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "images-api": [
+    "UKA-C3F2D8437648"
+  ],
+  "gov": [
+    "UKA-C3F2D8437648"
+  ],
+  "search": [
+    "UKA-C3F2D8437648"
+  ],
+  "james": [
+    "UKA-C3F2D8437648"
+  ],
+  "20webb": [
+    "UKA-C3F2D8437648"
+  ],
+  "20space": [
+    "UKA-C3F2D8437648"
+  ],
+  "20telescope": [
+    "UKA-C3F2D8437648"
+  ],
+  "media": [
+    "UKA-C3F2D8437648"
+  ],
+  "type": [
+    "UKA-C3F2D8437648"
+  ],
+  "image": [
+    "UKA-C3F2D8437648"
+  ],
+  "size": [
+    "UKA-C3F2D8437648"
+  ],
+  "who": [
+    "UKA-6AD640AF8BBD"
+  ],
+  "health": [
+    "UKA-6AD640AF8BBD"
+  ],
+  "observatory": [
+    "UKA-6AD640AF8BBD"
+  ],
+  "odata": [
+    "UKA-6AD640AF8BBD"
+  ],
+  "medicine": [
+    "UKA-6AD640AF8BBD"
+  ],
+  "https": [
+    "UKA-6AD640AF8BBD",
+    "UKA-B4AC1DADF3F4"
+  ],
+  "ghoapi": [
+    "UKA-6AD640AF8BBD"
+  ],
+  "azureedge": [
+    "UKA-6AD640AF8BBD"
+  ],
+  "api": [
+    "UKA-6AD640AF8BBD"
+  ],
+  "metadata": [
+    "UKA-6AD640AF8BBD"
+  ],
+  "indicator": [
+    "UKA-6AD640AF8BBD"
+  ],
+  "capitals": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "new": [
+    "UKA-DAA5CCE2547F",
+    "UKA-25FEF61A8E84"
+  ],
+  "delhi": [
+    "UKA-DAA5CCE2547F",
+    "UKA-25FEF61A8E84"
+  ],
+  "capital": [
+    "UKA-DAA5CCE2547F",
+    "UKA-25FEF61A8E84"
+  ],
+  "major": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "national": [
+    "UKA-DAA5CCE2547F",
+    "UKA-25FEF61A8E84"
+  ],
+  "territory": [
+    "UKA-DAA5CCE2547F",
+    "UKA-25FEF61A8E84"
+  ],
+  "washington": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "usa": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "london": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "uk": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "paris": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "france": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "berlin": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "germany": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "tokyo": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "japan": [
+    "UKA-DAA5CCE2547F",
+    "UKA-AF26A5D62CD6"
+  ],
+  "canberra": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "australia": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "ottawa": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "canada": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "bras": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "lia": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "brazil": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "beijing": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "china": [
+    "UKA-DAA5CCE2547F"
+  ],
+  "constitution": [
+    "UKA-544BD8B5BF16",
+    "UKA-39501E29E3FA"
+  ],
+  "rights": [
+    "UKA-544BD8B5BF16",
+    "UKA-39501E29E3FA"
+  ],
+  "duties": [
+    "UKA-544BD8B5BF16"
+  ],
+  "basic": [
+    "UKA-544BD8B5BF16",
+    "UKA-39501E29E3FA"
+  ],
+  "constituent": [
+    "UKA-544BD8B5BF16"
+  ],
+  "assembly": [
+    "UKA-544BD8B5BF16"
+  ],
+  "drafting": [
+    "UKA-544BD8B5BF16"
+  ],
+  "preamble": [
+    "UKA-544BD8B5BF16"
+  ],
+  "supreme": [
+    "UKA-544BD8B5BF16",
+    "UKA-39501E29E3FA"
+  ],
+  "republic": [
+    "UKA-544BD8B5BF16",
+    "UKA-25FEF61A8E84",
+    "UKA-458BB7885F02"
+  ],
+  "enacted": [
+    "UKA-544BD8B5BF16",
+    "UKA-39501E29E3FA"
+  ],
+  "january": [
+    "UKA-544BD8B5BF16"
+  ],
+  "establishing": [
+    "UKA-544BD8B5BF16"
+  ],
+  "socialist": [
+    "UKA-544BD8B5BF16"
+  ],
+  "secular": [
+    "UKA-544BD8B5BF16"
+  ],
+  "democratic": [
+    "UKA-544BD8B5BF16"
+  ],
+  "articles": [
+    "UKA-544BD8B5BF16"
+  ],
+  "directive": [
+    "UKA-544BD8B5BF16"
+  ],
+  "principles": [
+    "UKA-544BD8B5BF16",
+    "UKA-AF26A5D62CD6"
+  ],
+  "iv": [
+    "UKA-544BD8B5BF16"
+  ],
+  "directory": [
+    "UKA-25FEF61A8E84"
+  ],
+  "union": [
+    "UKA-25FEF61A8E84"
+  ],
+  "territories": [
+    "UKA-25FEF61A8E84"
+  ],
+  "comprehensive": [
+    "UKA-25FEF61A8E84"
+  ],
+  "official": [
+    "UKA-25FEF61A8E84"
+  ],
+  "established": [
+    "UKA-25FEF61A8E84"
+  ],
+  "inaugurated": [
+    "UKA-25FEF61A8E84"
+  ],
+  "andhra": [
+    "UKA-25FEF61A8E84"
+  ],
+  "pradesh": [
+    "UKA-25FEF61A8E84"
+  ],
+  "arunachal": [
+    "UKA-25FEF61A8E84"
+  ],
+  "chronological": [
+    "UKA-458BB7885F02"
+  ],
+  "vedic": [
+    "UKA-458BB7885F02"
+  ],
+  "period": [
+    "UKA-458BB7885F02"
+  ],
+  "characterized": [
+    "UKA-458BB7885F02"
+  ],
+  "sophisticated": [
+    "UKA-458BB7885F02"
+  ],
+  "town": [
+    "UKA-458BB7885F02"
+  ],
+  "planning": [
+    "UKA-458BB7885F02"
+  ],
+  "brick": [
+    "UKA-458BB7885F02"
+  ],
+  "maritime": [
+    "UKA-458BB7885F02",
+    "UKA-123FDF7230E5"
+  ],
+  "mahajanapadas": [
+    "UKA-458BB7885F02"
+  ],
+  "buddhism": [
+    "UKA-458BB7885F02"
+  ],
+  "jainism": [
+    "UKA-458BB7885F02"
+  ],
+  "mauryan": [
+    "UKA-458BB7885F02"
+  ],
+  "ice": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "density": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "anomaly": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "osmosis": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "hemoglobin": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "enzymes": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "transport": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "floats": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "cm": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "liquid": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "tetrahedral": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "hydrogen-bonded": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "expansion": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "lower": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "activation": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "moves": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "semipermeable": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "membranes": [
+    "UKA-5AC0FA80CA38"
+  ],
+  "hooke": [
+    "UKA-FF68326DDFFC"
+  ],
+  "doppler": [
+    "UKA-FF68326DDFFC"
+  ],
+  "bernoulli": [
+    "UKA-FF68326DDFFC"
+  ],
+  "kepler": [
+    "UKA-FF68326DDFFC"
+  ],
+  "heisenberg": [
+    "UKA-FF68326DDFFC"
+  ],
+  "uncertainty": [
+    "UKA-FF68326DDFFC"
+  ],
+  "spring": [
+    "UKA-FF68326DDFFC"
+  ],
+  "-kx": [
+    "UKA-FF68326DDFFC"
+  ],
+  "cover": [
+    "UKA-FF68326DDFFC"
+  ],
+  "restoring": [
+    "UKA-FF68326DDFFC"
+  ],
+  "wave": [
+    "UKA-FF68326DDFFC"
+  ],
+  "frequency": [
+    "UKA-FF68326DDFFC"
+  ],
+  "shift": [
+    "UKA-FF68326DDFFC"
+  ],
+  "fluid": [
+    "UKA-FF68326DDFFC"
+  ],
+  "pressure-velocity": [
+    "UKA-FF68326DDFFC"
+  ],
+  "orbital": [
+    "UKA-FF68326DDFFC"
+  ],
+  "superconductors": [
+    "UKA-FF68326DDFFC"
+  ],
+  "haber-bosch": [
+    "UKA-61BF89B35642"
+  ],
+  "ammonia": [
+    "UKA-61BF89B35642"
+  ],
+  "rna": [
+    "UKA-61BF89B35642"
+  ],
+  "transcription": [
+    "UKA-61BF89B35642"
+  ],
+  "haber": [
+    "UKA-61BF89B35642"
+  ],
+  "synthesizes": [
+    "UKA-61BF89B35642"
+  ],
+  "nh3": [
+    "UKA-61BF89B35642"
+  ],
+  "h2": [
+    "UKA-61BF89B35642"
+  ],
+  "catalyst": [
+    "UKA-61BF89B35642"
+  ],
+  "polymerase": [
+    "UKA-61BF89B35642"
+  ],
+  "transcribes": [
+    "UKA-61BF89B35642"
+  ],
+  "templates": [
+    "UKA-61BF89B35642"
+  ],
+  "mrna": [
+    "UKA-61BF89B35642"
+  ],
+  "edits": [
+    "UKA-61BF89B35642"
+  ],
+  "targeted": [
+    "UKA-61BF89B35642"
+  ],
+  "sequences": [
+    "UKA-61BF89B35642"
+  ],
+  "guided": [
+    "UKA-61BF89B35642"
+  ],
+  "single-guide": [
+    "UKA-61BF89B35642"
+  ],
+  "parliament": [
+    "UKA-39501E29E3FA"
+  ],
+  "lok": [
+    "UKA-39501E29E3FA"
+  ],
+  "sabha": [
+    "UKA-39501E29E3FA"
+  ],
+  "rajya": [
+    "UKA-39501E29E3FA"
+  ],
+  "currency": [
+    "UKA-39501E29E3FA",
+    "UKA-AF26A5D62CD6"
+  ],
+  "kesavananda": [
+    "UKA-39501E29E3FA"
+  ],
+  "nov": [
+    "UKA-39501E29E3FA"
+  ],
+  "effective": [
+    "UKA-39501E29E3FA"
+  ],
+  "jan": [
+    "UKA-39501E29E3FA"
+  ],
+  "drafted": [
+    "UKA-39501E29E3FA"
+  ],
+  "chairman": [
+    "UKA-39501E29E3FA"
+  ],
+  "dr": [
+    "UKA-39501E29E3FA"
+  ],
+  "ambedkar": [
+    "UKA-39501E29E3FA"
+  ],
+  "establishes": [
+    "UKA-39501E29E3FA"
+  ],
+  "bicameral": [
+    "UKA-39501E29E3FA"
+  ],
+  "rupee": [
+    "UKA-39501E29E3FA"
+  ],
+  "inr": [
+    "UKA-39501E29E3FA"
+  ],
+  "court": [
+    "UKA-39501E29E3FA"
+  ],
+  "heritage": [
+    "UKA-123FDF7230E5"
+  ],
+  "maurya": [
+    "UKA-123FDF7230E5"
+  ],
+  "ashoka": [
+    "UKA-123FDF7230E5"
+  ],
+  "chola": [
+    "UKA-123FDF7230E5"
+  ],
+  "dynasty": [
+    "UKA-123FDF7230E5"
+  ],
+  "aryabhata": [
+    "UKA-123FDF7230E5"
+  ],
+  "green": [
+    "UKA-123FDF7230E5"
+  ],
+  "isro": [
+    "UKA-123FDF7230E5"
+  ],
+  "chandrayaan-3": [
+    "UKA-123FDF7230E5"
+  ],
+  "kalinga": [
+    "UKA-123FDF7230E5"
+  ],
+  "dhamma": [
+    "UKA-123FDF7230E5"
+  ],
+  "covers": [
+    "UKA-123FDF7230E5",
+    "UKA-F9367CC91C2D"
+  ],
+  "emperor": [
+    "UKA-123FDF7230E5"
+  ],
+  "edicts": [
+    "UKA-123FDF7230E5"
+  ],
+  "brihadeeswarar": [
+    "UKA-123FDF7230E5"
+  ],
+  "place-value": [
+    "UKA-123FDF7230E5"
+  ],
+  "pi": [
+    "UKA-123FDF7230E5"
+  ],
+  "trigonometry": [
+    "UKA-123FDF7230E5"
+  ],
+  "swaminathan": [
+    "UKA-123FDF7230E5"
+  ],
+  "wheat": [
+    "UKA-123FDF7230E5"
+  ],
+  "rice": [
+    "UKA-123FDF7230E5"
+  ],
+  "south": [
+    "UKA-123FDF7230E5"
+  ],
+  "pole": [
+    "UKA-123FDF7230E5"
+  ],
+  "landing": [
+    "UKA-123FDF7230E5"
+  ],
+  "simple": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "compound": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "interest": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "deflation": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "fiscal": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "currencies": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "principal": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "exponential": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "grows": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "linearly": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "original": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "whereas": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "exponentially": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "accumulated": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "uses": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "taxes": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "spending": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "rates": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "yen": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "jpy": [
+    "UKA-AF26A5D62CD6"
+  ],
+  "comparative": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "distinctions": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "speed": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "velocity": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "authoritative": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "weight": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "accuracy": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "precision": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "virus": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "bacterium": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "mitosis": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "meiosis": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "ram": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "rom": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "tcp": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "udp": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "stack": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "queue": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "fission": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "fusion": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "latitude": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "longitude": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "genotype": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "phenotype": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "arteries": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "veins": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "concave": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "convex": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "lenses": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "supervised": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "unsupervised": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "deductive": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "inductive": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "cs": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "algorithms": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "frontier": [
+    "UKA-F9367CC91C2D"
+  ],
+  "pramana": [
+    "UKA-F9367CC91C2D"
+  ],
+  "telescope": [
+    "UKA-F9367CC91C2D"
+  ],
+  "hi": [
+    "UKA-F9367CC91C2D"
+  ],
+  "sanskrit": [
+    "UKA-F9367CC91C2D"
+  ],
+  "dark": [
+    "UKA-F9367CC91C2D"
+  ],
+  "questions": [
+    "UKA-F9367CC91C2D"
+  ],
+  "fermi": [
+    "UKA-F9367CC91C2D"
+  ],
+  "riemann": [
+    "UKA-F9367CC91C2D"
+  ],
+  "hypothesis": [
+    "UKA-F9367CC91C2D"
+  ],
+  "abiogenesis": [
+    "UKA-F9367CC91C2D"
+  ],
+  "hubble": [
+    "UKA-F9367CC91C2D"
+  ],
+  "tension": [
+    "UKA-F9367CC91C2D"
+  ],
+  "consciousness": [
+    "UKA-F9367CC91C2D"
+  ],
+  "hans": [
+    "UKA-F9367CC91C2D"
+  ],
+  "lippershey": [
+    "UKA-F9367CC91C2D"
+  ],
+  "galileo": [
+    "UKA-F9367CC91C2D"
+  ],
+  "native": [
+    "UKA-F9367CC91C2D"
+  ],
+  "gemini-free": [
+    "UKA-F9367CC91C2D"
+  ],
+  "ask": [
+    "UKA-F9367CC91C2D"
+  ],
+  "ai": [
+    "UKA-F9367CC91C2D"
+  ],
+  "neural": [
+    "UKA-F9367CC91C2D"
+  ],
+  "networks": [
+    "UKA-F9367CC91C2D"
+  ],
+  "mercury": [
+    "UKA-A1212690D0C6"
+  ],
+  "kinetic": [
+    "UKA-B4AC1DADF3F4"
+  ],
+  "potential": [
+    "UKA-B4AC1DADF3F4"
+  ]
+}

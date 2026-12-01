@@ -1,0 +1,7 @@
+{"executedAt":"2026-11-23T11:21:55.045Z","totalTests":20,"passed":12,"failed":8,"passRatePct":60,"failedIds":["REG_02_ASK_QUADRATIC_SOLVER","REG_03_ASK_MATRIX_DETERMINANT_INVERSE","REG_10_ASK_FEDERATION_SVD_AND_CHEMISTRY","REG_12_ASK_DEDUCTIVE_SYLLOGISM_LOGIC","REG_13_ASK_CAUSAL_COUNTERFACTUAL","REG_15_ASK_MULTILINGUAL_HI_AND_TRANSLATION","REG_18_UNKNOWN_TOPIC_HONEST_ABSTENTION","REG_19_EPISTEMIC_NLI_NUMERIC_CONTRADICTION"]}
+{"executedAt":"2026-11-24T17:05:21.343Z","totalTests":34,"passed":32,"failed":2,"passRatePct":94.12,"failedIds":["REG_27_ASK_AI_GEMINI_ISOLATION_BYPASS_TRACE","REG_31_BAYESIAN_NL_AND_ABDUCTIVE_IBE"]}
+{"executedAt":"2026-11-24T17:08:22.566Z","totalTests":34,"passed":34,"failed":0,"passRatePct":100,"failedIds":[]}
+{"executedAt":"2026-11-24T17:25:17.900Z","totalTests":38,"passed":38,"failed":0,"passRatePct":100,"failedIds":[]}
+{"executedAt":"2026-11-24T17:29:03.761Z","totalTests":38,"passed":38,"failed":0,"passRatePct":100,"failedIds":[]}
+{"executedAt":"2026-11-24T17:31:09.381Z","totalTests":38,"passed":38,"failed":0,"passRatePct":100,"failedIds":[]}
+{"executedAt":"2026-11-24T17:40:00.042Z","totalTests":42,"passed":42,"failed":0,"passRatePct":100,"failedIds":[]}

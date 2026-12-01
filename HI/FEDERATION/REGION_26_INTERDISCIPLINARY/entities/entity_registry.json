@@ -1,0 +1,22 @@
+[
+  {
+    "entityId": "REG26-ENT-alan_turing_1952",
+    "regionId": "HI-REG-26",
+    "entityType": "person",
+    "canonicalName": "Alan Turing (1952)",
+    "aliases": [],
+    "attributes": {},
+    "temporalValidity": {
+      "era": "contemporary",
+      "asOfDate": "2026-11-23",
+      "isTimeDependent": false
+    },
+    "provenanceSourceIds": [
+      "src_turing_1952"
+    ],
+    "recordIds": [
+      "REG26-INT-TURING-MORPHOGEN"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.828Z"
+  }
+]

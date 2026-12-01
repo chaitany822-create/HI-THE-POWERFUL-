@@ -1,0 +1,32 @@
+{
+  "docId": "doc_wikipedia_api_93641ce23c",
+  "title": "Semiconductor",
+  "subjectDirectory": "TECHNOLOGY",
+  "subject": "TECHNOLOGY",
+  "language": "en",
+  "wordCount": 4535,
+  "headings": [],
+  "definitions": [],
+  "equations": [
+    "== Properties == === Variable electrical conductivity ===",
+    "=== Homojunctions ===",
+    "=== Light emission ===",
+    "=== High thermal conductivity ===",
+    "=== Thermal energy conversion ===",
+    "=== Preparation of semiconductor materials ===",
+    "== Physics of semiconductors == === Energy bands and electrical conduction ===",
+    "=== Charge carriers (electrons and holes) ===",
+    "==== Carrier generation and recombination ====",
+    "=== Doping ===",
+    "=== Amorphous semiconductors ===",
+    "=== Early transistors ===",
+    "Semiconductor device fabrication Semiconductor industry Semiconductor characterization techniques Transistor count == References =="
+  ],
+  "tables": [],
+  "codeBlocks": [],
+  "examples": [
+    "For example, a configuration could consist of p-doped and n-doped germanium.",
+    "For example, the pure semiconductor silicon has four valence electrons that bond each silicon atom to its neighbors."
+  ],
+  "references": []
+}

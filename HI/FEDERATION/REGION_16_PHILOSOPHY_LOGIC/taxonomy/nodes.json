@@ -1,0 +1,62 @@
+[
+  {
+    "nodeId": "reg16_n_16_1",
+    "regionId": "HI-REG-16",
+    "code": "16.1",
+    "name": "Formal Logic, Modal Systems & Argumentation",
+    "parentId": null,
+    "depth": 0,
+    "description": "First-order, intuitionistic, modal logics, fallacy taxonomy & proof theory.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.189Z"
+  },
+  {
+    "nodeId": "reg16_n_16_2",
+    "regionId": "HI-REG-16",
+    "code": "16.2",
+    "name": "Epistemology & Philosophy of Science/Mathematics",
+    "parentId": null,
+    "depth": 0,
+    "description": "Falsifiability, Bayesian confirmation, scientific realism, foundations.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.189Z"
+  },
+  {
+    "nodeId": "reg16_n_16_3",
+    "regionId": "HI-REG-16",
+    "code": "16.3",
+    "name": "Ethics, Metaphysics, Mind & Global Traditions",
+    "parentId": null,
+    "depth": 0,
+    "description": "Normative frameworks, consciousness arguments, Nyaya/Vedanta/Greek/Enlightenment thought.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.189Z"
+  }
+]

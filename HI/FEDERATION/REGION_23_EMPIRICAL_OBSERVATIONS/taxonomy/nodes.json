@@ -1,0 +1,42 @@
+[
+  {
+    "nodeId": "reg23_n_23_1",
+    "regionId": "HI-REG-23",
+    "code": "23.1",
+    "name": "Astrophysical, Geophysical & Climate Sensor Archives",
+    "parentId": null,
+    "depth": 0,
+    "description": "Calibrated time-series records with instrument & error metadata.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.196Z"
+  },
+  {
+    "nodeId": "reg23_n_23_2",
+    "regionId": "HI-REG-23",
+    "code": "23.2",
+    "name": "Laboratory Constants, Spectra & Biological Benchmark Datasets",
+    "parentId": null,
+    "depth": 0,
+    "description": "NIST physical constants, PDB coordinates, calibrated public reference corpora.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.196Z"
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "generatedAt": "2026-11-23T11:04:23.442Z",
+  "regionId": "HI-REG-07",
+  "title": "REGION 07 — Space and Astronomical Sciences",
+  "storageRoot": "HI/FEDERATION/REGION_07_SPACE_ASTRONOMY",
+  "coupledLegacySystem": "HI-UKA",
+  "taxonomyStats": {
+    "totalNodes": 3,
+    "maxDepth": 0,
+    "populatedNodesCount": 0,
+    "uncoveredBranchesCount": 3,
+    "uncoveredBranchLabels": [
+      "7.1: Stellar Evolution, Exoplanets & Planetary Science",
+      "7.2: Galactic Astronomy & Observational Cosmology",
+      "7.3: Orbital Mechanics & Space Exploration Missions"
+    ]
+  },
+  "recordCountsByType": {
+    "uniqueConcepts": 0,
+    "uniqueEntities": 0,
+    "structures": 0,
+    "mechanisms": 0,
+    "algorithms": 0,
+    "theories": 0,
+    "equations": 0,
+    "mathematicalProofs": 0,
+    "scientificObservations": 0,
+    "experimentalRecords": 0,
+    "publications": 0,
+    "evidenceSupportedClaims": 0,
+    "relationships": 0,
+    "unresolvedQuestions": 0
+  },
+  "verificationAndQuality": {
+    "verifiedRecords": 0,
+    "recordsRequiringReview": 0,
+    "disputedRecords": 0,
+    "duplicateCandidatesBlocked": 0,
+    "missingFieldsCount": 0,
+    "safetyBlockedCount": 0,
+    "meanIndependentSourceGroups": 0,
+    "knowledgeStatusDistribution": {
+      "established": 0,
+      "strongly_supported": 0,
+      "provisional": 0,
+      "disputed": 0,
+      "hypothetical": 0,
+      "refuted": 0,
+      "obsolete": 0,
+      "unresolved": 0,
+      "unknown": 0
+    }
+  },
+  "honestAssessmentNote": "HI-REG-07 holds 0 canonical record(s) across 0/3 taxonomy nodes (3/3 root branches uncovered gaps). Zero counts are padded from empty categories or relationships."
+}

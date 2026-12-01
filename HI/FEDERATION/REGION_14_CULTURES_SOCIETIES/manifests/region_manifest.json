@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-14",
+  "codeName": "HUMAN_CULTURES_SOCIETIES",
+  "title": "REGION 14 — Human Cultures and Societies",
+  "idPrefix": "REG14-",
+  "coupledLegacySystem": "HI-UKA",
+  "recordsCount": 0,
+  "entitiesCount": 0,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 2,
+  "updatedAt": "2026-12-01T09:03:27.839Z"
+}

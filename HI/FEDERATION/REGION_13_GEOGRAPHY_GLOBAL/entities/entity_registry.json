@@ -1,0 +1,22 @@
+[
+  {
+    "entityId": "REG13-ENT-indo-gangetic_foreland_basin",
+    "regionId": "HI-REG-13",
+    "entityType": "geographic_location",
+    "canonicalName": "Indo-Gangetic Foreland Basin",
+    "aliases": [],
+    "attributes": {},
+    "temporalValidity": {
+      "era": "contemporary",
+      "asOfDate": "2026-01-01",
+      "isTimeDependent": true
+    },
+    "provenanceSourceIds": [
+      "src_gsi_basin"
+    ],
+    "recordIds": [
+      "REG13-GEO-INDOGANGES-BASIN"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.825Z"
+  }
+]

@@ -1,0 +1,5682 @@
+[
+  {
+    "id": "multi_0001",
+    "split": "locked_test",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: at regional scale.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "fadb5799a72b74ac2e4da087"
+  },
+  {
+    "id": "multi_0002",
+    "split": "train",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: at regional scale.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "0320dd44a6aec5556037d2d3"
+  },
+  {
+    "id": "multi_0003",
+    "split": "train",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: at regional scale.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "183caec3ca7af696551ac4f2"
+  },
+  {
+    "id": "multi_0004",
+    "split": "val",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: at regional scale.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "7942264a9ff79b393d92e55e"
+  },
+  {
+    "id": "multi_0005",
+    "split": "val",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: at regional scale.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "f2e9b7cda467b1441fc48da4"
+  },
+  {
+    "id": "multi_0006",
+    "split": "train",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: at regional scale.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "749d57051560b3c9f34dcc86"
+  },
+  {
+    "id": "multi_0007",
+    "split": "train",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: under strict resource constraints.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "d3bc0e49364598b91087e82d"
+  },
+  {
+    "id": "multi_0008",
+    "split": "train",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: under strict resource constraints.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "89a56e8b49893245fa3df095"
+  },
+  {
+    "id": "multi_0009",
+    "split": "train",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: under strict resource constraints.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "51cef889cc94ea502c563fc9"
+  },
+  {
+    "id": "multi_0010",
+    "split": "train",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: under strict resource constraints.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "60c6dd78529ff90308c964d9"
+  },
+  {
+    "id": "multi_0011",
+    "split": "train",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: under strict resource constraints.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "9be62cb540fb7d20d052162f"
+  },
+  {
+    "id": "multi_0012",
+    "split": "val",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: under strict resource constraints.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "ec571db5968a49c571018fa1"
+  },
+  {
+    "id": "multi_0013",
+    "split": "locked_test",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: for a coastal pilot.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "4bc34050660ed65498bf4994"
+  },
+  {
+    "id": "multi_0014",
+    "split": "train",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: for a coastal pilot.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "f329e2bf42ac77b0d3226118"
+  },
+  {
+    "id": "multi_0015",
+    "split": "train",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: for a coastal pilot.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "ee2b3e3b2053f1b714582167"
+  },
+  {
+    "id": "multi_0016",
+    "split": "val",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: for a coastal pilot.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "305bdee3008fe92817304b75"
+  },
+  {
+    "id": "multi_0017",
+    "split": "locked_test",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: for a coastal pilot.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "5a3c0b096bb861df2a7e715b"
+  },
+  {
+    "id": "multi_0018",
+    "split": "train",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: for a coastal pilot.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "70acdb06c1c95df3d40bf766"
+  },
+  {
+    "id": "multi_0019",
+    "split": "val",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: with quantitative uncertainty bounds.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "c5723b53376829242b5bb90d"
+  },
+  {
+    "id": "multi_0020",
+    "split": "locked_test",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: with quantitative uncertainty bounds.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "a8a7186138fe530c470fe8d0"
+  },
+  {
+    "id": "multi_0021",
+    "split": "locked_test",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: with quantitative uncertainty bounds.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "ef27d79c0f6f2c271f414d7b"
+  },
+  {
+    "id": "multi_0022",
+    "split": "locked_test",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: with quantitative uncertainty bounds.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "4bf0bae90da9ddfe19cad6b2"
+  },
+  {
+    "id": "multi_0023",
+    "split": "train",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: with quantitative uncertainty bounds.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "1b249ea8a07534099e38185f"
+  },
+  {
+    "id": "multi_0024",
+    "split": "train",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: with quantitative uncertainty bounds.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "867f1041a9cf6e2b0f0425e0"
+  },
+  {
+    "id": "multi_0025",
+    "split": "train",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: for 10-year lifecycle resilience.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "270a358856d3451d689af7a8"
+  },
+  {
+    "id": "multi_0026",
+    "split": "val",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: for 10-year lifecycle resilience.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "dbc51be77beb429321f701fe"
+  },
+  {
+    "id": "multi_0027",
+    "split": "train",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: for 10-year lifecycle resilience.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "7010bbc8b18c336d84de953c"
+  },
+  {
+    "id": "multi_0028",
+    "split": "train",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: for 10-year lifecycle resilience.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "31c651b67a6504376b08b9ef"
+  },
+  {
+    "id": "multi_0029",
+    "split": "locked_test",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: for 10-year lifecycle resilience.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "624d526a9a7057f222e1186f"
+  },
+  {
+    "id": "multi_0030",
+    "split": "val",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: for 10-year lifecycle resilience.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "9a11441aa84c1195ad39273a"
+  },
+  {
+    "id": "multi_0031",
+    "split": "train",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: with explicit failure-mode review.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "041e200e69b14aefc1a12d84"
+  },
+  {
+    "id": "multi_0032",
+    "split": "val",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: with explicit failure-mode review.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "7cb9138cd48b17a9b715ea24"
+  },
+  {
+    "id": "multi_0033",
+    "split": "locked_test",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: with explicit failure-mode review.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "8ad612ab67ed17a1ffc639c9"
+  },
+  {
+    "id": "multi_0034",
+    "split": "train",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: with explicit failure-mode review.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "52ba3216c54c13fafb123be8"
+  },
+  {
+    "id": "multi_0035",
+    "split": "train",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: with explicit failure-mode review.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "e57f9c39d1a77fae6a876c9c"
+  },
+  {
+    "id": "multi_0036",
+    "split": "locked_test",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: with explicit failure-mode review.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "4d85666462c78bfad24a341a"
+  },
+  {
+    "id": "multi_0037",
+    "split": "train",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: prioritizing offline measurability.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "b1743172f1ab44642ce02522"
+  },
+  {
+    "id": "multi_0038",
+    "split": "train",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: prioritizing offline measurability.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "c723509f92f6a2567896a852"
+  },
+  {
+    "id": "multi_0039",
+    "split": "train",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: prioritizing offline measurability.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "600a96e0fce9050a0c81ec16"
+  },
+  {
+    "id": "multi_0040",
+    "split": "train",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: prioritizing offline measurability.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "624d74e51916bf1635da1542"
+  },
+  {
+    "id": "multi_0041",
+    "split": "locked_test",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: prioritizing offline measurability.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "36f6c7c16993fe0ed41eb7f8"
+  },
+  {
+    "id": "multi_0042",
+    "split": "train",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: prioritizing offline measurability.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "767049ccbd7da1664e0602b2"
+  },
+  {
+    "id": "multi_0043",
+    "split": "train",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: evaluating trade-offs across subgoals.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "62451a9310f8d138e652f4bb"
+  },
+  {
+    "id": "multi_0044",
+    "split": "train",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: evaluating trade-offs across subgoals.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "5a5f3ae826081adfb447370f"
+  },
+  {
+    "id": "multi_0045",
+    "split": "locked_test",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: evaluating trade-offs across subgoals.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "b65e6383b13e7a48c54dd84a"
+  },
+  {
+    "id": "multi_0046",
+    "split": "train",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: evaluating trade-offs across subgoals.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "6d659a366b1dfaea42818f0d"
+  },
+  {
+    "id": "multi_0047",
+    "split": "train",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: evaluating trade-offs across subgoals.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "3178821a04469acc5df49b28"
+  },
+  {
+    "id": "multi_0048",
+    "split": "locked_test",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: evaluating trade-offs across subgoals.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "444bfac6c658a7a04d1d8379"
+  },
+  {
+    "id": "multi_0049",
+    "split": "locked_test",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: for high-reliability operations.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "d97ce4c1c46d7c6b1f7fa0df"
+  },
+  {
+    "id": "multi_0050",
+    "split": "locked_test",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: for high-reliability operations.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "48b5fd658122d8ba008c4fb1"
+  },
+  {
+    "id": "multi_0051",
+    "split": "train",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: for high-reliability operations.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "1a9a14bfd1adae26f8bc7522"
+  },
+  {
+    "id": "multi_0052",
+    "split": "val",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: for high-reliability operations.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "be335238af6bba829e0537a6"
+  },
+  {
+    "id": "multi_0053",
+    "split": "train",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: for high-reliability operations.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "6d566fc649a1967730da73a9"
+  },
+  {
+    "id": "multi_0054",
+    "split": "locked_test",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: for high-reliability operations.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "07c2f79393fb00fa9994eac4"
+  },
+  {
+    "id": "multi_0055",
+    "split": "train",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: with open-source verification.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "8becfe6fc631fdcf80f0f9b7"
+  },
+  {
+    "id": "multi_0056",
+    "split": "train",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: with open-source verification.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "42421cf4854a5214be3db4f1"
+  },
+  {
+    "id": "multi_0057",
+    "split": "train",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: with open-source verification.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "855e26e77d2a6c1e6757b106"
+  },
+  {
+    "id": "multi_0058",
+    "split": "locked_test",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: with open-source verification.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "cc7f0e2a5852fe799e3c03bd"
+  },
+  {
+    "id": "multi_0059",
+    "split": "val",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: with open-source verification.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "85d9458ea3efcb8ec6279ddf"
+  },
+  {
+    "id": "multi_0060",
+    "split": "val",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: with open-source verification.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "624520f12e77094c54414c6b"
+  },
+  {
+    "id": "multi_0061",
+    "split": "train",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: under winter peak conditions.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "f1c0360193988eb21d1f0ac9"
+  },
+  {
+    "id": "multi_0062",
+    "split": "val",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: under winter peak conditions.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "610183edd35e2e48d9f5a99f"
+  },
+  {
+    "id": "multi_0063",
+    "split": "train",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: under winter peak conditions.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "fe07e80a44ee0c5b4ef8f600"
+  },
+  {
+    "id": "multi_0064",
+    "split": "val",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: under winter peak conditions.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "8629866ce6d9b1d2fb82d034"
+  },
+  {
+    "id": "multi_0065",
+    "split": "train",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: under winter peak conditions.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "d5a7410b3c3a42606e43e1de"
+  },
+  {
+    "id": "multi_0066",
+    "split": "train",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: under winter peak conditions.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "d1232cffe787c2b57c1937ee"
+  },
+  {
+    "id": "multi_0067",
+    "split": "val",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: across urban and rural zones.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "814f6a0490f4e08178f73e96"
+  },
+  {
+    "id": "multi_0068",
+    "split": "val",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: across urban and rural zones.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "0ce8ef5cf404a9f8a69de432"
+  },
+  {
+    "id": "multi_0069",
+    "split": "val",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: across urban and rural zones.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "f43a2378354327ac187a5e8a"
+  },
+  {
+    "id": "multi_0070",
+    "split": "train",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: across urban and rural zones.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "c17ee7573b1b606cedba0692"
+  },
+  {
+    "id": "multi_0071",
+    "split": "val",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: across urban and rural zones.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "027aafffc462a644c25f1ce4"
+  },
+  {
+    "id": "multi_0072",
+    "split": "train",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: across urban and rural zones.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "7e9a7efc2f929cf06466ffdb"
+  },
+  {
+    "id": "multi_0073",
+    "split": "train",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: with sensitivity analysis.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "917b5977286b7e617e4376dc"
+  },
+  {
+    "id": "multi_0074",
+    "split": "train",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: with sensitivity analysis.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "823dd0f0b61b40d4fec4f934"
+  },
+  {
+    "id": "multi_0075",
+    "split": "train",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: with sensitivity analysis.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "9895fbbc403bbc2e193d742d"
+  },
+  {
+    "id": "multi_0076",
+    "split": "train",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: with sensitivity analysis.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "2f1c4186fe90878df61a574f"
+  },
+  {
+    "id": "multi_0077",
+    "split": "val",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: with sensitivity analysis.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "91f350b8028189c6dbdcc997"
+  },
+  {
+    "id": "multi_0078",
+    "split": "train",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: with sensitivity analysis.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "70ef539a1bfe2119f95ca1e6"
+  },
+  {
+    "id": "multi_0079",
+    "split": "train",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: targeting minimal waste.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "b96e0042fb699a92ffba4100"
+  },
+  {
+    "id": "multi_0080",
+    "split": "train",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: targeting minimal waste.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "17debae37bf8b33c62fc0a90"
+  },
+  {
+    "id": "multi_0081",
+    "split": "val",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: targeting minimal waste.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "de6a8d4ff31021ce7e59ed71"
+  },
+  {
+    "id": "multi_0082",
+    "split": "train",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: targeting minimal waste.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "169c554786461947193fbd5a"
+  },
+  {
+    "id": "multi_0083",
+    "split": "train",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: targeting minimal waste.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "b09ba39d1524a083a97214df"
+  },
+  {
+    "id": "multi_0084",
+    "split": "train",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: targeting minimal waste.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "3513124ed8d2f4c408cb71b7"
+  },
+  {
+    "id": "multi_0085",
+    "split": "train",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: under conservative safety factors.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "f5ec2fefd9d6750377231fa9"
+  },
+  {
+    "id": "multi_0086",
+    "split": "locked_test",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: under conservative safety factors.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "07a6498ae1d233201b128807"
+  },
+  {
+    "id": "multi_0087",
+    "split": "locked_test",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: under conservative safety factors.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "a943e012c8c40c9db9888e70"
+  },
+  {
+    "id": "multi_0088",
+    "split": "locked_test",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: under conservative safety factors.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "b6ca070cd3cbe4ab0d1b44d9"
+  },
+  {
+    "id": "multi_0089",
+    "split": "train",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: under conservative safety factors.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "ce91ebaf8724d7e1d8ed8587"
+  },
+  {
+    "id": "multi_0090",
+    "split": "locked_test",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: under conservative safety factors.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "0871086d8f96ae8d42c7cea0"
+  },
+  {
+    "id": "multi_0091",
+    "split": "val",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: with verified SI units.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "af75733642b48f4be7dbe927"
+  },
+  {
+    "id": "multi_0092",
+    "split": "train",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: with verified SI units.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "2f5f8daf211c6ee3d7a2506b"
+  },
+  {
+    "id": "multi_0093",
+    "split": "train",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: with verified SI units.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "9705ef9dc9a962cfe9035cd0"
+  },
+  {
+    "id": "multi_0094",
+    "split": "train",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: with verified SI units.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "015f93c2c21d47245f233c05"
+  },
+  {
+    "id": "multi_0095",
+    "split": "locked_test",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: with verified SI units.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "f3b154c0d6cb912c237ee39c"
+  },
+  {
+    "id": "multi_0096",
+    "split": "train",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: with verified SI units.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "dc813df50100de5eba35e513"
+  },
+  {
+    "id": "multi_0097",
+    "split": "val",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: under multi-stakeholder constraints.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "129195bfcad4ee5fe24823f6"
+  },
+  {
+    "id": "multi_0098",
+    "split": "train",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: under multi-stakeholder constraints.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "142f2f16770fcefcad40bfeb"
+  },
+  {
+    "id": "multi_0099",
+    "split": "val",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: under multi-stakeholder constraints.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "14012e6c55e170ade8b90d20"
+  },
+  {
+    "id": "multi_0100",
+    "split": "train",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: under multi-stakeholder constraints.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "5c93aefaef4405a4170ef023"
+  },
+  {
+    "id": "multi_0101",
+    "split": "train",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: under multi-stakeholder constraints.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "be24ecfe3f23616b52a5999f"
+  },
+  {
+    "id": "multi_0102",
+    "split": "train",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: under multi-stakeholder constraints.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "6b1b5b2bcbaa25a25a7ea97e"
+  },
+  {
+    "id": "multi_0103",
+    "split": "train",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: with step-by-step intermediate values.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "cc46eda4ba90f9a8d5ea8080"
+  },
+  {
+    "id": "multi_0104",
+    "split": "train",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: with step-by-step intermediate values.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "cca6e6878251a6c7720d1460"
+  },
+  {
+    "id": "multi_0105",
+    "split": "train",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: with step-by-step intermediate values.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "4825c0b77d6d69beb81a166c"
+  },
+  {
+    "id": "multi_0106",
+    "split": "train",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: with step-by-step intermediate values.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "fb1565ba354f86c3582e35e0"
+  },
+  {
+    "id": "multi_0107",
+    "split": "train",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: with step-by-step intermediate values.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "d493c260a660a11beb2f1642"
+  },
+  {
+    "id": "multi_0108",
+    "split": "train",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: with step-by-step intermediate values.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "de9a61d4de37019bf6b068d7"
+  },
+  {
+    "id": "multi_0109",
+    "split": "locked_test",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: with strict budget caps.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "2dba4205f2295d4669a30dbe"
+  },
+  {
+    "id": "multi_0110",
+    "split": "locked_test",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: with strict budget caps.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "d8bc5233a6351e8fa4f6258d"
+  },
+  {
+    "id": "multi_0111",
+    "split": "train",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: with strict budget caps.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "b9fceba4db5c9657679e1165"
+  },
+  {
+    "id": "multi_0112",
+    "split": "train",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: with strict budget caps.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "af95c0b3ec8dfe39adc3de85"
+  },
+  {
+    "id": "multi_0113",
+    "split": "train",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: with strict budget caps.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "c32ceb0659b1306ee5e9f8a0"
+  },
+  {
+    "id": "multi_0114",
+    "split": "val",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: with strict budget caps.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "4a4df182aacc8785a78a7741"
+  },
+  {
+    "id": "multi_0115",
+    "split": "train",
+    "prompt": "Evaluate feasibility of a small modular nuclear reactor balancing fissile neutronics, primary water chemistry corrosion, thermal Rankine efficiency, and capital cost. Focus: for rapid emergency deployment.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model neutron flux criticality and thermal power output (MWth)",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Check coolant pH and zirconium cladding radiolysis limits",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Compute Carnot/Rankine electrical conversion and heat exchanger sizing (MWe)",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Estimate levelized cost of electricity ($/MWh) from MWe output",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "criticality",
+      "corrosion",
+      "Rankine",
+      "MWe",
+      "levelized cost"
+    ],
+    "unitCheckHint": "MWth -> MWe efficiency ratio <= 0.40; LCOE in $/MWh",
+    "domainSpan": 4,
+    "hash": "fe4d2659aaaa859af33e2861"
+  },
+  {
+    "id": "multi_0116",
+    "split": "train",
+    "prompt": "Design an urban heatwave resilience plan combining surface albedo physics, vegetative cooling biology, grid peak AC demand engineering, and municipal triage. Focus: for rapid emergency deployment.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-14",
+        "subgoal": "Identify high-LST urban heat-island census blocks",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-05",
+        "subgoal": "Assess tree canopy evapotranspiration cooling capacity",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-09",
+        "subgoal": "Calculate peak cooling load reduction (kW) on distribution feeders",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Prioritize vulnerable neighborhoods and public cooling shelters",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "albedo",
+      "evapotranspiration",
+      "feeder load",
+      "shelter triage"
+    ],
+    "unitCheckHint": "Cooling savings in kW / MWh; surface temperature delta in K or C",
+    "domainSpan": 4,
+    "hash": "ed8694a051f4f1b2afd8dbb9"
+  },
+  {
+    "id": "multi_0117",
+    "split": "val",
+    "prompt": "Model an epidemic vaccination campaign factoring viral reproduction rate R0, cold-chain vaccine stability chemistry, clinic logistics, and public compliance. Focus: for rapid emergency deployment.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-10",
+        "subgoal": "Compute herd immunity threshold 1 - 1/R0 from transmission rate",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-04",
+        "subgoal": "Determine lipid nanoparticle cold-chain thermal decay bounds",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-20",
+        "subgoal": "Optimize clinic throughput and dose allocation under cold-chain constraints",
+        "dependsOn": [
+          1,
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-16",
+        "subgoal": "Design clear non-coercive public health risk communication",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "R0",
+      "herd immunity",
+      "cold chain",
+      "dose allocation"
+    ],
+    "unitCheckHint": "Herd threshold dimensionless fraction in (0, 1); storage temperature in C",
+    "domainSpan": 4,
+    "hash": "8e560f8859001616388741f3"
+  },
+  {
+    "id": "multi_0118",
+    "split": "locked_test",
+    "prompt": "Plan an agricultural desalination & drip-irrigation system balancing reverse-osmosis osmotic pressure, crop salinity tolerance, solar microgrid sizing, and farmer economics. Focus: for rapid emergency deployment.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-04",
+        "subgoal": "Calculate seawater osmotic pressure pi = iMRT in bar/MPa",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-09",
+        "subgoal": "Size high-pressure RO pumps and PV solar array kWp",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-05",
+        "subgoal": "Match permeate TDS salinity (ppm) to root-zone crop thresholds",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-15",
+        "subgoal": "Verify crop yield revenue covers kWh/m^3 desalination cost",
+        "dependsOn": [
+          2,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "osmotic pressure",
+      "kWh/m^3",
+      "salinity ppm",
+      "break-even"
+    ],
+    "unitCheckHint": "Specific energy in kWh/m^3; salinity in ppm or mg/L",
+    "domainSpan": 4,
+    "hash": "9e511a49561957c99ac65fb1"
+  },
+  {
+    "id": "multi_0119",
+    "split": "train",
+    "prompt": "Design an edge-AI wildfire smoke detector combining optical Mie scattering physics, low-power neural inference engineering, GPS/GIS wind dispersion, and civic alert protocols. Focus: for rapid emergency deployment.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-03",
+        "subgoal": "Model PM2.5 laser Mie backscatter signal-to-noise ratio",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-08",
+        "subgoal": "Quantize anomaly classifier to int8 within microcontroller SRAM budget",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-14",
+        "subgoal": "Couple downwind advection plume trajectory from terrain wind vectors",
+        "dependsOn": [
+          2
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Trigger graded community air-quality advisories without false-alarm fatigue",
+        "dependsOn": [
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "Mie scattering",
+      "int8",
+      "plume",
+      "PM2.5",
+      "advisory"
+    ],
+    "unitCheckHint": "Concentration in ug/m^3; SRAM memory in KiB",
+    "domainSpan": 4,
+    "hash": "212e36a2e42e78885180a084"
+  },
+  {
+    "id": "multi_0120",
+    "split": "train",
+    "prompt": "Analyze orbital debris mitigation combining orbital mechanics drag decay, hypervelocity aluminum impact physics, satellite telemetry algorithms, and space treaty governance. Focus: for rapid emergency deployment.",
+    "dependencyChain": [
+      {
+        "step": 1,
+        "specialistId": "HI-06",
+        "subgoal": "Compute LEO orbital velocity and atmospheric drag de-orbit timeline",
+        "dependsOn": []
+      },
+      {
+        "step": 2,
+        "specialistId": "HI-03",
+        "subgoal": "Evaluate Whipple shield kinetic energy dispersion at 7.5 km/s impact",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 3,
+        "specialistId": "HI-07",
+        "subgoal": "Run conjunction probability Kalman filtering on tracking radar updates",
+        "dependsOn": [
+          1
+        ]
+      },
+      {
+        "step": 4,
+        "specialistId": "HI-12",
+        "subgoal": "Enforce 5-year post-mission disposal compliance norms",
+        "dependsOn": [
+          1,
+          3
+        ]
+      }
+    ],
+    "expectedConcepts": [
+      "orbital velocity",
+      "kinetic energy",
+      "conjunction",
+      "de-orbit"
+    ],
+    "unitCheckHint": "Orbital velocity in km/s; energy in J or MJ",
+    "domainSpan": 4,
+    "hash": "c3acaca8253c9408834c2816"
+  }
+]

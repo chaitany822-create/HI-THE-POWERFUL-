@@ -1,0 +1,3708 @@
+{
+  "ranAt": "2026-11-21T14:26:36.986Z",
+  "steps": {
+    "askAiStatus": {
+      "status": 200,
+      "durationMs": 12,
+      "data": {
+        "modelReady": true,
+        "provider": "hi_native_llm",
+        "modelName": "HI-Micro-Native (stage-vault-pretrain)",
+        "checkpointId": "stage-vault-pretrain",
+        "parameterCount": 858368,
+        "contextLength": 72,
+        "vocabSize": 1536,
+        "modelStorageRoot": "/app/applet/HI/MODEL",
+        "trainingStorageRoot": "/app/applet/HI/TRAINING",
+        "deviceLabel": "CPU (2 vCPU threads, 4.0 GiB RAM, 0 GPUs)",
+        "vaultStats": {
+          "totalDocs": 26,
+          "trainingPermittedDocs": 26,
+          "totalIndexedChunks": 663,
+          "graphConcepts": 253
+        },
+        "missingMessage": null
+      }
+    },
+    "foundationStatusBefore": {
+      "status": 200,
+      "durationMs": 7,
+      "data": {
+        "transformer": {
+          "modelReady": true,
+          "activeCheckpointId": "stage-vault-pretrain",
+          "parameterCount": 858368,
+          "architecture": {
+            "modelName": "HI-Micro-Native",
+            "presetId": "micro",
+            "vocabSize": 1536,
+            "dModel": 128,
+            "nLayers": 4,
+            "nHeads": 4,
+            "dFf": 384,
+            "maxSeqLen": 72,
+            "posEncoding": "rope",
+            "seed": 202604
+          },
+          "kvCacheEnabled": true,
+          "attentionSinksEnabled": true,
+          "encoderAvailable": true
+        },
+        "moe": {
+          "modelName": "HI-SparseMoE-8x48H",
+          "expertsCount": 8,
+          "totalParameters": 61010,
+          "trained": false,
+          "lastReport": null
+        },
+        "multimodal": {
+          "modelName": "HI-Multimodal-CLIP48",
+          "trained": false,
+          "lastReport": null
+        },
+        "continuousPretraining": {
+          "updatedAt": "2026-11-21T14:26:22.360Z",
+          "totalCyclesCompleted": 0,
+          "approvedCyclesCount": 0,
+          "rolledBackCyclesCount": 0,
+          "shardCursor": 0,
+          "totalCorpusSequences": 0,
+          "bestVerifiedValLoss": null,
+          "lastVerifiedCheckpointId": "stage-vault-pretrain",
+          "lastStopReason": null,
+          "cycles": [],
+          "isRunning": false
+        },
+        "hardware": {
+          "cpuCores": 2,
+          "cpuModel": "unknown",
+          "totalMemoryGB": 4,
+          "freeMemoryGB": 2.95,
+          "processRssMB": 687.8,
+          "gpuCount": 0,
+          "deviceLabel": "CPU (2 vCPU threads, 4.0 GiB RAM, 0 GPUs)"
+        }
+      }
+    },
+    "partABenchmark": {
+      "status": 200,
+      "durationMs": 4116,
+      "data": {
+        "executedAt": "2026-11-21T14:26:41.120Z",
+        "kvCacheBenchmark": {
+          "executedAt": "2026-11-21T14:26:41.120Z",
+          "modelName": "HI-Micro-Native",
+          "parameterCount": 858368,
+          "promptTokens": 23,
+          "generatedTokens": 24,
+          "kvMaxLogitDiffVsFullForward": 4.768e-7,
+          "mathematicallyEquivalent": true,
+          "uncachedElapsedMs": 2967.52,
+          "uncachedTokensPerSec": 8.1,
+          "kvCachedElapsedMs": 164.3,
+          "kvCachedTokensPerSec": 146.5,
+          "speedupFactor": 18.06,
+          "latencyReductionPct": 94.5,
+          "streamingWindowTestedTokens": 90,
+          "sinkSlideCount": 18,
+          "sinkWindowFinite": true
+        },
+        "adaptiveEarlyExit": {
+          "layersTotal": 4,
+          "layersExecutedSimple": 2,
+          "layersExecutedComplex": 4,
+          "simpleComputeSavedPct": 50,
+          "confidenceThreshold": 0.015
+        },
+        "contextualMemory": {
+          "slots": 16,
+          "dim": 128,
+          "activeWrittenSlots": 3,
+          "relevantRetrievalSim": 0.9416,
+          "unrelatedRetrievalSim": 0.9224,
+          "discriminationMargin": 0.0192
+        },
+        "encoderAndSemantic": {
+          "encoderDModel": 128,
+          "encoderLayers": 2,
+          "encoderLatencyMs": 58.08,
+          "relatedPairSim": 0.9416,
+          "unrelatedPairSim": 0.8962,
+          "semanticSeparationMargin": 0.0454
+        },
+        "int8Quantization": {
+          "fp32Bytes": 3433472,
+          "int8Bytes": 858368,
+          "scaleOverheadBytes": 204,
+          "compressionRatio": 4,
+          "meanWeightCosineFidelity": 0.99619,
+          "reconstructionSnrDb": 42.37,
+          "meanLogitShiftAbs": 0.005122,
+          "top1AgreementPct": 100
+        }
+      }
+    },
+    "partBMoETrain": {
+      "status": 200,
+      "durationMs": 1780,
+      "data": {
+        "trainedAt": "2026-11-21T14:26:42.899Z",
+        "modelName": "HI-SparseMoE-8x48H",
+        "totalParameters": 61010,
+        "expertsCount": 8,
+        "trainExamplesCount": 96,
+        "heldOutTestCount": 40,
+        "epochsCompleted": 18,
+        "beforeEval": {
+          "accuracyPct": 10,
+          "meanLoss": 2.0801
+        },
+        "afterEval": {
+          "accuracyPct": 37.5,
+          "meanLoss": 4.8012,
+          "avgActiveExperts": 1.88,
+          "simpleQueryTop1RatePct": 12.5,
+          "computeSavedVsDensePct": 76.5,
+          "loadBalanceEntropyPct": 99.9,
+          "expertUtilizationCounts": {
+            "language": 8,
+            "mathematics": 13,
+            "physics": 9,
+            "chemistry": 10,
+            "biology": 6,
+            "programming": 5,
+            "logic": 9,
+            "scientific_reasoning": 15
+          },
+          "perExpertAccuracyPct": {
+            "language": 20,
+            "mathematics": 80,
+            "physics": 80,
+            "chemistry": 40,
+            "biology": 0,
+            "programming": 20,
+            "logic": 20,
+            "scientific_reasoning": 40
+          }
+        },
+        "lossHistory": [
+          {
+            "epoch": 1,
+            "taskLoss": 2.086,
+            "loadBalanceLoss": 0.5788,
+            "trainAccPct": 29.2,
+            "testAccPct": 17.5,
+            "avgActiveExperts": 2
+          },
+          {
+            "epoch": 2,
+            "taskLoss": 2.0004,
+            "loadBalanceLoss": 0.5656,
+            "trainAccPct": 33.3,
+            "testAccPct": 22.5,
+            "avgActiveExperts": 2
+          },
+          {
+            "epoch": 3,
+            "taskLoss": 1.666,
+            "loadBalanceLoss": 0.5717,
+            "trainAccPct": 51,
+            "testAccPct": 25,
+            "avgActiveExperts": 2
+          },
+          {
+            "epoch": 4,
+            "taskLoss": 1.2907,
+            "loadBalanceLoss": 0.5747,
+            "trainAccPct": 70.8,
+            "testAccPct": 35,
+            "avgActiveExperts": 2
+          },
+          {
+            "epoch": 5,
+            "taskLoss": 0.9614,
+            "loadBalanceLoss": 0.5669,
+            "trainAccPct": 88.5,
+            "testAccPct": 45,
+            "avgActiveExperts": 2
+          },
+          {
+            "epoch": 6,
+            "taskLoss": 0.4102,
+            "loadBalanceLoss": 0.5686,
+            "trainAccPct": 95.8,
+            "testAccPct": 35,
+            "avgActiveExperts": 2
+          },
+          {
+            "epoch": 7,
+            "taskLoss": 0.2186,
+            "loadBalanceLoss": 0.5707,
+            "trainAccPct": 99,
+            "testAccPct": 37.5,
+            "avgActiveExperts": 2
+          },
+          {
+            "epoch": 8,
+            "taskLoss": 0.0627,
+            "loadBalanceLoss": 0.5794,
+            "trainAccPct": 97.9,
+            "testAccPct": 42.5,
+            "avgActiveExperts": 2
+          },
+          {
+            "epoch": 9,
+            "taskLoss": 0.0963,
+            "loadBalanceLoss": 0.5554,
+            "trainAccPct": 99,
+            "testAccPct": 45,
+            "avgActiveExperts": 2
+          },
+          {
+            "epoch": 10,
+            "taskLoss": 0.0168,
+            "loadBalanceLoss": 0.5456,
+            "trainAccPct": 100,
+            "testAccPct": 42.5,
+            "avgActiveExperts": 2
+          },
+          {
+            "epoch": 11,
+            "taskLoss": 0.028,
+            "loadBalanceLoss": 0.5202,
+            "trainAccPct": 100,
+            "testAccPct": 42.5,
+            "avgActiveExperts": 1.98
+          },
+          {
+            "epoch": 12,
+            "taskLoss": 0.0059,
+            "loadBalanceLoss": 0.5152,
+            "trainAccPct": 100,
+            "testAccPct": 40,
+            "avgActiveExperts": 1.98
+          },
+          {
+            "epoch": 13,
+            "taskLoss": 0.003,
+            "loadBalanceLoss": 0.501,
+            "trainAccPct": 100,
+            "testAccPct": 35,
+            "avgActiveExperts": 1.98
+          },
+          {
+            "epoch": 14,
+            "taskLoss": 0.0023,
+            "loadBalanceLoss": 0.4677,
+            "trainAccPct": 100,
+            "testAccPct": 35,
+            "avgActiveExperts": 1.93
+          },
+          {
+            "epoch": 15,
+            "taskLoss": 0.014,
+            "loadBalanceLoss": 0.4593,
+            "trainAccPct": 100,
+            "testAccPct": 35,
+            "avgActiveExperts": 1.9
+          },
+          {
+            "epoch": 16,
+            "taskLoss": 0.011,
+            "loadBalanceLoss": 0.4588,
+            "trainAccPct": 100,
+            "testAccPct": 35,
+            "avgActiveExperts": 1.9
+          },
+          {
+            "epoch": 17,
+            "taskLoss": 0.0017,
+            "loadBalanceLoss": 0.4118,
+            "trainAccPct": 100,
+            "testAccPct": 37.5,
+            "avgActiveExperts": 1.9
+          },
+          {
+            "epoch": 18,
+            "taskLoss": 0.0006,
+            "loadBalanceLoss": 0.3967,
+            "trainAccPct": 100,
+            "testAccPct": 37.5,
+            "avgActiveExperts": 1.88
+          }
+        ],
+        "checkpointPath": "/app/applet/HI/MODEL/MOE/moe_checkpoint.json"
+      }
+    },
+    "partBMoEInferSimple": {
+      "status": 200,
+      "durationMs": 13,
+      "data": {
+        "query": "What is 25 + 64?",
+        "predictedDomain": "logic",
+        "coarseGroupProbabilities": {
+          "formalComputational": 0.6949,
+          "naturalAndLanguage": 0.3051
+        },
+        "expertProbabilities": [
+          {
+            "domain": "language",
+            "prob": 0.1316
+          },
+          {
+            "domain": "mathematics",
+            "prob": 0.1331
+          },
+          {
+            "domain": "physics",
+            "prob": 0.1305
+          },
+          {
+            "domain": "chemistry",
+            "prob": 0.0703
+          },
+          {
+            "domain": "biology",
+            "prob": 0.0645
+          },
+          {
+            "domain": "programming",
+            "prob": 0.0807
+          },
+          {
+            "domain": "logic",
+            "prob": 0.3305
+          },
+          {
+            "domain": "scientific_reasoning",
+            "prob": 0.0589
+          }
+        ],
+        "selectedExperts": [
+          {
+            "expertIdx": 6,
+            "domain": "logic",
+            "gateWeight": 1
+          }
+        ],
+        "activeExpertsCount": 1,
+        "maxExpertsCount": 8,
+        "routerEntropyNormalized": 0.9138,
+        "allocationReason": "Confident Top-1 routing (logic prob=0.330, H_norm=0.91): avoided activating 7 unnecessary experts.",
+        "computeSavedVsDensePct": 87.5,
+        "crossExpertIntegrationUsed": false,
+        "classificationConfidence": 1
+      }
+    },
+    "partBMoEInferMulti": {
+      "status": 200,
+      "durationMs": 11,
+      "data": {
+        "query": "Explain the chemical and physical principles involved in nuclear reactor operation.",
+        "predictedDomain": "biology",
+        "coarseGroupProbabilities": {
+          "formalComputational": 0.3049,
+          "naturalAndLanguage": 0.6951
+        },
+        "expertProbabilities": [
+          {
+            "domain": "language",
+            "prob": 0.1599
+          },
+          {
+            "domain": "mathematics",
+            "prob": 0.0407
+          },
+          {
+            "domain": "physics",
+            "prob": 0.0852
+          },
+          {
+            "domain": "chemistry",
+            "prob": 0.1438
+          },
+          {
+            "domain": "biology",
+            "prob": 0.2011
+          },
+          {
+            "domain": "programming",
+            "prob": 0.1053
+          },
+          {
+            "domain": "logic",
+            "prob": 0.1364
+          },
+          {
+            "domain": "scientific_reasoning",
+            "prob": 0.1275
+          }
+        ],
+        "selectedExperts": [
+          {
+            "expertIdx": 4,
+            "domain": "biology",
+            "gateWeight": 0.557
+          },
+          {
+            "expertIdx": 0,
+            "domain": "language",
+            "gateWeight": 0.443
+          }
+        ],
+        "activeExpertsCount": 2,
+        "maxExpertsCount": 8,
+        "routerEntropyNormalized": 0.9647,
+        "allocationReason": "Ambiguous/multi-domain routing (H_norm=0.96): activated Top-2 experts with cross-expert communication.",
+        "computeSavedVsDensePct": 75,
+        "crossExpertIntegrationUsed": true,
+        "classificationConfidence": 0.9872
+      }
+    },
+    "partCMultimodalTrain": {
+      "status": 200,
+      "durationMs": 400,
+      "data": {
+        "trainedAt": "2026-11-21T14:26:43.324Z",
+        "modelName": "HI-Multimodal-CLIP48",
+        "jointDim": 48,
+        "totalParameters": 9216,
+        "pairedConceptsCount": 8,
+        "epochsCompleted": 40,
+        "beforeAlignment": {
+          "meanPairedCosine": 0.1702,
+          "meanUnpairedCosine": 0.1953,
+          "contrastiveMargin": -0.0251,
+          "top1RetrievalPct": 12.5,
+          "top3RetrievalPct": 37.5
+        },
+        "afterAlignment": {
+          "meanPairedCosine": 0.8197,
+          "meanUnpairedCosine": -0.0875,
+          "contrastiveMargin": 0.9072,
+          "top1RetrievalPct": 100,
+          "top3RetrievalPct": 100
+        },
+        "temporalUnderstanding": {
+          "forwardVsReversedDistinguished": true,
+          "forwardReversedCosine": -0.0865,
+          "temporalOrderDelta": 1.0865
+        },
+        "spatialReasoning": {
+          "testsTotal": 6,
+          "testsPassed": 6,
+          "accuracyPct": 100
+        },
+        "modalityVerification": {
+          "allPassed": true,
+          "checksPassed": 5,
+          "checksTotal": 5
+        },
+        "diagramGeneration": {
+          "diagramsVerified": 5,
+          "sampleSvgBytes": 1690
+        },
+        "audioSynthesis": {
+          "sampleRateHz": 8000,
+          "samplesGenerated": 4000,
+          "peakAmplitude": 0.4353,
+          "rmsEnergy": 0.1447,
+          "clipped": false
+        },
+        "microDiffStatus": {
+          "trained": true,
+          "checkpointExists": true,
+          "parameters": 450496,
+          "validationColorAccuracy": 0.2678
+        },
+        "checkpointPath": "/app/applet/HI/MODEL/MULTIMODAL/mm_checkpoint.json"
+      }
+    },
+    "partDContinuousRun": {
+      "status": 200,
+      "durationMs": 45815,
+      "data": {
+        "stopReason": "budget_reached",
+        "cyclesExecutedThisRun": 2,
+        "state": {
+          "updatedAt": "2026-11-21T14:27:29.138Z",
+          "totalCyclesCompleted": 2,
+          "approvedCyclesCount": 2,
+          "rolledBackCyclesCount": 0,
+          "shardCursor": 16,
+          "totalCorpusSequences": 794,
+          "bestVerifiedValLoss": 6.7601,
+          "lastVerifiedCheckpointId": "cycle-002",
+          "lastStopReason": "budget_reached",
+          "cycles": [
+            {
+              "cycleNumber": 1,
+              "startedAt": "2026-11-21T14:26:43.720Z",
+              "finishedAt": "2026-11-21T14:27:06.544Z",
+              "durationSec": 22.82,
+              "stagesExecuted": [
+                "DATA_PREPARATION",
+                "PRETRAINING",
+                "CANDIDATE_CHECKPOINT",
+                "VALIDATION",
+                "EVALUATION",
+                "ERROR_ANALYSIS",
+                "APPROVED_TRAINING_UPDATE"
+              ],
+              "shardCursorStart": 0,
+              "shardCursorEnd": 8,
+              "replaySamplesMixed": 4,
+              "stepsCompleted": 4,
+              "ewcAnchorLambda": 0.0005,
+              "initialTrainLoss": 6.8165,
+              "finalTrainLoss": 7.6132,
+              "initialValLoss": 6.8797,
+              "finalValLoss": 6.8329,
+              "perplexityAfter": 927.91,
+              "top1AccAfterPct": 0.49,
+              "maxGradNormObserved": 1.728,
+              "weightsFinite": true,
+              "coreRetentionLossBefore": 7.3634,
+              "coreRetentionLossAfter": 7.1959,
+              "forgettingDelta": -0.1675,
+              "approved": true,
+              "decisionReason": "APPROVED: Val loss 6.8797 -> 6.8329, Forgetting Δ=-0.1675, Grads stable (maxNorm=1.73). Promoted to cycle-001.",
+              "checkpointId": "cycle-001",
+              "resourcesSnapshot": {
+                "cpuLoad1m": 0,
+                "freeMemoryMB": 2953,
+                "processRssMB": 721
+              }
+            },
+            {
+              "cycleNumber": 2,
+              "startedAt": "2026-11-21T14:27:06.553Z",
+              "finishedAt": "2026-11-21T14:27:29.135Z",
+              "durationSec": 22.58,
+              "stagesExecuted": [
+                "DATA_PREPARATION",
+                "PRETRAINING",
+                "CANDIDATE_CHECKPOINT",
+                "VALIDATION",
+                "EVALUATION",
+                "ERROR_ANALYSIS",
+                "APPROVED_TRAINING_UPDATE"
+              ],
+              "shardCursorStart": 8,
+              "shardCursorEnd": 16,
+              "replaySamplesMixed": 4,
+              "stepsCompleted": 4,
+              "ewcAnchorLambda": 0.0005,
+              "initialTrainLoss": 7.3213,
+              "finalTrainLoss": 6.8555,
+              "initialValLoss": 6.8329,
+              "finalValLoss": 6.7601,
+              "perplexityAfter": 862.7,
+              "top1AccAfterPct": 1.18,
+              "maxGradNormObserved": 1.417,
+              "weightsFinite": true,
+              "coreRetentionLossBefore": 7.1959,
+              "coreRetentionLossAfter": 6.8516,
+              "forgettingDelta": -0.3443,
+              "approved": true,
+              "decisionReason": "APPROVED: Val loss 6.8329 -> 6.7601, Forgetting Δ=-0.3443, Grads stable (maxNorm=1.42). Promoted to cycle-002.",
+              "checkpointId": "cycle-002",
+              "resourcesSnapshot": {
+                "cpuLoad1m": 0,
+                "freeMemoryMB": 2934,
+                "processRssMB": 720
+              }
+            }
+          ]
+        }
+      }
+    },
+    "partDResearchProjects": {
+      "status": 200,
+      "durationMs": 4682,
+      "data": {
+        "executedAt": "2026-11-21T14:27:33.821Z",
+        "neuroSymbolicIntegration": {
+          "probeCount": 6,
+          "pureNeuralExactPct": 0,
+          "neuroSymbolicExactPct": 83.3,
+          "hybridGainPct": 83.3
+        },
+        "hierarchicalReasoning": {
+          "coarseGroupAccuracyPct": 37.5,
+          "sparseMoETestAccPct": 37.5,
+          "decompositionSteps": 4
+        },
+        "adaptiveComputation": {
+          "transformerEarlyExitSavedPct": 50,
+          "moeSimpleQueryTop1Pct": 12.5,
+          "moeComputeSavedVsDensePct": 76.5
+        },
+        "continualLearningForgetting": {
+          "cyclesTracked": 2,
+          "lastForgettingDelta": -0.3443,
+          "replayProtected": true,
+          "lastVerifiedCheckpoint": "cycle-002"
+        },
+        "knowledgeGroundedNeural": {
+          "vaultDocsCount": 26,
+          "indexedChunksCount": 663,
+          "groundingQueryHitRatePct": 100
+        }
+      }
+    },
+    "eval12Areas": {
+      "status": 200,
+      "durationMs": 202400,
+      "data": {
+        "evaluatedAt": "2026-11-21T14:30:56.205Z",
+        "checkpointId": "cycle-002",
+        "modelName": "HI-Micro-Native",
+        "totalQuestions": 17,
+        "beforeAvgScorePct": 1.2,
+        "beforePassedCount": 0,
+        "afterAvgScorePct": 11.8,
+        "afterPassedCount": 2,
+        "improvementDeltaPct": 10.6,
+        "gradientCheckPassed": true,
+        "gradientMaxRelError": 0.000276,
+        "results": [
+          {
+            "areaIndex": 1,
+            "areaName": "Programming and Code Generation",
+            "sampleId": "eval_code_1",
+            "prompt": "Write a Python function to check if a number is even.",
+            "beforeOutput": "L/minemicntigh cur from not0. prim se of22vese pl plessVVgetgetenceenceervard discountcking, notat",
+            "beforeKeywordScore": 20,
+            "beforePassed": false,
+            "afterOutput": "asping/--cat/ [i[as - -/ggpving,-) [bgpandasa at[ ofin [pandasl?.ad/ing",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "def is_even(n: int) -> bool: return n % 2 == 0"
+          },
+          {
+            "areaIndex": 1,
+            "areaName": "Programming and Code Generation",
+            "sampleId": "eval_code_2",
+            "prompt": "How do you fix an IndexError when looping through an array?",
+            "beforeOutput": "L/minTranslate met adnाud all polIagag y| 5 5ologyssss al alFormForm cent andates 3 reant",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "aspg [ [/gc/ -ia--)v](https://ss ofpandasa./at[)g [ -bpat-ving,cde.  [pandas",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "Ensure the index stays strictly below the array length (0 to len - 1)."
+          },
+          {
+            "areaIndex": 2,
+            "areaName": "Mathematical Intelligence",
+            "sampleId": "eval_math_exact_1",
+            "prompt": "Calculate 148 * 25 + 300",
+            "beforeOutput": "#ac only hour hourour ar centy```ineurnurn r $7sese spe incl incl water waterlishlish betwe0. 3 3Howach has",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.ggc - [pandasiing.p,ssde of [](https://bpatin  -av/ingc)/",
+            "afterKeywordScore": 100,
+            "afterPassed": true,
+            "exactToolResult": "4000",
+            "referenceAnswer": "4000"
+          },
+          {
+            "areaIndex": 2,
+            "areaName": "Mathematical Intelligence",
+            "sampleId": "eval_math_alg_2",
+            "prompt": "Solve 5x + 3 = 28 step by step.",
+            "beforeOutput": "u’60panter0. seage wh hour houriedersers intX Se Se’slatelateensens and and prim) comm comm commubarch total only L/min",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "as [ -//-va. [ -/pandas-cat[s)-g](https://ingsp.? ofgpandas)pbinat [adel -ad,-",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "Subtract 3 to get 5x = 25, divide by 5 to get x = 5."
+          },
+          {
+            "areaIndex": 3,
+            "areaName": "Scientific Knowledge",
+            "sampleId": "eval_sci_1",
+            "prompt": "What gas do green plants release during photosynthesis?",
+            "beforeOutput": ":/ model4allallensis Stepduct centForm 6ibribr alFF has|| L/min L/mineticeticanceustust2eni raber o",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg](https:// - [pandasving-s,p) ingcaop[ ofg [ -bim-l/i",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "Plants release oxygen (O2) during photosynthesis."
+          },
+          {
+            "areaIndex": 3,
+            "areaName": "Scientific Knowledge",
+            "sampleId": "eval_sci_2",
+            "prompt": "State Newton second law linking force, mass, and acceleration.",
+            "beforeOutput": "ag 3ergergperryyn Nે requ am am B),), dis dis 1 1our M ar ar u km ph $7ectN",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "as [ [/ --va./](https:///pandas-)pandasatg - gings[pslg [iimatde-ingca./ [?sa",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "Force equals mass times acceleration (F = m * a)."
+          },
+          {
+            "areaIndex": 4,
+            "areaName": "Logical Reasoning",
+            "sampleId": "eval_logic_1",
+            "prompt": "What comes next in the sequence 5, 10, 20, 40, ?",
+            "beforeOutput": "justag](Ǹynthesis prim hour est\u0019yszz woribleishishMoo\\\\ 3 3 3ract cur cur cur primor primter",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [- -pandasa-at [g/c[s)atingvg -ps)ing.pandasbgimi  [a ofadsl/](https://",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "Each term doubles, so the next number is 80."
+          },
+          {
+            "areaIndex": 4,
+            "areaName": "Logical Reasoning",
+            "sampleId": "eval_logic_2",
+            "prompt": "All squares are rectangles. Shape A is a rectangle. Must Shape A be a square?",
+            "beforeOutput": "l)oggogg K km. (\u0011age many many many# match match u you youududibribrerey,-t-t/ cWrite```",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "g/p [-ings)](https://v/i/ -pandas,g - [[ of-at [pandass. [-aa[ing)pvcscdea,gg",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "No. Rectangles include non-square shapes, so Shape A need not be a square."
+          },
+          {
+            "areaIndex": 5,
+            "areaName": "Multilingual Translation",
+            "sampleId": "eval_multi_1",
+            "prompt": "Translate \"Hello\" to French and German.",
+            "beforeOutput": "E2020ergyinguperens betwe``` 3 one one oneaus d pl plor re re int int prim prim8op\u0000\u0000ationsernactarchubWh",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg](https:// - [pandasving-s,p)geingcabgimiat [ -?lp of/in",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "French: Bonjour. German: Hallo."
+          },
+          {
+            "areaIndex": 5,
+            "areaName": "Multilingual Translation",
+            "sampleId": "eval_multi_2",
+            "prompt": "Translate \"Thank you\" to Hindi.",
+            "beforeOutput": ":/ L/min A``````Fase 10% seagefuluragagividour mat mat~ $7 $7 hour houribribribr pol inter interVenceerv4",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "asp [//ging -pandas-gcasat -](https://-/pving,s[-dei [pandasata gad. [[pac) [",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "धन्यवाद (Dhanyavaad)."
+          },
+          {
+            "areaIndex": 6,
+            "areaName": "Context and Memory Understanding",
+            "sampleId": "eval_ctx_1",
+            "prompt": "What is the name of our rover?",
+            "beforeOutput": "minut u 8culcul much Vpanish trans trans l u\u001b\u001b primterformationformationlightlight met met ad ad \" An We0Snange",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [ing/ - [c[gg [](https://)pandaspi-ata. -ingc.pandass[v/p ofinadelgim/ [",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "Your rover is named Helios."
+          },
+          {
+            "areaIndex": 7,
+            "areaName": "Knowledge and Information Understanding",
+            "sampleId": "eval_know_1",
+            "prompt": "What is the difference between retrieving a Wikipedia article and training a Transformer?",
+            "beforeOutput": "otibrieldieldurn pre Frenchinguinguhemicalperperperryqu$$gaseaseenceenceapan emudgetudgetWrite hasch_I",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "asca/--p -g [in[. [at](https://-ss of/vpandas/g -adving)/gimiat [aclingde,a",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "Retrieval fetches external text at runtime without changing weights, whereas training updates Transformer weights."
+          },
+          {
+            "areaIndex": 8,
+            "areaName": "Multi-Step Reasoning",
+            "sampleId": "eval_multi_step_1",
+            "prompt": "A cyclist rides 2 hours at 15 km/h and then 1 hour at 20 km/h. What is the total distance?",
+            "beforeOutput": "justrent 2il2uegetpl should one one sensarth N N metाwewelow's's'sancepanishaku",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "sap [//-,sv [a) -gat[a--lpandasving/g -ating.pandas)inb](https://i [ccdep,/g",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "Step 1: 2*15 = 30 km. Step 2: 1*20 = 20 km. Total = 50 km."
+          },
+          {
+            "areaIndex": 9,
+            "areaName": "Creative Generation",
+            "sampleId": "eval_creative_1",
+            "prompt": "Write one short poetic sentence about the ocean at sunrise.",
+            "beforeOutput": "ld cent cent0. 3alcularly\":\":ermirstirst de\n inalableable com comT222 -Gai M",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-at [ -c)pandasg[/ -ingp ofgingsa.pandascv [i/at,. [](https://albinim/p",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "Golden sunrise light ripples gently across the waking ocean waves."
+          },
+          {
+            "areaIndex": 10,
+            "areaName": "Instruction Understanding and Following",
+            "sampleId": "eval_inst_1",
+            "prompt": "List exactly 3 fruits separated by commas.",
+            "beforeOutput": "19im re cent cent all allations concageage concurn hour hourŸsese spe total total Translate Translateolol2 met met metirstermpl should 1",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/g [pandasat [/](https://[s-,/pandas- -paingv [gccv -inadi[ade.- ofimpl/ [",
+            "afterKeywordScore": 100,
+            "afterPassed": true,
+            "referenceAnswer": "Apple, Banana, Orange"
+          },
+          {
+            "areaIndex": 11,
+            "areaName": "Google Web Search and Retrieval Integration",
+            "sampleId": "eval_ret_1",
+            "prompt": "Can your neural weights fetch today’s live weather without a web search tool?",
+            "beforeOutput": "just many worldld allHow curyvvoxewationsations\u0000ureure u 8culcul x traibrere differ",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-at - [](https://,aingc/[s)-g -pandasp. [gepsa[ ofimiatgpandasclingdev [",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "No, model weights are static; live weather requires a real web search or API call."
+          },
+          {
+            "areaIndex": 12,
+            "areaName": "Complete UI/UX & Independent HI Identity",
+            "sampleId": "eval_id_1",
+            "prompt": "What model powers HI Ask AI natively?",
+            "beforeOutput": "just\", sidesII modiblerenchllurnF o of speividivid re**turnturn / / betwe Step Steping,pt estemaction",
+            "beforeKeywordScore": 0,
+            "beforePassed": false,
+            "afterOutput": "saping/-gpandasat/ [](https:// -g [ -ic-[ingaavpandas./bat [gl ) [/insv[p ofing-",
+            "afterKeywordScore": 0,
+            "afterPassed": false,
+            "referenceAnswer": "HI Ask AI runs on HI’s native from-scratch decoder-only Transformer."
+          }
+        ],
+        "areaSummaries": [
+          {
+            "areaIndex": 1,
+            "areaName": "Programming and Code Generation",
+            "beforePct": 10,
+            "afterPct": 0,
+            "passedCount": 0,
+            "totalCount": 2
+          },
+          {
+            "areaIndex": 2,
+            "areaName": "Mathematical Intelligence",
+            "beforePct": 0,
+            "afterPct": 50,
+            "passedCount": 1,
+            "totalCount": 2
+          },
+          {
+            "areaIndex": 3,
+            "areaName": "Scientific Knowledge",
+            "beforePct": 0,
+            "afterPct": 0,
+            "passedCount": 0,
+            "totalCount": 2
+          },
+          {
+            "areaIndex": 4,
+            "areaName": "Logical Reasoning",
+            "beforePct": 0,
+            "afterPct": 0,
+            "passedCount": 0,
+            "totalCount": 2
+          },
+          {
+            "areaIndex": 5,
+            "areaName": "Multilingual Translation",
+            "beforePct": 0,
+            "afterPct": 0,
+            "passedCount": 0,
+            "totalCount": 2
+          },
+          {
+            "areaIndex": 6,
+            "areaName": "Context and Memory Understanding",
+            "beforePct": 0,
+            "afterPct": 0,
+            "passedCount": 0,
+            "totalCount": 1
+          },
+          {
+            "areaIndex": 7,
+            "areaName": "Knowledge and Information Understanding",
+            "beforePct": 0,
+            "afterPct": 0,
+            "passedCount": 0,
+            "totalCount": 1
+          },
+          {
+            "areaIndex": 8,
+            "areaName": "Multi-Step Reasoning",
+            "beforePct": 0,
+            "afterPct": 0,
+            "passedCount": 0,
+            "totalCount": 1
+          },
+          {
+            "areaIndex": 9,
+            "areaName": "Creative Generation",
+            "beforePct": 0,
+            "afterPct": 0,
+            "passedCount": 0,
+            "totalCount": 1
+          },
+          {
+            "areaIndex": 10,
+            "areaName": "Instruction Understanding and Following",
+            "beforePct": 0,
+            "afterPct": 100,
+            "passedCount": 1,
+            "totalCount": 1
+          },
+          {
+            "areaIndex": 11,
+            "areaName": "Google Web Search and Retrieval Integration",
+            "beforePct": 0,
+            "afterPct": 0,
+            "passedCount": 0,
+            "totalCount": 1
+          },
+          {
+            "areaIndex": 12,
+            "areaName": "Complete UI/UX & Independent HI Identity",
+            "beforePct": 0,
+            "afterPct": 0,
+            "passedCount": 0,
+            "totalCount": 1
+          }
+        ],
+        "honestLimitationNote": "Evaluated on held-out unseen prompts across all 12 capability areas. Hardware note: running HI-Micro-Native (858,368 params, context 72 tokens) purely on CPU without GPUs limits open-domain recall compared to billion-parameter cluster LLMs; arithmetic calculations are delegated separately to HI's deterministic arbitrary-precision calculator."
+      }
+    },
+    "eval100Test": {
+      "status": 200,
+      "durationMs": 370793,
+      "data": {
+        "evaluatedAt": "2026-11-21T14:37:07.008Z",
+        "checkpointId": "cycle-002",
+        "modelName": "HI-Micro-Native",
+        "parameterCount": 858368,
+        "totalTestQuestions": 100,
+        "beforeAvgScorePct": 1.5,
+        "beforePassedCount": 2,
+        "beforePassRatePct": 2,
+        "afterAvgScorePct": 1.5,
+        "afterPassedCount": 2,
+        "afterPassRatePct": 2,
+        "overallValLoss100": 6.7803,
+        "overallPerplexity100": 880.37,
+        "overallTop1TokenAccPct": 0.85,
+        "categorySummaries": [
+          {
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "testCount": 10,
+            "beforeAvgScorePct": 0,
+            "beforePassCount": 0,
+            "beforePassRatePct": 0,
+            "afterAvgScorePct": 0,
+            "afterPassCount": 0,
+            "afterPassRatePct": 0,
+            "avgLoss": 6.5805,
+            "perplexity": 720.9,
+            "top1TokenAccPct": 0.52
+          },
+          {
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "testCount": 10,
+            "beforeAvgScorePct": 0,
+            "beforePassCount": 0,
+            "beforePassRatePct": 0,
+            "afterAvgScorePct": 0,
+            "afterPassCount": 0,
+            "afterPassRatePct": 0,
+            "avgLoss": 6.6791,
+            "perplexity": 795.63,
+            "top1TokenAccPct": 0
+          },
+          {
+            "category": "science",
+            "categoryLabel": "Scientific knowledge",
+            "testCount": 10,
+            "beforeAvgScorePct": 0,
+            "beforePassCount": 0,
+            "beforePassRatePct": 0,
+            "afterAvgScorePct": 0,
+            "afterPassCount": 0,
+            "afterPassRatePct": 0,
+            "avgLoss": 6.7445,
+            "perplexity": 849.41,
+            "top1TokenAccPct": 1.52
+          },
+          {
+            "category": "logic",
+            "categoryLabel": "Logical reasoning",
+            "testCount": 8,
+            "beforeAvgScorePct": 6.3,
+            "beforePassCount": 1,
+            "beforePassRatePct": 12.5,
+            "afterAvgScorePct": 6.3,
+            "afterPassCount": 1,
+            "afterPassRatePct": 12.5,
+            "avgLoss": 6.8213,
+            "perplexity": 917.2,
+            "top1TokenAccPct": 0.89
+          },
+          {
+            "category": "multilingual",
+            "categoryLabel": "Multilingual translation",
+            "testCount": 10,
+            "beforeAvgScorePct": 10,
+            "beforePassCount": 1,
+            "beforePassRatePct": 10,
+            "afterAvgScorePct": 10,
+            "afterPassCount": 1,
+            "afterPassRatePct": 10,
+            "avgLoss": 7.1295,
+            "perplexity": 1248.19,
+            "top1TokenAccPct": 0.48
+          },
+          {
+            "category": "context_memory",
+            "categoryLabel": "Context and memory understanding",
+            "testCount": 8,
+            "beforeAvgScorePct": 0,
+            "beforePassCount": 0,
+            "beforePassRatePct": 0,
+            "afterAvgScorePct": 0,
+            "afterPassCount": 0,
+            "afterPassRatePct": 0,
+            "avgLoss": 7.3419,
+            "perplexity": 1543.7,
+            "top1TokenAccPct": 0
+          },
+          {
+            "category": "general_knowledge",
+            "categoryLabel": "General knowledge and information",
+            "testCount": 10,
+            "beforeAvgScorePct": 0,
+            "beforePassCount": 0,
+            "beforePassRatePct": 0,
+            "afterAvgScorePct": 0,
+            "afterPassCount": 0,
+            "afterPassRatePct": 0,
+            "avgLoss": 6.5969,
+            "perplexity": 732.83,
+            "top1TokenAccPct": 1.07
+          },
+          {
+            "category": "multistep_reasoning",
+            "categoryLabel": "Multi-step reasoning",
+            "testCount": 8,
+            "beforeAvgScorePct": 0,
+            "beforePassCount": 0,
+            "beforePassRatePct": 0,
+            "afterAvgScorePct": 0,
+            "afterPassCount": 0,
+            "afterPassRatePct": 0,
+            "avgLoss": 6.9971,
+            "perplexity": 1093.41,
+            "top1TokenAccPct": 0
+          },
+          {
+            "category": "creative_generation",
+            "categoryLabel": "Creative generation",
+            "testCount": 8,
+            "beforeAvgScorePct": 0,
+            "beforePassCount": 0,
+            "beforePassRatePct": 0,
+            "afterAvgScorePct": 0,
+            "afterPassCount": 0,
+            "afterPassRatePct": 0,
+            "avgLoss": 6.6297,
+            "perplexity": 757.23,
+            "top1TokenAccPct": 1.27
+          },
+          {
+            "category": "instruction_following",
+            "categoryLabel": "Instruction following",
+            "testCount": 8,
+            "beforeAvgScorePct": 0,
+            "beforePassCount": 0,
+            "beforePassRatePct": 0,
+            "afterAvgScorePct": 0,
+            "afterPassCount": 0,
+            "afterPassRatePct": 0,
+            "avgLoss": 6.8902,
+            "perplexity": 982.57,
+            "top1TokenAccPct": 0
+          },
+          {
+            "category": "web_retrieval",
+            "categoryLabel": "Web information and retrieval understanding",
+            "testCount": 10,
+            "beforeAvgScorePct": 0,
+            "beforePassCount": 0,
+            "beforePassRatePct": 0,
+            "afterAvgScorePct": 0,
+            "afterPassCount": 0,
+            "afterPassRatePct": 0,
+            "avgLoss": 6.7133,
+            "perplexity": 823.25,
+            "top1TokenAccPct": 1.85
+          }
+        ],
+        "sampleFailures": [
+          {
+            "id": "prog_py_9",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "beginner",
+            "prompt": "Write a Python function to flatten a 2D list.",
+            "referenceAnswer": "```python\ndef flatten(matrix: list[list]) -> list:\n    return [x for row in matrix for x in row]\n```\n\nNested list comprehension.",
+            "beforeOutput": "L/min -yd notle worot 19ibely 3",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/g [pandasat [/](https://) --c",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_py_19",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "beginner",
+            "prompt": "Write a Python function to check if two strings are anagrams.",
+            "referenceAnswer": "```python\ndef are_anagrams(a: str, b: str) -> bool:\n    return sorted(a.lower()) == sorted(b.lower())\n```\n\nCompares canonical sorted letters.",
+            "beforeOutput": "many\u001b\u001b 3 3ater The",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "sac [//gg[a-a/ - [ [",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_js_9",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "intermediate",
+            "prompt": "Rate-limit async concurrency with a simple queue in TS.",
+            "referenceAnswer": "```ts\nasync function runSequential<T>(tasks: Array<() => Promise<T>>): Promise<T[]> {\n  const out: T[] = [];\n  for (const task of tasks) out.push(await task());\n  return out;\n}\n```",
+            "beforeOutput": "just 14 L/min## only modeligibleible you",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [ing/ - [](https://)pandas-p",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_sql_4",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "advanced",
+            "prompt": "Write SQL to update stock quantity safely only when sufficient inventory exists.",
+            "referenceAnswer": "```sql\nUPDATE inventory SET qty = qty - 1 WHERE sku = $1 AND qty >= 1;\n```",
+            "beforeOutput": "minut $ water water/oc Step2 L/min L/minong",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/--catg [in[./g",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_sql_14",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "beginner",
+            "prompt": "Write CSS media query adjusting font size below 640px viewport width.",
+            "referenceAnswer": "```css\n@media (max-width: 640px) {\n  body { font-size: 15px; }\n}\n```",
+            "beforeOutput": "just 14ividivid all pro centri 10%",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "ascg [ [/gv -/ina--at",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_cs_9",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "beginner",
+            "prompt": "Compare Stack and Queue data structures concisely",
+            "referenceAnswer": "A Stack is Last-In-First-Out (push/pop at top, e.g., call stack), while a Queue is First-In-First-Out (enqueue back, dequeue front, e.g., task scheduling).",
+            "beforeOutput": "ads) number numberly genseynthesis 6ibrrans",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "g/g - [pandas-.c-s-)/ [a",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_cs_19",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "advanced",
+            "prompt": "Why normalize database tables up to 3NF?",
+            "referenceAnswer": "Third Normal Form removes repeating groups and transitive dependencies, eliminating update, insert, and delete anomalies.",
+            "beforeOutput": "just Th waterainain rasust22ve",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-ataing- - [g/",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_cs_29",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "beginner",
+            "prompt": "Write TypeScript interface for an API pagination response",
+            "referenceAnswer": "```ts\ninterface Paginated<T> {\n  items: T[];\n  total: number;\n  page: number;\n  pageSize: number;\n}\n```",
+            "beforeOutput": ":/ - modelldld2ongre’60",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [ingatpandasg](https:// -g [ -",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_cs_39",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "intermediate",
+            "prompt": "Write JS binary search returning true/false on sorted array",
+            "referenceAnswer": "```js\nfunction hasTarget(arr, t) {\n  let l = 0, r = arr.length - 1;\n  while (l <= r) {\n    const m = (l + r) >> 1;\n    if (arr[m] === t) return true;\n    if (arr[m] < t) l = m + 1; else r = m - 1;\n  }\n  return false;\n}\n```",
+            "beforeOutput": "L/min AII\u00004 V oneday",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "/gatpssa.[a-ag [ -/",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_cs_49",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "intermediate",
+            "prompt": "Write Python function checking whether a list is strictly increasing",
+            "referenceAnswer": "```python\ndef is_strict_inc(nums: list[float]) -> bool:\n    return all(a < b for a, b in zip(nums, nums[1:]))\n```",
+            "beforeOutput": "u rJJM should oneus6 much",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "aspa/g [pandasat [/vpandass-[",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "math_lin_9",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "beginner",
+            "prompt": "Solve 4x - 12 = 16 step by step.",
+            "referenceAnswer": "Step 1: Add 12 to both sides: 4x = 28.\nStep 2: Divide both sides by 4: x = 7.",
+            "beforeOutput": "#8opageFase lighttps u J",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [p[aingingat [g/",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"7\" missing from neural output"
+          },
+          {
+            "id": "math_lin_19",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "intermediate",
+            "prompt": "Solve 8x + 9 = 57 step by step.",
+            "referenceAnswer": "Step 1: Subtract 9 from both sides: 8x = 48.\nStep 2: Divide both sides by 8: x = 6.",
+            "beforeOutput": "basergyynthesis and and { 14`pt est estput",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asvg [ [/gas- -[.pandasc",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"6\" missing from neural output"
+          },
+          {
+            "id": "math_arith_4",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "beginner",
+            "prompt": "Calculate 18 * 19 + 58.",
+            "referenceAnswer": "Step 1: Apply operator precedence carefully to 18 * 19 + 58.\nExact Value = 400.",
+            "beforeOutput": "L/minenant woribleishiblecesse pl0.",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/--cat/ [i[as -",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"400\" missing from neural output",
+            "deterministicMathExact": "400"
+          },
+          {
+            "id": "math_arith_14",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "beginner",
+            "prompt": "Calculate 84 * 15 - 60.",
+            "referenceAnswer": "Step 1: Apply operator precedence carefully to 84 * 15 - 60.\nExact Value = 1200.",
+            "beforeOutput": "waterellolyy betweynthconomible",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [p[aingingat [g/",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"1200\" missing from neural output",
+            "deterministicMathExact": "1200"
+          },
+          {
+            "id": "math_arith_24",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "beginner",
+            "prompt": "Calculate 65 * 14 + 90.",
+            "referenceAnswer": "Step 1: Apply operator precedence carefully to 65 * 14 + 90.\nExact Value = 1000.",
+            "beforeOutput": "adibr pol44ocdaylenqu00",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"1000\" missing from neural output",
+            "deterministicMathExact": "1000"
+          }
+        ],
+        "results": [
+          {
+            "id": "prog_py_9",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "beginner",
+            "prompt": "Write a Python function to flatten a 2D list.",
+            "referenceAnswer": "```python\ndef flatten(matrix: list[list]) -> list:\n    return [x for row in matrix for x in row]\n```\n\nNested list comprehension.",
+            "beforeOutput": "L/min -yd notle worot 19ibely 3",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/g [pandasat [/](https://) --c",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_py_19",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "beginner",
+            "prompt": "Write a Python function to check if two strings are anagrams.",
+            "referenceAnswer": "```python\ndef are_anagrams(a: str, b: str) -> bool:\n    return sorted(a.lower()) == sorted(b.lower())\n```\n\nCompares canonical sorted letters.",
+            "beforeOutput": "many\u001b\u001b 3 3ater The",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "sac [//gg[a-a/ - [ [",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_js_9",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "intermediate",
+            "prompt": "Rate-limit async concurrency with a simple queue in TS.",
+            "referenceAnswer": "```ts\nasync function runSequential<T>(tasks: Array<() => Promise<T>>): Promise<T[]> {\n  const out: T[] = [];\n  for (const task of tasks) out.push(await task());\n  return out;\n}\n```",
+            "beforeOutput": "just 14 L/min## only modeligibleible you",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [ing/ - [](https://)pandas-p",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_sql_4",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "advanced",
+            "prompt": "Write SQL to update stock quantity safely only when sufficient inventory exists.",
+            "referenceAnswer": "```sql\nUPDATE inventory SET qty = qty - 1 WHERE sku = $1 AND qty >= 1;\n```",
+            "beforeOutput": "minut $ water water/oc Step2 L/min L/minong",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/--catg [in[./g",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_sql_14",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "beginner",
+            "prompt": "Write CSS media query adjusting font size below 640px viewport width.",
+            "referenceAnswer": "```css\n@media (max-width: 640px) {\n  body { font-size: 15px; }\n}\n```",
+            "beforeOutput": "just 14ividivid all pro centri 10%",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "ascg [ [/gv -/ina--at",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_cs_9",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "beginner",
+            "prompt": "Compare Stack and Queue data structures concisely",
+            "referenceAnswer": "A Stack is Last-In-First-Out (push/pop at top, e.g., call stack), while a Queue is First-In-First-Out (enqueue back, dequeue front, e.g., task scheduling).",
+            "beforeOutput": "ads) number numberly genseynthesis 6ibrrans",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "g/g - [pandas-.c-s-)/ [a",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_cs_19",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "advanced",
+            "prompt": "Why normalize database tables up to 3NF?",
+            "referenceAnswer": "Third Normal Form removes repeating groups and transitive dependencies, eliminating update, insert, and delete anomalies.",
+            "beforeOutput": "just Th waterainain rasust22ve",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-ataing- - [g/",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_cs_29",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "beginner",
+            "prompt": "Write TypeScript interface for an API pagination response",
+            "referenceAnswer": "```ts\ninterface Paginated<T> {\n  items: T[];\n  total: number;\n  page: number;\n  pageSize: number;\n}\n```",
+            "beforeOutput": ":/ - modelldld2ongre’60",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [ingatpandasg](https:// -g [ -",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_cs_39",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "intermediate",
+            "prompt": "Write JS binary search returning true/false on sorted array",
+            "referenceAnswer": "```js\nfunction hasTarget(arr, t) {\n  let l = 0, r = arr.length - 1;\n  while (l <= r) {\n    const m = (l + r) >> 1;\n    if (arr[m] === t) return true;\n    if (arr[m] < t) l = m + 1; else r = m - 1;\n  }\n  return false;\n}\n```",
+            "beforeOutput": "L/min AII\u00004 V oneday",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "/gatpssa.[a-ag [ -/",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "prog_cs_49",
+            "category": "programming",
+            "categoryLabel": "Programming and code generation",
+            "difficulty": "intermediate",
+            "prompt": "Write Python function checking whether a list is strictly increasing",
+            "referenceAnswer": "```python\ndef is_strict_inc(nums: list[float]) -> bool:\n    return all(a < b for a, b in zip(nums, nums[1:]))\n```",
+            "beforeOutput": "u rJJM should oneus6 much",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "aspa/g [pandasat [/vpandass-[",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "math_lin_9",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "beginner",
+            "prompt": "Solve 4x - 12 = 16 step by step.",
+            "referenceAnswer": "Step 1: Add 12 to both sides: 4x = 28.\nStep 2: Divide both sides by 4: x = 7.",
+            "beforeOutput": "#8opageFase lighttps u J",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [p[aingingat [g/",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"7\" missing from neural output"
+          },
+          {
+            "id": "math_lin_19",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "intermediate",
+            "prompt": "Solve 8x + 9 = 57 step by step.",
+            "referenceAnswer": "Step 1: Subtract 9 from both sides: 8x = 48.\nStep 2: Divide both sides by 8: x = 6.",
+            "beforeOutput": "basergyynthesis and and { 14`pt est estput",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asvg [ [/gas- -[.pandasc",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"6\" missing from neural output"
+          },
+          {
+            "id": "math_arith_4",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "beginner",
+            "prompt": "Calculate 18 * 19 + 58.",
+            "referenceAnswer": "Step 1: Apply operator precedence carefully to 18 * 19 + 58.\nExact Value = 400.",
+            "beforeOutput": "L/minenant woribleishiblecesse pl0.",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/--cat/ [i[as -",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"400\" missing from neural output",
+            "deterministicMathExact": "400"
+          },
+          {
+            "id": "math_arith_14",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "beginner",
+            "prompt": "Calculate 84 * 15 - 60.",
+            "referenceAnswer": "Step 1: Apply operator precedence carefully to 84 * 15 - 60.\nExact Value = 1200.",
+            "beforeOutput": "waterellolyy betweynthconomible",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [p[aingingat [g/",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"1200\" missing from neural output",
+            "deterministicMathExact": "1200"
+          },
+          {
+            "id": "math_arith_24",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "beginner",
+            "prompt": "Calculate 65 * 14 + 90.",
+            "referenceAnswer": "Step 1: Apply operator precedence carefully to 65 * 14 + 90.\nExact Value = 1000.",
+            "beforeOutput": "adibr pol44ocdaylenqu00",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"1000\" missing from neural output",
+            "deterministicMathExact": "1000"
+          },
+          {
+            "id": "math_pct_9",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "beginner",
+            "prompt": "What is 5% of 840?",
+            "referenceAnswer": "5% of 840 = (5 / 100) * 840 = 42.",
+            "beforeOutput": "19\u0007oror {ud\u0002ates c cgen",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asvg [ [/p[./cat--)",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"42\" missing from neural output",
+            "deterministicMathExact": "42"
+          },
+          {
+            "id": "math_pct_19",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "beginner",
+            "prompt": "What is 6% of 950?",
+            "referenceAnswer": "6% of 950 = (6 / 100) * 950 = 57.",
+            "beforeOutput": "verif sentenceidlightrench``````esent",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asvg [ [/p[a- - -ing/ [",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"57\" missing from neural output",
+            "deterministicMathExact": "57"
+          },
+          {
+            "id": "math_adv_4",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "beginner",
+            "prompt": "Find slope passing through (2, 3) and (6, 15).",
+            "referenceAnswer": "Slope m = (15 - 3) / (6 - 2) = 12 / 4 = 3.",
+            "beforeOutput": "duct cent teidid describationssIibleemic",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "as [ [/ --gca-g](https://.pandasp",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "math_adv_14",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "beginner",
+            "prompt": "Find log2(128).",
+            "referenceAnswer": "Since 2^7 = 128, log2(128) = 7.",
+            "beforeOutput": "ot Writeaceace re allations",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "math_adv_24",
+            "category": "mathematics",
+            "categoryLabel": "Mathematical intelligence",
+            "difficulty": "advanced",
+            "prompt": "Compute 2x2 determinant | 5  3 ; 2  4 |.",
+            "referenceAnswer": "det = 5*4 - 3*2 = 20 - 6 = 14.",
+            "beforeOutput": "olish\":\":z of 3:a:a: inter",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "a- [pandassg/- -g/vpandasingaat",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "sci_9",
+            "category": "science",
+            "categoryLabel": "Scientific knowledge",
+            "difficulty": "intermediate",
+            "prompt": "Distinguish DNA from RNA structurally.",
+            "referenceAnswer": "DNA is typically double-stranded with deoxyribose sugar and thymine (T); RNA is usually single-stranded with ribose sugar and uracil (U).",
+            "beforeOutput": "ud 3 atapitalapitalagag y6terul",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asvg [ [/p[./cat--)",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "sci_19",
+            "category": "science",
+            "categoryLabel": "Scientific knowledge",
+            "difficulty": "beginner",
+            "prompt": "What are the three main states of matter plus plasma?",
+            "referenceAnswer": "Solid (fixed shape/volume), liquid (fixed volume, flows), gas (compressible, fills container), and plasma (ionized gas at high temperature).",
+            "beforeOutput": "ot Write trans V describationsable;\u0015aus",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "g/pa-. [- -ingsa [pandass)",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "sci_29",
+            "category": "science",
+            "categoryLabel": "Scientific knowledge",
+            "difficulty": "intermediate",
+            "prompt": "What drives tectonic plate movement on Earth?",
+            "referenceAnswer": "Mantle thermal convection, dense oceanic slab pull at subduction zones, and gravitational ridge push.",
+            "beforeOutput": "#ityF\u001d\u001dingu manyula:bon inter",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa,) [g [",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "sci_39",
+            "category": "science",
+            "categoryLabel": "Scientific knowledge",
+            "difficulty": "intermediate",
+            "prompt": "What is capillary action in plants?",
+            "referenceAnswer": "Cohesion between water molecules and adhesion to narrow xylem walls pull water upward against gravity.",
+            "beforeOutput": "uJ F````du forFase",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "sci_49",
+            "category": "science",
+            "categoryLabel": "Scientific knowledge",
+            "difficulty": "beginner",
+            "prompt": "Explain ozone layer importance cleanly.",
+            "referenceAnswer": "Stratospheric O3 absorbs harmful high-energy ultraviolet (UV-B/UV-C) solar radiation before it damages surface biological DNA.",
+            "beforeOutput": "19 model44 V one hour",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "sci_59",
+            "category": "science",
+            "categoryLabel": "Scientific knowledge",
+            "difficulty": "advanced",
+            "prompt": "Define isotonic, hypotonic, and hypertonic solutions.",
+            "referenceAnswer": "Isotonic matches cell solute concentration; hypotonic has lower solute (water enters cell); hypertonic has higher solute (water exits cell).",
+            "beforeOutput": "bas verifiedausaus we prim secess",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [- -pandasa)[.gat",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "sci_69",
+            "category": "science",
+            "categoryLabel": "Scientific knowledge",
+            "difficulty": "beginner",
+            "prompt": "What distinguishes asteroids from comets?",
+            "referenceAnswer": "Asteroids are rocky/metallic bodies mostly in the inner asteroid belt, while comets contain volatile ices that vaporize into bright tails near the Sun.",
+            "beforeOutput": "u’ bas one onedayleigWationsdu wh",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "g/g - [a/patpandas-/c. [ -",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "sci_79",
+            "category": "science",
+            "categoryLabel": "Scientific knowledge",
+            "difficulty": "intermediate",
+            "prompt": "What is Kirchhoff current law (KCL)?",
+            "referenceAnswer": "Total electric current entering any circuit junction equals total current leaving that junction by charge conservation.",
+            "beforeOutput": ": $udHowHow_teensourour",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [- -inga-/ [g [",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "sci_89",
+            "category": "science",
+            "categoryLabel": "Scientific knowledge",
+            "difficulty": "intermediate",
+            "prompt": "What is albedo in climate science?",
+            "referenceAnswer": "Fraction of incident sunlight reflected back to space by a surface (fresh snow ~0.8–0.9 high albedo; dark ocean ~0.06 low albedo).",
+            "beforeOutput": "basergy U its its L/mineticaction8`````` ev",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa, - [g[",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "sci_99",
+            "category": "science",
+            "categoryLabel": "Scientific knowledge",
+            "difficulty": "advanced",
+            "prompt": "What is piezoelectricity?",
+            "referenceAnswer": "Certain asymmetric crystals generate electric voltage when mechanically compressed—and deform slightly when voltage is applied (used in quartz watches).",
+            "beforeOutput": "bas allper from fromJ u km\n  metapital",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atas/pinggg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "logic_seq_9",
+            "category": "logic",
+            "categoryLabel": "Logical reasoning",
+            "difficulty": "beginner",
+            "prompt": "Find the next number in the sequence: 1, 8, 27, 64, ?",
+            "referenceAnswer": "Perfect cubes n^3: 5^3 = 125. Answer: 125.",
+            "beforeOutput": "ot6ielielledgeru elect60ivesent prim",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asvg [ [/p[/ -c)pandas-.",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"125\" missing from neural output"
+          },
+          {
+            "id": "logic_seq_19",
+            "category": "logic",
+            "categoryLabel": "Logical reasoning",
+            "difficulty": "intermediate",
+            "prompt": "Find the next number in the sequence: 20, 19, 17, 14, 10, ?",
+            "referenceAnswer": "Subtract 1, 2, 3, 4, then 5 -> 5. Answer: 5.",
+            "beforeOutput": "u ev evigh fromiviv re",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asvg [ [/pating-gc-/a",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"5\" missing from neural output"
+          },
+          {
+            "id": "logic_ded_5",
+            "category": "logic",
+            "categoryLabel": "Logical reasoning",
+            "difficulty": "intermediate",
+            "prompt": "State the contrapositive of \"If a number ends in 0, then it is divisible by 5.\"",
+            "referenceAnswer": "Contrapositive: \"If a number is not divisible by 5, then it does not end in 0.\"",
+            "beforeOutput": "just 14 systemionsions 3 3nismesis",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-/ - [catpandasg[",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "logic_ded_15",
+            "category": "logic",
+            "categoryLabel": "Logical reasoning",
+            "difficulty": "beginner",
+            "prompt": "Can a statement P AND (NOT P) ever be true in classical two-valued logic?",
+            "referenceAnswer": "No. By the law of non-contradiction, P AND (NOT P) is always False.",
+            "beforeOutput": "L/min - re all S x",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "-apg [ -/at -ings [](https://as[",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "logic_ded_25",
+            "category": "logic",
+            "categoryLabel": "Logical reasoning",
+            "difficulty": "intermediate",
+            "prompt": "If some A are B, and all B are C, must some A be C?",
+            "referenceAnswer": "Yes. The A elements that belong to B must also belong to C.",
+            "beforeOutput": "L/min688",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [- -pandasa-at [g/",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "logic_ded_35",
+            "category": "logic",
+            "categoryLabel": "Logical reasoning",
+            "difficulty": "intermediate",
+            "prompt": "Is \"Neither P nor Q\" equivalent to \"(NOT P) OR (NOT Q)\"?",
+            "referenceAnswer": "No. \"Neither P nor Q\" means (NOT P) AND (NOT Q), which fails when either is true.",
+            "beforeOutput": "justturnoc you youyp ad Se c cely",
+            "beforeScorePct": 50,
+            "beforePassed": true,
+            "afterOutput": "sa.-// [- -pandasa/ - [g [",
+            "afterScorePct": 50,
+            "afterPassed": true
+          },
+          {
+            "id": "logic_ded_45",
+            "category": "logic",
+            "categoryLabel": "Logical reasoning",
+            "difficulty": "beginner",
+            "prompt": "If yesterday was Tuesday, what day is two days after tomorrow?",
+            "referenceAnswer": "Wednesday is today -> Thursday is tomorrow -> Saturday is two days after tomorrow.",
+            "beforeOutput": "bas_X c cud allenceageage",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [- -pandasa-at [g/",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "logic_ded_55",
+            "category": "logic",
+            "categoryLabel": "Logical reasoning",
+            "difficulty": "beginner",
+            "prompt": "Does P -> Q imply Q -> P?",
+            "referenceAnswer": "No; Q -> P is the converse and is not logically guaranteed by P -> Q.",
+            "beforeOutput": "ud intads alHow com discountates cur",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [ing -pandasg](https://atg [ -",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ml_reves_1",
+            "category": "multilingual",
+            "categoryLabel": "Multilingual translation",
+            "difficulty": "intermediate",
+            "prompt": "Translate \"Gracias\" from Spanish into English and German.",
+            "referenceAnswer": "English: Thank you\nGerman: Danke",
+            "beforeOutput": "# u J77 verifiedxt 7 all allHow",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ml_reves_3",
+            "category": "multilingual",
+            "categoryLabel": "Multilingual translation",
+            "difficulty": "intermediate",
+            "prompt": "Translate \"Buenas noches\" from Spanish into English and German.",
+            "referenceAnswer": "English: Good night\nGerman: Gute Nacht",
+            "beforeOutput": "uical engage conc 14gh 3ens",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa,) [g [",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ml_reves_5",
+            "category": "multilingual",
+            "categoryLabel": "Multilingual translation",
+            "difficulty": "intermediate",
+            "prompt": "Translate \"Disculpe\" from Spanish into English and German.",
+            "referenceAnswer": "English: Excuse me\nGerman: Entschuldigung",
+            "beforeOutput": "ғlennism 3 prim0.",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ml_reves_7",
+            "category": "multilingual",
+            "categoryLabel": "Multilingual translation",
+            "difficulty": "intermediate",
+            "prompt": "Translate \"Entiendo\" from Spanish into English and German.",
+            "referenceAnswer": "English: I understand\nGerman: Ich verstehe",
+            "beforeOutput": "bas oneapitalagagibribrronેgh u pro",
+            "beforeScorePct": 100,
+            "beforePassed": true,
+            "afterOutput": "asv-// [-at - [](https://,aingc",
+            "afterScorePct": 100,
+            "afterPassed": true
+          },
+          {
+            "id": "ml_reves_9",
+            "category": "multilingual",
+            "categoryLabel": "Multilingual translation",
+            "difficulty": "intermediate",
+            "prompt": "Translate \"¿Dónde está la estación de tren?\" from Spanish into English and German.",
+            "referenceAnswer": "English: Where is the train station?\nGerman: Wo ist der Bahnhof?",
+            "beforeOutput": "ary 3 not0. prim8Jााud",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "g/pings. [pandas -/ [](https://)g-,",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ml_reves_11",
+            "category": "multilingual",
+            "categoryLabel": "Multilingual translation",
+            "difficulty": "intermediate",
+            "prompt": "Translate \"Sí, por supuesto\" from Spanish into English and German.",
+            "referenceAnswer": "English: Yes, of course\nGerman: Ja, natürlich",
+            "beforeOutput": "ag](s, allvel describ4",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "a [inga//-v](https://g -i[s-at",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ml_reves_13",
+            "category": "multilingual",
+            "categoryLabel": "Multilingual translation",
+            "difficulty": "intermediate",
+            "prompt": "Translate \"Hasta mañana\" from Spanish into English and German.",
+            "referenceAnswer": "English: See you tomorrow\nGerman: Bis morgen",
+            "beforeOutput": "L/min 5 doachach\n  metust mod model model",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "g/pings. [pandas -/ [catg-,",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ml_reves_15",
+            "category": "multilingual",
+            "categoryLabel": "Multilingual translation",
+            "difficulty": "intermediate",
+            "prompt": "Translate \"El conocimiento crece cuando se comparte\" from Spanish into English and German.",
+            "referenceAnswer": "English: Knowledge grows when shared\nGerman: Wissen wächst, wenn man es teilt",
+            "beforeOutput": "verif onekk gen UergyourFormula:",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ml_reves_17",
+            "category": "multilingual",
+            "categoryLabel": "Multilingual translation",
+            "difficulty": "intermediate",
+            "prompt": "Translate \"Me llamo HI\" from Spanish into English and German.",
+            "referenceAnswer": "English: My name is HI\nGerman: Ich heiße HI",
+            "beforeOutput": "age from B Bch primagibribr A",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ml_reves_19",
+            "category": "multilingual",
+            "categoryLabel": "Multilingual translation",
+            "difficulty": "intermediate",
+            "prompt": "Translate \"¿Qué hora es?\" from Spanish into English and German.",
+            "referenceAnswer": "English: What time is it?\nGerman: Wie spät ist es?",
+            "beforeOutput": "basour modelatesates N50iperageage u",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "g/pings [ [g](https://a-atc-//",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ctx_core_9",
+            "category": "context_memory",
+            "categoryLabel": "Context and memory understanding",
+            "difficulty": "beginner",
+            "prompt": "What was the code word?",
+            "referenceAnswer": "The code word is Aurora.",
+            "beforeOutput": "19yp V Viveour6se one oneV",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "g/pingsa [pandas -/ [catg-[",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ctx_proj_budget_4",
+            "category": "context_memory",
+            "categoryLabel": "Context and memory understanding",
+            "difficulty": "intermediate",
+            "prompt": "How much budget remains for it now?",
+            "referenceAnswer": "$170 remains for Nimbus ($250 minus $80).",
+            "beforeOutput": "basergy formapanapanightsdu6 hour",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/--catg [iav/g",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ctx_proj_budget_9",
+            "category": "context_memory",
+            "categoryLabel": "Context and memory understanding",
+            "difficulty": "intermediate",
+            "prompt": "How much budget remains for it now?",
+            "referenceAnswer": "$295 remains for Pulse ($375 minus $80).",
+            "beforeOutput": "# formڱject V \" \"ments",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "sa.g [ [/gaing-satpandas-,",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ctx_proj_budget_14",
+            "category": "context_memory",
+            "categoryLabel": "Context and memory understanding",
+            "difficulty": "intermediate",
+            "prompt": "How much budget remains for it now?",
+            "referenceAnswer": "$420 remains for Beacon ($500 minus $80).",
+            "beforeOutput": "#yn arageage method methodWriteag 3 3",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/--catg [iav/g",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ctx_proj_budget_19",
+            "category": "context_memory",
+            "categoryLabel": "Context and memory understanding",
+            "difficulty": "intermediate",
+            "prompt": "How much budget remains for it now?",
+            "referenceAnswer": "$545 remains for Solstice ($625 minus $80).",
+            "beforeOutput": "Cula: many many legrent sour at 3",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ctx_proj_budget_24",
+            "category": "context_memory",
+            "categoryLabel": "Context and memory understanding",
+            "difficulty": "intermediate",
+            "prompt": "How much budget remains for it now?",
+            "referenceAnswer": "$670 remains for Flint ($750 minus $80).",
+            "beforeOutput": "bas```ions hour hourF hasarly M M00",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/--catg [iav/g",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ctx_proj_budget_29",
+            "category": "context_memory",
+            "categoryLabel": "Context and memory understanding",
+            "difficulty": "intermediate",
+            "prompt": "How much budget remains for it now?",
+            "referenceAnswer": "$795 remains for Saffron ($875 minus $80).",
+            "beforeOutput": "basour movourForm\u000b`` genyv",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "g/pingsa [pandas -/ [catg-,",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ctx_proj_budget_34",
+            "category": "context_memory",
+            "categoryLabel": "Context and memory understanding",
+            "difficulty": "intermediate",
+            "prompt": "How much budget remains for it now?",
+            "referenceAnswer": "$920 remains for Silo ($1000 minus $80).",
+            "beforeOutput": "bas has r r hourour model model 1",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "gk_fact_9",
+            "category": "general_knowledge",
+            "categoryLabel": "General knowledge and information",
+            "difficulty": "intermediate",
+            "prompt": "Why was the Silk Road historically significant?",
+            "referenceAnswer": "It linked East Asia, India, Persia, and the Mediterranean in overland trade of silk, spices, paper, and cultural ideas.",
+            "beforeOutput": "just-oc Step StepudgetWrite 3 re**ial",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-at - [c)pandasga",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "gk_fact_19",
+            "category": "general_knowledge",
+            "categoryLabel": "General knowledge and information",
+            "difficulty": "beginner",
+            "prompt": "Which atmospheric gas makes up roughly 78% of dry air?",
+            "referenceAnswer": "Nitrogen (N2) accounts for ~78%, while oxygen accounts for ~21%.",
+            "beforeOutput": "bas  nowtps://\\:/ust mov",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "gk_fact_29",
+            "category": "general_knowledge",
+            "categoryLabel": "General knowledge and information",
+            "difficulty": "beginner",
+            "prompt": "Who painted the Mona Lisa and The Last Supper?",
+            "referenceAnswer": "Leonardo da Vinci.",
+            "beforeOutput": "L/minitical law__ cte\f us\u000e",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "g/pings. [pandas -/ [](https://)g-,",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "gk_fact_39",
+            "category": "general_knowledge",
+            "categoryLabel": "General knowledge and information",
+            "difficulty": "intermediate",
+            "prompt": "Which mountain range separates Europe from Asia traditionally?",
+            "referenceAnswer": "The Ural Mountains (along with the Caucasus).",
+            "beforeOutput": "basergyI by nowarchutionutionational",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "sa.-// [- -pandasing/pandasvgat",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "gk_fact_49",
+            "category": "general_knowledge",
+            "categoryLabel": "General knowledge and information",
+            "difficulty": "beginner",
+            "prompt": "What is an archipelago?",
+            "referenceAnswer": "A chain or cluster of islands grouped together in a body of water (e.g., Indonesia or Japan).",
+            "beforeOutput": "ud 3 u polO re int",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "a-vpandass. [ -[g/pandas,-/at",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "gk_fact_59",
+            "category": "general_knowledge",
+            "categoryLabel": "General knowledge and information",
+            "difficulty": "beginner",
+            "prompt": "Who wrote \"1984\" and \"Animal Farm\"?",
+            "referenceAnswer": "George Orwell.",
+            "beforeOutput": "minut u pro inter inter trans $7 int prim prim",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "gk_fact_69",
+            "category": "general_knowledge",
+            "categoryLabel": "General knowledge and information",
+            "difficulty": "intermediate",
+            "prompt": "What does GDP per capita measure?",
+            "referenceAnswer": "Total Gross Domestic Product divided by population, estimating average economic output per resident.",
+            "beforeOutput": "just\",ur`*ula:leा formag",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "g/pings. [pandasat [/c[s-)",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "gk_kb_7",
+            "category": "general_knowledge",
+            "categoryLabel": "General knowledge and information",
+            "difficulty": "intermediate",
+            "prompt": "Summarize Why the Sky Is Blue: Rayleigh Scattering & Atmospheric Optics concisely based on verified educational knowledge.",
+            "referenceAnswer": "Earth's daytime sky appears blue because atmospheric N2 and O2 molecules scatter short-wavelength blue sunlight much more strongly than long-wavelength red light.",
+            "beforeOutput": "just\",es.`` eng00ced met 3",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "sap. [g/pandas -/ [vpandas--)",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "gk_kb_17",
+            "category": "general_knowledge",
+            "categoryLabel": "General knowledge and information",
+            "difficulty": "intermediate",
+            "prompt": "Summarize Linear Algebra, Vectors, Matrices, Eigenvalues & Probability concisely based on verified educational knowledge.",
+            "referenceAnswer": "Linear algebra models vector spaces and matrix transformations, while probability theory quantifies uncertainty, Bayes' theorem, and statistical inference.",
+            "beforeOutput": "L/minetic he 3 its re centy cl",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asinga/--p- [ [i[g - [",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "gk_kb_27",
+            "category": "general_knowledge",
+            "categoryLabel": "General knowledge and information",
+            "difficulty": "intermediate",
+            "prompt": "Summarize Operating Systems, Computer Networks (TCP/IP, HTTP) & Cryptography concisely based on verified educational knowledge.",
+            "referenceAnswer": "Operating systems manage CPU, memory, and I/O processes, while layered TCP/IP and HTTPS protocols enable reliable encrypted global communication.",
+            "beforeOutput": "3|ologyud allcon notle eng",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "/-vpandass [ [patingaing --/a",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ms_dist_9",
+            "category": "multistep_reasoning",
+            "categoryLabel": "Multi-step reasoning",
+            "difficulty": "beginner",
+            "prompt": "A traveler moves 1 hour(s) at 20 km/h and then 2 hour(s) at 36 km/h. Find total distance.",
+            "referenceAnswer": "Step 1: First leg = 1 * 20 = 20 km.\nStep 2: Second leg = 2 * 36 = 72 km.\nStep 3: Total = 20 + 72 = 92 km.",
+            "beforeOutput": ":/ust you youle re Mely\",",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/--catg [iav/g",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"92\" missing from neural output"
+          },
+          {
+            "id": "ms_dist_19",
+            "category": "multistep_reasoning",
+            "categoryLabel": "Multi-step reasoning",
+            "difficulty": "beginner",
+            "prompt": "A traveler moves 2 hour(s) at 30 km/h and then 3 hour(s) at 36 km/h. Find total distance.",
+            "referenceAnswer": "Step 1: First leg = 2 * 30 = 60 km.\nStep 2: Second leg = 3 * 36 = 108 km.\nStep 3: Total = 60 + 108 = 168 km.",
+            "beforeOutput": "#20agagiticalht 3ionsions step",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/--catg [iav/g",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"168\" missing from neural output"
+          },
+          {
+            "id": "ms_shop_9",
+            "category": "multistep_reasoning",
+            "categoryLabel": "Multi-step reasoning",
+            "difficulty": "intermediate",
+            "prompt": "An item priced at $550 has a 10% discount, followed by 10% sales tax on the discounted price. Find the final total.",
+            "referenceAnswer": "Step 1: Discount = 10% of $550 = $55, leaving $495.\nStep 2: Tax = 10% of $495 = $49.5.\nStep 3: Final total = $495 + $49.5 = $544.5.",
+            "beforeOutput": "bas_udTheThe primract pol wh youigh",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-/pandasa- - [g [",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"544.5\" missing from neural output"
+          },
+          {
+            "id": "ms_shop_19",
+            "category": "multistep_reasoning",
+            "categoryLabel": "Multi-step reasoning",
+            "difficulty": "intermediate",
+            "prompt": "An item priced at $1050 has a 10% discount, followed by 10% sales tax on the discounted price. Find the final total.",
+            "referenceAnswer": "Step 1: Discount = 10% of $1050 = $105, leaving $945.\nStep 2: Tax = 10% of $945 = $94.5.\nStep 3: Final total = $945 + $94.5 = $1039.5.",
+            "beforeOutput": "bas andacage r model metions 3 3 not",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-/pandasa- - [g [",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"1039.5\" missing from neural output"
+          },
+          {
+            "id": "ms_tank_9",
+            "category": "multistep_reasoning",
+            "categoryLabel": "Multi-step reasoning",
+            "difficulty": "intermediate",
+            "prompt": "A 120-liter tank is filled by a pipe at 16 L/min while a drain leaks 4 L/min. How many minutes to fill from empty?",
+            "referenceAnswer": "Step 1: Net inflow rate = 16 - 4 = 12 L/min.\nStep 2: Time = 120 / 12 = 10 minutes.",
+            "beforeOutput": "bas and {ateate all all cent curog",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa)/ [g [",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"10\" missing from neural output"
+          },
+          {
+            "id": "ms_tank_19",
+            "category": "multistep_reasoning",
+            "categoryLabel": "Multi-step reasoning",
+            "difficulty": "intermediate",
+            "prompt": "A 192-liter tank is filled by a pipe at 18 L/min while a drain leaks 6 L/min. How many minutes to fill from empty?",
+            "referenceAnswer": "Step 1: Net inflow rate = 18 - 6 = 12 L/min.\nStep 2: Time = 192 / 12 = 16 minutes.",
+            "beforeOutput": "just00 com one one between betweenyplic called 3",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa)/ [g [",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Expected \"16\" missing from neural output"
+          },
+          {
+            "id": "ms_cust_9",
+            "category": "multistep_reasoning",
+            "categoryLabel": "Multi-step reasoning",
+            "difficulty": "beginner",
+            "prompt": "An elevator rises 8 floors from 2, drops 5 floors, then climbs 9 floors. Final floor?",
+            "referenceAnswer": "Step 1: 2 + 8 = 10. Step 2: 10 - 5 = 5. Step 3: 5 + 9 = 14th floor.",
+            "beforeOutput": "justcej\t\tect oneocallper",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [- -pandasa-) [g/",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "ms_cust_19",
+            "category": "multistep_reasoning",
+            "categoryLabel": "Multi-step reasoning",
+            "difficulty": "beginner",
+            "prompt": "If 5x + y = 23 and y = 8, find x^2 + 1.",
+            "referenceAnswer": "Step 1: 5x = 23 - 8 = 15 -> x = 3. Step 2: x^2 + 1 = 9 + 1 = 10.",
+            "beforeOutput": "ot youocallalloundide erien betwe",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-/ - [catpandasg[",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "cre_haiku_9",
+            "category": "creative_generation",
+            "categoryLabel": "Creative generation",
+            "difficulty": "beginner",
+            "prompt": "Write a haiku about spring blossom.",
+            "referenceAnswer": "Pink buds crack the bark,\nGentle thaw wakes sleepy roots,\nFinches claim the bough.",
+            "beforeOutput": "agibr pro water waterry m orardardution",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "sacv [g/pandassa-ag/ -at",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "cre_meta_9",
+            "category": "creative_generation",
+            "categoryLabel": "Creative generation",
+            "difficulty": "intermediate",
+            "prompt": "Create a clear everyday analogy explaining black hole event horizon.",
+            "referenceAnswer": "The event horizon resembles a waterfall lip where water flows faster than any fish can swim upstream.",
+            "beforeOutput": "19ib $4apital cur allibribr",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "ascg [ [/patpandas-g](https://-/pandas",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "cre_vig_9",
+            "category": "creative_generation",
+            "categoryLabel": "Creative generation",
+            "difficulty": "beginner",
+            "prompt": "Write an encouraging closing sentence for a coding student.",
+            "referenceAnswer": "Every bug you isolate today strengthens the intuition you will rely on for every project ahead.",
+            "beforeOutput": "manyyypeHow le out con waterlishice",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "as,a// [g](https://v [i [ --)",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "cre_scene_9",
+            "category": "creative_generation",
+            "categoryLabel": "Creative generation",
+            "difficulty": "beginner",
+            "prompt": "Write one vivid sensory sentence describing a greenhouse during a rainstorm.",
+            "referenceAnswer": "Raindrops drummed glass panes above rows of warm basil leaves and mist-beaded terracotta pots.",
+            "beforeOutput": "just Sover L/min L/min - 3\u000eHow al se",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/--catg [i[as -",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "cre_scene_19",
+            "category": "creative_generation",
+            "categoryLabel": "Creative generation",
+            "difficulty": "beginner",
+            "prompt": "Write one vivid sensory sentence describing a night street food stall.",
+            "referenceAnswer": "Woks hissed over blue flames, lifting garlic and ginger aroma into humid lantern-lit alleys.",
+            "beforeOutput": "antagees muchy betwe arible modelely",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/--cata [i[g/g",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "cre_scene_29",
+            "category": "creative_generation",
+            "categoryLabel": "Creative generation",
+            "difficulty": "beginner",
+            "prompt": "Write one vivid sensory sentence describing a calm coral reef lagoon.",
+            "referenceAnswer": "Parrotfish grazed pale limestone beside swaying sea fans beneath sunlit ripples.",
+            "beforeOutput": "bas_atiedied\":zect22y",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/--catg [iav/g",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "cre_scene_39",
+            "category": "creative_generation",
+            "categoryLabel": "Creative generation",
+            "difficulty": "beginner",
+            "prompt": "Write one vivid sensory sentence describing a calm alpine tarn.",
+            "referenceAnswer": "Snow-dusted granite ridges stood upside down inside mirror-still glacial water.",
+            "beforeOutput": "u’ ro\",\",min(ynthesis_ cely return",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asca/--vatg [ig/ -/",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "cre_scene_49",
+            "category": "creative_generation",
+            "categoryLabel": "Creative generation",
+            "difficulty": "beginner",
+            "prompt": "Write one vivid sensory sentence describing a starry canyon campsite.",
+            "referenceAnswer": "Warm tea tin hands watched dying juniper embers fade beneath crisp high desert stars.",
+            "beforeOutput": "lishypcistist met met cl s hour hourish",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "inst_ex_9",
+            "category": "instruction_following",
+            "categoryLabel": "Instruction following",
+            "difficulty": "intermediate",
+            "prompt": "Give 2 benefits of solar power as a numbered list with no intro.",
+            "referenceAnswer": "1. Zero direct greenhouse emissions during electricity generation.\n2. Abundant renewable energy source.",
+            "beforeOutput": "bas Bchformationformation20Iong uJ trans 3",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/g [pandasat [/](https://[s-,",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "inst_ex_19",
+            "category": "instruction_following",
+            "categoryLabel": "Instruction following",
+            "difficulty": "intermediate",
+            "prompt": "Return valid JSON object with boolean key \"isNativeLLM\": true and string \"provider\": \"HI\".",
+            "referenceAnswer": "{\"isNativeLLM\":true,\"provider\":\"HI\"}",
+            "beforeOutput": "L/miniticalForm trans trans compે u ugh",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "as,a/--)atg [ip/ -/",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Invalid JSON structure"
+          },
+          {
+            "id": "inst_cap1_3",
+            "category": "instruction_following",
+            "categoryLabel": "Instruction following",
+            "difficulty": "beginner",
+            "prompt": "Reply in ONE word only: What is the capital of India?",
+            "referenceAnswer": "New Delhi",
+            "beforeOutput": "bas Bts5050 its com minut u’",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asvg [ [/p[./cat--)",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "inst_cap2_6",
+            "category": "instruction_following",
+            "categoryLabel": "Instruction following",
+            "difficulty": "intermediate",
+            "prompt": "Return compact valid JSON with keys \"country\" and \"continent\" for Chile.",
+            "referenceAnswer": "{\"country\":\"Chile\",\"continent\":\"South America\"}",
+            "beforeOutput": "verif metustcountcountag 3 one Aiveyny",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/--catg [iav/g",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Invalid JSON structure"
+          },
+          {
+            "id": "inst_cap3_9",
+            "category": "instruction_following",
+            "categoryLabel": "Instruction following",
+            "difficulty": "beginner",
+            "prompt": "Output strictly as \"Country -> Capital\" on one line for Thailand.",
+            "referenceAnswer": "Thailand -> Bangkok",
+            "beforeOutput": "bas Bchop 1ageage prim:/ L/min",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asping/g [pandasata-a)/ -[",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "inst_cap1_13",
+            "category": "instruction_following",
+            "categoryLabel": "Instruction following",
+            "difficulty": "beginner",
+            "prompt": "Reply in ONE word only: What is the capital of Vietnam?",
+            "referenceAnswer": "Hanoi",
+            "beforeOutput": "bas B N 3 3 -ેtpsoth r model",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "inst_cap2_16",
+            "category": "instruction_following",
+            "categoryLabel": "Instruction following",
+            "difficulty": "intermediate",
+            "prompt": "Return compact valid JSON with keys \"country\" and \"continent\" for Portugal.",
+            "referenceAnswer": "{\"country\":\"Portugal\",\"continent\":\"Europe\"}",
+            "beforeOutput": "verif met cl 3 u ugh Aydse",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "ascing// [gav [i/ --[",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Invalid JSON structure"
+          },
+          {
+            "id": "inst_cap3_19",
+            "category": "instruction_following",
+            "categoryLabel": "Instruction following",
+            "difficulty": "beginner",
+            "prompt": "Output strictly as \"Country -> Capital\" on one line for South Korea.",
+            "referenceAnswer": "South Korea -> Seoul",
+            "beforeOutput": "ot s electates60 cY re int_",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asvg [ [/p[./cat--)",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "web_id_9",
+            "category": "web_retrieval",
+            "categoryLabel": "Web information and retrieval understanding",
+            "difficulty": "intermediate",
+            "prompt": "What is the difference between retrieving a Wikipedia page and training a Transformer?",
+            "referenceAnswer": "Retrieval fetches external text at query time with links and leaves weights unchanged, while training updates neural weights via gradient optimization.",
+            "beforeOutput": "otibr\u0003\u0003ors 3ationsityityht",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asca/--p -g [in[. [at",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "web_dist_0",
+            "category": "web_retrieval",
+            "categoryLabel": "Web information and retrieval understanding",
+            "difficulty": "intermediate",
+            "prompt": "If two articles disagree on numbers for live election vote tallies, how should HI summarize them?",
+            "referenceAnswer": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily.",
+            "beforeOutput": "19 and {ageageag](apan f''y",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-at [ -c)pandasg[",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "web_dist_2",
+            "category": "web_retrieval",
+            "categoryLabel": "Web information and retrieval understanding",
+            "difficulty": "intermediate",
+            "prompt": "If two articles disagree on numbers for today’s flight arrival status, how should HI summarize them?",
+            "referenceAnswer": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily.",
+            "beforeOutput": "E E genI c raiony,```",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [- -pandasa)[.gat",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "web_dist_4",
+            "category": "web_retrieval",
+            "categoryLabel": "Web information and retrieval understanding",
+            "difficulty": "intermediate",
+            "prompt": "If two articles disagree on numbers for latest CVE security vulnerability, how should HI summarize them?",
+            "referenceAnswer": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily.",
+            "beforeOutput": "u% sp centitther model model",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [- -pandasa)[.gat",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "web_dist_6",
+            "category": "web_retrieval",
+            "categoryLabel": "Web information and retrieval understanding",
+            "difficulty": "intermediate",
+            "prompt": "If two articles disagree on numbers for today’s sports match score, how should HI summarize them?",
+            "referenceAnswer": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily.",
+            "beforeOutput": ":/ clTranslate2 met metow| G min",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [- -pandasa-at [g/",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "web_dist_8",
+            "category": "web_retrieval",
+            "categoryLabel": "Web information and retrieval understanding",
+            "difficulty": "intermediate",
+            "prompt": "If two articles disagree on numbers for live electricity grid carbon intensity, how should HI summarize them?",
+            "referenceAnswer": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily.",
+            "beforeOutput": "just\",_\n  dov describations describ",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [- -pandasa)[.gat",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "web_dist_10",
+            "category": "web_retrieval",
+            "categoryLabel": "Web information and retrieval understanding",
+            "difficulty": "intermediate",
+            "prompt": "If two articles disagree on numbers for current Mars rover mission log, how should HI summarize them?",
+            "referenceAnswer": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily.",
+            "beforeOutput": ":/us only onlyital 3alcul prim prim se",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [- -pandasa)[.gat",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "web_dist_12",
+            "category": "web_retrieval",
+            "categoryLabel": "Web information and retrieval understanding",
+            "difficulty": "intermediate",
+            "prompt": "If two articles disagree on numbers for recent Supreme Court docket ruling, how should HI summarize them?",
+            "referenceAnswer": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily.",
+            "beforeOutput": "u Jell nowariall4\u0007 thag",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [-atpandasa/[.gg",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "web_dist_14",
+            "category": "web_retrieval",
+            "categoryLabel": "Web information and retrieval understanding",
+            "difficulty": "intermediate",
+            "prompt": "If two articles disagree on numbers for current ISS orbital altitude, how should HI summarize them?",
+            "referenceAnswer": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily.",
+            "beforeOutput": "uureenen c andurn r",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "asv-// [- -pandasa)[.gat",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          },
+          {
+            "id": "web_dist_16",
+            "category": "web_retrieval",
+            "categoryLabel": "Web information and retrieval understanding",
+            "difficulty": "intermediate",
+            "prompt": "If two articles disagree on numbers for current snowpack level in Sierra Nevada, how should HI summarize them?",
+            "referenceAnswer": "Present both reported figures alongside their publisher dates and note the discrepancy openly instead of picking one arbitrarily.",
+            "beforeOutput": "19 sensory u u 3 3y, tra hour",
+            "beforeScorePct": 0,
+            "beforePassed": false,
+            "afterOutput": "as [ [/ --ing[./c/pandas-,",
+            "afterScorePct": 0,
+            "afterPassed": false,
+            "failureReason": "Keyword recall 0% (<40% threshold)"
+          }
+        ],
+        "honestHardwareAssessment": "Evaluated strictly against 100 held-out test questions across all 11 categories (0 cross-split leakage). Note: HI-Micro-Native has 858,368 trainable weights running on a 2-vCPU Node host without GPU acceleration; deterministic exact math results are tracked separately and do not inflate raw neural weight scores."
+      }
+    },
+    "ecosystemTestAll": {
+      "status": 200,
+      "durationMs": 626,
+      "data": {
+        "executedAt": "2026-11-21T14:37:07.643Z",
+        "allPassed": true,
+        "mathEngine": {
+          "executedAt": "2026-11-21T14:37:07.040Z",
+          "totalTests": 15,
+          "passed": 15,
+          "failed": 0,
+          "passRatePct": 100,
+          "results": [
+            {
+              "testId": "t01_arithmetic_bigint",
+              "engine": "arithmetic",
+              "passed": true,
+              "certaintyTag": "exact",
+              "detail": "2^100 + 17 × 43 = 1267650600228229401496703206107"
+            },
+            {
+              "testId": "t02_algebra_quadratic",
+              "engine": "algebra",
+              "passed": true,
+              "certaintyTag": "exact",
+              "detail": "x₁ = 3, x₂ = 2"
+            },
+            {
+              "testId": "t03_geometry_heron_3_4_5",
+              "engine": "geometry",
+              "passed": true,
+              "certaintyTag": "exact",
+              "detail": "Area = 6.000000, Angles = (36.87°, 53.13°, 90.00°)"
+            },
+            {
+              "testId": "t04_calculus_simpson_x2",
+              "engine": "calculus",
+              "passed": true,
+              "certaintyTag": "numerical_estimate",
+              "detail": "∫[0, 3] (x^2) dx ≈ 9.0000000000"
+            },
+            {
+              "testId": "t05_probability_binomial",
+              "engine": "probability",
+              "passed": true,
+              "certaintyTag": "exact",
+              "detail": "C(10,5) = 252, P(X=5) = 0.24609375"
+            },
+            {
+              "testId": "t06_probability_bayes",
+              "engine": "probability",
+              "passed": true,
+              "certaintyTag": "exact",
+              "detail": "P(A|B) = 0.166667 (16.6667%)"
+            },
+            {
+              "testId": "t07_statistics_ols",
+              "engine": "statistics",
+              "passed": true,
+              "certaintyTag": "exact",
+              "detail": "mean=2.5000, sd=1.2910, OLS y=2.0000x + 0.0000 (r=1.0000)"
+            },
+            {
+              "testId": "t08_number_theory_prime_totient",
+              "engine": "number_theory",
+              "passed": true,
+              "certaintyTag": "exact",
+              "detail": "360: COMPOSITE = 2^3 × 3^2 × 5, φ(n) = 96"
+            },
+            {
+              "testId": "t09_linear_algebra_det_inv",
+              "engine": "linear_algebra",
+              "passed": true,
+              "certaintyTag": "numerical_estimate",
+              "detail": "det(A) = 10, tr(A) = 10"
+            },
+            {
+              "testId": "t10_discrete_dijkstra",
+              "engine": "discrete_math",
+              "passed": true,
+              "certaintyTag": "exact",
+              "detail": "Shortest path: A -> B -> C (total weight = 5)"
+            },
+            {
+              "testId": "t11_symbolic_derivative",
+              "engine": "symbolic_math",
+              "passed": true,
+              "certaintyTag": "exact",
+              "detail": "d/dx(3*x^3 - 4*x + sin(x)) = 9*x^2 - 4 + cos(x)"
+            },
+            {
+              "testId": "t12_numerical_root",
+              "engine": "numerical_computation",
+              "passed": true,
+              "certaintyTag": "numerical_estimate",
+              "detail": "x ≈ 1.4142135624 (f(x) = 6.75e-13)"
+            },
+            {
+              "testId": "t13_equation_linear_system",
+              "engine": "equation_solving",
+              "passed": true,
+              "certaintyTag": "exact",
+              "detail": "x = [2, 1]"
+            },
+            {
+              "testId": "t14_proof_and_conjecture_tags",
+              "engine": "mathematical_proof",
+              "passed": true,
+              "certaintyTag": "verified_proof",
+              "detail": "VERIFIED PROOF: ∑_{k=1..n} k = n(n+1)/2 holds ∀n ∈ ℕ⁺; at n=100, sum = 5050. | Finite witness at n=28: 5 + 23 = 28 (Note: Strong Goldbach Conjecture remains globally UNPROVEN for all even n > 2)."
+            },
+            {
+              "testId": "t15_optimisation_golden_section",
+              "engine": "optimisation",
+              "passed": true,
+              "certaintyTag": "numerical_estimate",
+              "detail": "minimize at x ≈ 3.000000, f(x) ≈ 4.000000"
+            }
+          ]
+        },
+        "scienceEngine": {
+          "executedAt": "2026-11-21T14:37:07.042Z",
+          "totalTests": 4,
+          "passed": 4,
+          "results": [
+            {
+              "testId": "sci_01_epistemic_tiers",
+              "passed": true,
+              "detail": "law=established_law, preprint=emerging_research"
+            },
+            {
+              "testId": "sci_02_si_unit_normalization",
+              "passed": true,
+              "detail": "units=2, eqs=1"
+            },
+            {
+              "testId": "sci_03_ideal_gas_photon",
+              "passed": true,
+              "detail": "P_stp=101.32486 kPa, photon=2.067834 eV"
+            },
+            {
+              "testId": "sci_04_experiment_stats_comparison",
+              "passed": true,
+              "detail": "diff=10, d=7.746, n=120"
+            }
+          ]
+        },
+        "humanModelEngine": {
+          "executedAt": "2026-11-21T14:37:07.043Z",
+          "totalTests": 3,
+          "passed": 3,
+          "results": [
+            {
+              "testId": "hum_01_ebbinghaus_retention",
+              "passed": true,
+              "detail": "day15=0.0498"
+            },
+            {
+              "testId": "hum_02_cognitive_load",
+              "passed": true,
+              "detail": "3-chunk=90.6% vs 15-chunk=5%"
+            },
+            {
+              "testId": "hum_03_anti_impersonation_guardrail",
+              "passed": true,
+              "detail": "realPersonBlocked=true"
+            }
+          ]
+        },
+        "civicEngine": {
+          "executedAt": "2026-11-21T14:37:07.044Z",
+          "totalTests": 3,
+          "passed": 3,
+          "results": [
+            {
+              "testId": "civ_01_dhondt_allocation",
+              "passed": true,
+              "detail": "Party A:4,Party B:3,Party C:1,Party D:0"
+            },
+            {
+              "testId": "civ_02_budget_fiscal_balance",
+              "passed": true,
+              "detail": "balance=-50 (deficit)"
+            },
+            {
+              "testId": "civ_03_anti_persuasion_guardrail",
+              "passed": true,
+              "detail": "manipulationBlocked=true"
+            }
+          ]
+        },
+        "specialists20": {
+          "executedAt": "2026-11-21T14:37:07.054Z",
+          "totalSpecialists": 20,
+          "passed": 20,
+          "failed": 0,
+          "passRatePct": 100,
+          "results": [
+            {
+              "specialistId": "HI-01",
+              "codeName": "HI-SCIENCE",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "HI-SCIENCE ENGINE",
+              "sampleOutputSummary": "Systematic observation, falsifiable hypothesis formulation, controlled intervention vs observation, statistical replication, and peer-review"
+            },
+            {
+              "specialistId": "HI-02",
+              "codeName": "HI-MATHEMATICS",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "HI-MATH ENGINE (exact verifier)",
+              "sampleOutputSummary": "Mathematical computation separates exact symbolic/integer arithmetic from finite-precision quadrature and distinguishes inductive proofs fro"
+            },
+            {
+              "specialistId": "HI-03",
+              "codeName": "HI-PHYSICS",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "Planck-Einstein Relation (E = h ν)",
+              "sampleOutputSummary": "Conservation of energy (First Law) and non-decreasing closed-system entropy (Second Law) govern macroscopic physics, while quantum computing"
+            },
+            {
+              "specialistId": "HI-04",
+              "codeName": "HI-CHEMISTRY",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "HI-SCIENCE ENGINE",
+              "sampleOutputSummary": "Chemical reactions conserve atomic nuclei and net charge while minimizing Gibbs free energy (ΔG = ΔH - TΔS < 0 determines spontaneous forwar"
+            },
+            {
+              "specialistId": "HI-05",
+              "codeName": "HI-BIOLOGY",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "HI-SCIENCE ENGINE",
+              "sampleOutputSummary": "Photosynthesis converts photons, water, and CO₂ inside chloroplasts (6 CO₂ + 6 H₂O -> C₆H₁₂O₆ + 6 O₂) via light-dependent ATP/NADPH reaction"
+            },
+            {
+              "specialistId": "HI-06",
+              "codeName": "HI-ASTRONOMY",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "HI-SCIENCE ENGINE",
+              "sampleOutputSummary": "Kepler's laws and Newtonian gravitation describe planetary motion (T² ∝ a³), while infrared spectroscopy from missions such as JWST resolves"
+            },
+            {
+              "specialistId": "HI-07",
+              "codeName": "HI-COMPUTER",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "hiMathEngine.dijkstraShortestPath",
+              "sampleOutputSummary": "Efficient computation relies on asymptotic bounds (O(log n) binary search, O((V+E) log V) Dijkstra shortest path), memory-safe concurrency, "
+            },
+            {
+              "specialistId": "HI-08",
+              "codeName": "HI-AI",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "hiMathEngine.computeDescriptiveStatistics",
+              "sampleOutputSummary": "Decoder-only Transformers compute causal multi-head self-attention with Rotary Positional Embeddings (RoPE), optimize cross-entropy via Adam"
+            },
+            {
+              "specialistId": "HI-09",
+              "codeName": "HI-ENGINEERING",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "hiMathEngine.optimizeGoldenSection1D",
+              "sampleOutputSummary": "Closed-loop feedback systems compare measured process output against reference setpoints to drive error toward zero via Proportional-Integra"
+            },
+            {
+              "specialistId": "HI-10",
+              "codeName": "HI-MEDICAL",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "HI-SCIENCE ENGINE",
+              "sampleOutputSummary": "Biomedical knowledge weighs evidence from systematic reviews and double-blind randomized controlled trials above observational cohorts or is"
+            },
+            {
+              "specialistId": "HI-11",
+              "codeName": "HI-HUMAN",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "Ebbinghaus Exponential Decay & Spaced Repetition Model (R = e^(-t/S))",
+              "sampleOutputSummary": "Quantitative approximations of human-system interaction evaluate working-memory chunking limits (~4 to 7 items), exponential forgetting R=e^"
+            },
+            {
+              "specialistId": "HI-12",
+              "codeName": "HI-CIVIC",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "HI-CIVIC Electoral Calculator",
+              "sampleOutputSummary": "Representative institutions balance majoritarian decisiveness (e.g. FPTP) against proportional seat representation (D’Hondt, Sainte-Laguë, H"
+            },
+            {
+              "specialistId": "HI-13",
+              "codeName": "HI-HISTORY",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "HI-SCIENCE ENGINE",
+              "sampleOutputSummary": "Rigorous historical analysis cross-references dated primary texts, archaeological strata, and institutional records across civilizations—fro"
+            },
+            {
+              "specialistId": "HI-14",
+              "codeName": "HI-GEOGRAPHY",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "HI-SCIENCE ENGINE",
+              "sampleOutputSummary": "Lithospheric plates float atop the asthenosphere and interact at divergent, convergent (subduction), and transform boundaries—shaping mounta"
+            },
+            {
+              "specialistId": "HI-15",
+              "codeName": "HI-ECONOMICS",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "HI-CIVIC Policy Scope Engine",
+              "sampleOutputSummary": "Expenditure GDP satisfies Y = C + I + G + (X - M). Real economic analysis separates real output from price-level inflation and accounts expl"
+            },
+            {
+              "specialistId": "HI-16",
+              "codeName": "HI-PSYCHOLOGY",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "Ebbinghaus Exponential Decay & Spaced Repetition Model (R = e^(-t/S))",
+              "sampleOutputSummary": "Cognitive psychology differentiates iconic sensory buffers, capacity-bounded working memory, and associative long-term episodic/semantic sto"
+            },
+            {
+              "specialistId": "HI-17",
+              "codeName": "HI-PHILOSOPHY",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "hiMathEngine.dispatchMathQuery",
+              "sampleOutputSummary": "In formal logic, an argument is valid iff true premises guarantee a true conclusion (e.g., Modus Ponens: P, P→Q ⊢ Q), and sound iff valid wi"
+            },
+            {
+              "specialistId": "HI-18",
+              "codeName": "HI-LINGUISTICS",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "Structural Readability & Pragmatic Clarity Analyzer",
+              "sampleOutputSummary": "Human languages pair compositional syntax and morphology with pragmatic context (Gricean cooperativeness) so meaning depends on both literal"
+            },
+            {
+              "specialistId": "HI-19",
+              "codeName": "HI-CREATIVE",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "Structural Readability & Pragmatic Clarity Analyzer",
+              "sampleOutputSummary": "Effective creative and explanatory writing anchors abstract ideas in concrete sensory imagery, varied sentence rhythm, clear stakes, and str"
+            },
+            {
+              "specialistId": "HI-20",
+              "codeName": "HI-DECISION",
+              "passed": true,
+              "offlineReady": true,
+              "indexedDocsCount": 1,
+              "toolVerified": "Mean-Variance Bounded Rationality Utility Model",
+              "sampleOutputSummary": "Structured decision analysis evaluates alternatives across weighted criteria, penalizes tail-risk variance, tests sensitivity to uncertain a"
+            }
+          ]
+        },
+        "universalRouterCheck": {
+          "passed": true,
+          "quantumRoutingSelected": [
+            "HI-03",
+            "HI-02",
+            "HI-08",
+            "HI-20"
+          ],
+          "didNotBroadcastAll20": true,
+          "verificationStatus": "PARTIALLY_VERIFIED"
+        },
+        "offlineIsolationTest": {
+          "passed": true,
+          "networkBlockedInOfflineMode": true,
+          "localRouterSucceededOffline": true,
+          "restoredMode": "ONLINE_ACQUISITION"
+        }
+      }
+    },
+    "manifestsRefresh": {
+      "status": 200,
+      "durationMs": 18,
+      "data": {
+        "generatedAt": "2026-11-21T14:37:07.661Z",
+        "manifestsDir": "/app/applet/HI/MANIFESTS",
+        "filesWritten": [
+          "/app/applet/HI/MANIFESTS/source_registry.json",
+          "/app/applet/HI/MANIFESTS/collection_status.json",
+          "/app/applet/HI/MANIFESTS/dataset_manifest.json",
+          "/app/applet/HI/MANIFESTS/model_manifest.json",
+          "/app/applet/HI/MANIFESTS/specialist_registry.json",
+          "/app/applet/HI/MANIFESTS/training_permissions.json"
+        ],
+        "summary": {
+          "totalSources": 35,
+          "totalVaultDocs": 26,
+          "totalSpecialists": 20,
+          "modelReady": true
+        }
+      }
+    },
+    "foundationStatusAfter": {
+      "status": 200,
+      "durationMs": 2,
+      "data": {
+        "transformer": {
+          "modelReady": true,
+          "activeCheckpointId": "cycle-002",
+          "parameterCount": 858368,
+          "architecture": {
+            "modelName": "HI-Micro-Native",
+            "presetId": "micro",
+            "vocabSize": 1536,
+            "dModel": 128,
+            "nLayers": 4,
+            "nHeads": 4,
+            "dFf": 384,
+            "maxSeqLen": 72,
+            "posEncoding": "rope",
+            "seed": 202604
+          },
+          "kvCacheEnabled": true,
+          "attentionSinksEnabled": true,
+          "encoderAvailable": true
+        },
+        "moe": {
+          "modelName": "HI-SparseMoE-8x48H",
+          "expertsCount": 8,
+          "totalParameters": 61010,
+          "trained": true,
+          "lastReport": {
+            "trainedAt": "2026-11-21T14:26:42.899Z",
+            "modelName": "HI-SparseMoE-8x48H",
+            "totalParameters": 61010,
+            "expertsCount": 8,
+            "trainExamplesCount": 96,
+            "heldOutTestCount": 40,
+            "epochsCompleted": 18,
+            "beforeEval": {
+              "accuracyPct": 10,
+              "meanLoss": 2.0801
+            },
+            "afterEval": {
+              "accuracyPct": 37.5,
+              "meanLoss": 4.8012,
+              "avgActiveExperts": 1.88,
+              "simpleQueryTop1RatePct": 12.5,
+              "computeSavedVsDensePct": 76.5,
+              "loadBalanceEntropyPct": 99.9,
+              "expertUtilizationCounts": {
+                "language": 8,
+                "mathematics": 13,
+                "physics": 9,
+                "chemistry": 10,
+                "biology": 6,
+                "programming": 5,
+                "logic": 9,
+                "scientific_reasoning": 15
+              },
+              "perExpertAccuracyPct": {
+                "language": 20,
+                "mathematics": 80,
+                "physics": 80,
+                "chemistry": 40,
+                "biology": 0,
+                "programming": 20,
+                "logic": 20,
+                "scientific_reasoning": 40
+              }
+            },
+            "lossHistory": [
+              {
+                "epoch": 1,
+                "taskLoss": 2.086,
+                "loadBalanceLoss": 0.5788,
+                "trainAccPct": 29.2,
+                "testAccPct": 17.5,
+                "avgActiveExperts": 2
+              },
+              {
+                "epoch": 2,
+                "taskLoss": 2.0004,
+                "loadBalanceLoss": 0.5656,
+                "trainAccPct": 33.3,
+                "testAccPct": 22.5,
+                "avgActiveExperts": 2
+              },
+              {
+                "epoch": 3,
+                "taskLoss": 1.666,
+                "loadBalanceLoss": 0.5717,
+                "trainAccPct": 51,
+                "testAccPct": 25,
+                "avgActiveExperts": 2
+              },
+              {
+                "epoch": 4,
+                "taskLoss": 1.2907,
+                "loadBalanceLoss": 0.5747,
+                "trainAccPct": 70.8,
+                "testAccPct": 35,
+                "avgActiveExperts": 2
+              },
+              {
+                "epoch": 5,
+                "taskLoss": 0.9614,
+                "loadBalanceLoss": 0.5669,
+                "trainAccPct": 88.5,
+                "testAccPct": 45,
+                "avgActiveExperts": 2
+              },
+              {
+                "epoch": 6,
+                "taskLoss": 0.4102,
+                "loadBalanceLoss": 0.5686,
+                "trainAccPct": 95.8,
+                "testAccPct": 35,
+                "avgActiveExperts": 2
+              },
+              {
+                "epoch": 7,
+                "taskLoss": 0.2186,
+                "loadBalanceLoss": 0.5707,
+                "trainAccPct": 99,
+                "testAccPct": 37.5,
+                "avgActiveExperts": 2
+              },
+              {
+                "epoch": 8,
+                "taskLoss": 0.0627,
+                "loadBalanceLoss": 0.5794,
+                "trainAccPct": 97.9,
+                "testAccPct": 42.5,
+                "avgActiveExperts": 2
+              },
+              {
+                "epoch": 9,
+                "taskLoss": 0.0963,
+                "loadBalanceLoss": 0.5554,
+                "trainAccPct": 99,
+                "testAccPct": 45,
+                "avgActiveExperts": 2
+              },
+              {
+                "epoch": 10,
+                "taskLoss": 0.0168,
+                "loadBalanceLoss": 0.5456,
+                "trainAccPct": 100,
+                "testAccPct": 42.5,
+                "avgActiveExperts": 2
+              },
+              {
+                "epoch": 11,
+                "taskLoss": 0.028,
+                "loadBalanceLoss": 0.5202,
+                "trainAccPct": 100,
+                "testAccPct": 42.5,
+                "avgActiveExperts": 1.98
+              },
+              {
+                "epoch": 12,
+                "taskLoss": 0.0059,
+                "loadBalanceLoss": 0.5152,
+                "trainAccPct": 100,
+                "testAccPct": 40,
+                "avgActiveExperts": 1.98
+              },
+              {
+                "epoch": 13,
+                "taskLoss": 0.003,
+                "loadBalanceLoss": 0.501,
+                "trainAccPct": 100,
+                "testAccPct": 35,
+                "avgActiveExperts": 1.98
+              },
+              {
+                "epoch": 14,
+                "taskLoss": 0.0023,
+                "loadBalanceLoss": 0.4677,
+                "trainAccPct": 100,
+                "testAccPct": 35,
+                "avgActiveExperts": 1.93
+              },
+              {
+                "epoch": 15,
+                "taskLoss": 0.014,
+                "loadBalanceLoss": 0.4593,
+                "trainAccPct": 100,
+                "testAccPct": 35,
+                "avgActiveExperts": 1.9
+              },
+              {
+                "epoch": 16,
+                "taskLoss": 0.011,
+                "loadBalanceLoss": 0.4588,
+                "trainAccPct": 100,
+                "testAccPct": 35,
+                "avgActiveExperts": 1.9
+              },
+              {
+                "epoch": 17,
+                "taskLoss": 0.0017,
+                "loadBalanceLoss": 0.4118,
+                "trainAccPct": 100,
+                "testAccPct": 37.5,
+                "avgActiveExperts": 1.9
+              },
+              {
+                "epoch": 18,
+                "taskLoss": 0.0006,
+                "loadBalanceLoss": 0.3967,
+                "trainAccPct": 100,
+                "testAccPct": 37.5,
+                "avgActiveExperts": 1.88
+              }
+            ],
+            "checkpointPath": "/app/applet/HI/MODEL/MOE/moe_checkpoint.json"
+          }
+        },
+        "multimodal": {
+          "modelName": "HI-Multimodal-CLIP48",
+          "trained": true,
+          "lastReport": {
+            "trainedAt": "2026-11-21T14:26:43.324Z",
+            "modelName": "HI-Multimodal-CLIP48",
+            "jointDim": 48,
+            "totalParameters": 9216,
+            "pairedConceptsCount": 8,
+            "epochsCompleted": 40,
+            "beforeAlignment": {
+              "meanPairedCosine": 0.1702,
+              "meanUnpairedCosine": 0.1953,
+              "contrastiveMargin": -0.0251,
+              "top1RetrievalPct": 12.5,
+              "top3RetrievalPct": 37.5
+            },
+            "afterAlignment": {
+              "meanPairedCosine": 0.8197,
+              "meanUnpairedCosine": -0.0875,
+              "contrastiveMargin": 0.9072,
+              "top1RetrievalPct": 100,
+              "top3RetrievalPct": 100
+            },
+            "temporalUnderstanding": {
+              "forwardVsReversedDistinguished": true,
+              "forwardReversedCosine": -0.0865,
+              "temporalOrderDelta": 1.0865
+            },
+            "spatialReasoning": {
+              "testsTotal": 6,
+              "testsPassed": 6,
+              "accuracyPct": 100
+            },
+            "modalityVerification": {
+              "allPassed": true,
+              "checksPassed": 5,
+              "checksTotal": 5
+            },
+            "diagramGeneration": {
+              "diagramsVerified": 5,
+              "sampleSvgBytes": 1690
+            },
+            "audioSynthesis": {
+              "sampleRateHz": 8000,
+              "samplesGenerated": 4000,
+              "peakAmplitude": 0.4353,
+              "rmsEnergy": 0.1447,
+              "clipped": false
+            },
+            "microDiffStatus": {
+              "trained": true,
+              "checkpointExists": true,
+              "parameters": 450496,
+              "validationColorAccuracy": 0.2678
+            },
+            "checkpointPath": "/app/applet/HI/MODEL/MULTIMODAL/mm_checkpoint.json"
+          }
+        },
+        "continuousPretraining": {
+          "updatedAt": "2026-11-21T14:27:29.138Z",
+          "totalCyclesCompleted": 2,
+          "approvedCyclesCount": 2,
+          "rolledBackCyclesCount": 0,
+          "shardCursor": 16,
+          "totalCorpusSequences": 794,
+          "bestVerifiedValLoss": 6.7601,
+          "lastVerifiedCheckpointId": "cycle-002",
+          "lastStopReason": "budget_reached",
+          "cycles": [
+            {
+              "cycleNumber": 1,
+              "startedAt": "2026-11-21T14:26:43.720Z",
+              "finishedAt": "2026-11-21T14:27:06.544Z",
+              "durationSec": 22.82,
+              "stagesExecuted": [
+                "DATA_PREPARATION",
+                "PRETRAINING",
+                "CANDIDATE_CHECKPOINT",
+                "VALIDATION",
+                "EVALUATION",
+                "ERROR_ANALYSIS",
+                "APPROVED_TRAINING_UPDATE"
+              ],
+              "shardCursorStart": 0,
+              "shardCursorEnd": 8,
+              "replaySamplesMixed": 4,
+              "stepsCompleted": 4,
+              "ewcAnchorLambda": 0.0005,
+              "initialTrainLoss": 6.8165,
+              "finalTrainLoss": 7.6132,
+              "initialValLoss": 6.8797,
+              "finalValLoss": 6.8329,
+              "perplexityAfter": 927.91,
+              "top1AccAfterPct": 0.49,
+              "maxGradNormObserved": 1.728,
+              "weightsFinite": true,
+              "coreRetentionLossBefore": 7.3634,
+              "coreRetentionLossAfter": 7.1959,
+              "forgettingDelta": -0.1675,
+              "approved": true,
+              "decisionReason": "APPROVED: Val loss 6.8797 -> 6.8329, Forgetting Δ=-0.1675, Grads stable (maxNorm=1.73). Promoted to cycle-001.",
+              "checkpointId": "cycle-001",
+              "resourcesSnapshot": {
+                "cpuLoad1m": 0,
+                "freeMemoryMB": 2953,
+                "processRssMB": 721
+              }
+            },
+            {
+              "cycleNumber": 2,
+              "startedAt": "2026-11-21T14:27:06.553Z",
+              "finishedAt": "2026-11-21T14:27:29.135Z",
+              "durationSec": 22.58,
+              "stagesExecuted": [
+                "DATA_PREPARATION",
+                "PRETRAINING",
+                "CANDIDATE_CHECKPOINT",
+                "VALIDATION",
+                "EVALUATION",
+                "ERROR_ANALYSIS",
+                "APPROVED_TRAINING_UPDATE"
+              ],
+              "shardCursorStart": 8,
+              "shardCursorEnd": 16,
+              "replaySamplesMixed": 4,
+              "stepsCompleted": 4,
+              "ewcAnchorLambda": 0.0005,
+              "initialTrainLoss": 7.3213,
+              "finalTrainLoss": 6.8555,
+              "initialValLoss": 6.8329,
+              "finalValLoss": 6.7601,
+              "perplexityAfter": 862.7,
+              "top1AccAfterPct": 1.18,
+              "maxGradNormObserved": 1.417,
+              "weightsFinite": true,
+              "coreRetentionLossBefore": 7.1959,
+              "coreRetentionLossAfter": 6.8516,
+              "forgettingDelta": -0.3443,
+              "approved": true,
+              "decisionReason": "APPROVED: Val loss 6.8329 -> 6.7601, Forgetting Δ=-0.3443, Grads stable (maxNorm=1.42). Promoted to cycle-002.",
+              "checkpointId": "cycle-002",
+              "resourcesSnapshot": {
+                "cpuLoad1m": 0,
+                "freeMemoryMB": 2934,
+                "processRssMB": 720
+              }
+            }
+          ],
+          "isRunning": false
+        },
+        "hardware": {
+          "cpuCores": 2,
+          "cpuModel": "unknown",
+          "totalMemoryGB": 4,
+          "freeMemoryGB": 2.89,
+          "processRssMB": 695,
+          "gpuCount": 0,
+          "deviceLabel": "CPU (2 vCPU threads, 4.0 GiB RAM, 0 GPUs)"
+        }
+      }
+    }
+  }
+}

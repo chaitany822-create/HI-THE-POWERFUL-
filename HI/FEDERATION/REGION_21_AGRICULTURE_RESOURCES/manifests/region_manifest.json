@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-21",
+  "codeName": "AGRICULTURE_FOOD_NATURAL_RESOURCES",
+  "title": "REGION 21 — Agriculture, Food and Natural Resources",
+  "idPrefix": "REG21-",
+  "coupledLegacySystem": "HI-UKA",
+  "recordsCount": 0,
+  "entitiesCount": 0,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 2,
+  "updatedAt": "2026-12-01T09:03:27.843Z"
+}

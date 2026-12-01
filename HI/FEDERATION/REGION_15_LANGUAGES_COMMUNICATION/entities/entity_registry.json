@@ -1,0 +1,23 @@
+[
+  {
+    "entityId": "REG15-ENT-nyaya_epistemological_tradition",
+    "regionId": "HI-REG-15",
+    "entityType": "scientific_theory",
+    "canonicalName": "Nyaya Epistemological Tradition",
+    "aliases": [],
+    "attributes": {},
+    "temporalValidity": {
+      "era": "historical",
+      "validFrom": "-0500",
+      "asOfDate": "2026-11-23",
+      "isTimeDependent": false
+    },
+    "provenanceSourceIds": [
+      "src_nyaya_sutra"
+    ],
+    "recordIds": [
+      "REG15-LNG-PRAMANA-EPISTEMIC"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.826Z"
+  }
+]

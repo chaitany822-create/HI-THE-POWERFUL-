@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-02",
+  "codeName": "PHYSICAL_UNIVERSE",
+  "title": "REGION 02 — Physical Universe",
+  "idPrefix": "REG02-",
+  "coupledLegacySystem": "HI-UKA",
+  "recordsCount": 1,
+  "entitiesCount": 1,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 5,
+  "updatedAt": "2026-12-01T09:03:27.832Z"
+}

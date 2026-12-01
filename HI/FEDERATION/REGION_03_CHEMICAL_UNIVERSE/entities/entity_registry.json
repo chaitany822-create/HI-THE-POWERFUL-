@@ -1,0 +1,22 @@
+[
+  {
+    "entityId": "REG03-ENT-activated_transition_complex",
+    "regionId": "HI-REG-03",
+    "entityType": "natural_phenomenon",
+    "canonicalName": "Activated Transition Complex",
+    "aliases": [],
+    "attributes": {},
+    "temporalValidity": {
+      "era": "contemporary",
+      "asOfDate": "2026-11-23",
+      "isTimeDependent": false
+    },
+    "provenanceSourceIds": [
+      "src_eyring_1935"
+    ],
+    "recordIds": [
+      "REG03-CHM-EYRING-TST"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.823Z"
+  }
+]

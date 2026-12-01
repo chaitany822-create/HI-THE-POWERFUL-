@@ -1,0 +1,3 @@
+# Pure Python standard-library runtime (Python 3.10+)
+# Optional test runner:
+pytest>=8.0.0

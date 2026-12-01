@@ -1,0 +1,12 @@
+{
+  "repositoryId": "HI-UKA",
+  "repositoryTitle": "HI Universal Knowledge Atlas",
+  "storageRoot": "HI/UKA",
+  "targetInventory": 600000,
+  "totalDistinctRecords": 67,
+  "totalTaxonomyNodes": 60,
+  "totalEntities": 67,
+  "totalRelationships": 2,
+  "totalEvidenceRecords": 70,
+  "updatedAt": "2026-12-01T09:03:27.805Z"
+}

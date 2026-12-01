@@ -1,0 +1,203 @@
+{
+  "modelName": "HI-SparseMoE-8x48H",
+  "trained": true,
+  "adamStep": 288,
+  "layout": [
+    {
+      "name": "wCoarse",
+      "offset": 0,
+      "length": 256
+    },
+    {
+      "name": "bCoarse",
+      "offset": 256,
+      "length": 2
+    },
+    {
+      "name": "wFine",
+      "offset": 258,
+      "length": 1024
+    },
+    {
+      "name": "bFine",
+      "offset": 1282,
+      "length": 8
+    },
+    {
+      "name": "wComm",
+      "offset": 1290,
+      "length": 256
+    },
+    {
+      "name": "wHead",
+      "offset": 1546,
+      "length": 128
+    },
+    {
+      "name": "bHead",
+      "offset": 1674,
+      "length": 8
+    },
+    {
+      "name": "e0.w1",
+      "offset": 1682,
+      "length": 3072
+    },
+    {
+      "name": "e0.b1",
+      "offset": 4754,
+      "length": 24
+    },
+    {
+      "name": "e0.w2",
+      "offset": 4778,
+      "length": 384
+    },
+    {
+      "name": "e0.b2",
+      "offset": 5162,
+      "length": 16
+    },
+    {
+      "name": "e1.w1",
+      "offset": 5178,
+      "length": 3072
+    },
+    {
+      "name": "e1.b1",
+      "offset": 8250,
+      "length": 24
+    },
+    {
+      "name": "e1.w2",
+      "offset": 8274,
+      "length": 384
+    },
+    {
+      "name": "e1.b2",
+      "offset": 8658,
+      "length": 16
+    },
+    {
+      "name": "e2.w1",
+      "offset": 8674,
+      "length": 3072
+    },
+    {
+      "name": "e2.b1",
+      "offset": 11746,
+      "length": 24
+    },
+    {
+      "name": "e2.w2",
+      "offset": 11770,
+      "length": 384
+    },
+    {
+      "name": "e2.b2",
+      "offset": 12154,
+      "length": 16
+    },
+    {
+      "name": "e3.w1",
+      "offset": 12170,
+      "length": 3072
+    },
+    {
+      "name": "e3.b1",
+      "offset": 15242,
+      "length": 24
+    },
+    {
+      "name": "e3.w2",
+      "offset": 15266,
+      "length": 384
+    },
+    {
+      "name": "e3.b2",
+      "offset": 15650,
+      "length": 16
+    },
+    {
+      "name": "e4.w1",
+      "offset": 15666,
+      "length": 3072
+    },
+    {
+      "name": "e4.b1",
+      "offset": 18738,
+      "length": 24
+    },
+    {
+      "name": "e4.w2",
+      "offset": 18762,
+      "length": 384
+    },
+    {
+      "name": "e4.b2",
+      "offset": 19146,
+      "length": 16
+    },
+    {
+      "name": "e5.w1",
+      "offset": 19162,
+      "length": 3072
+    },
+    {
+      "name": "e5.b1",
+      "offset": 22234,
+      "length": 24
+    },
+    {
+      "name": "e5.w2",
+      "offset": 22258,
+      "length": 384
+    },
+    {
+      "name": "e5.b2",
+      "offset": 22642,
+      "length": 16
+    },
+    {
+      "name": "e6.w1",
+      "offset": 22658,
+      "length": 3072
+    },
+    {
+      "name": "e6.b1",
+      "offset": 25730,
+      "length": 24
+    },
+    {
+      "name": "e6.w2",
+      "offset": 25754,
+      "length": 384
+    },
+    {
+      "name": "e6.b2",
+      "offset": 26138,
+      "length": 16
+    },
+    {
+      "name": "e7.w1",
+      "offset": 26154,
+      "length": 3072
+    },
+    {
+      "name": "e7.b1",
+      "offset": 29226,
+      "length": 24
+    },
+    {
+      "name": "e7.w2",
+      "offset": 29250,
+      "length": 384
+    },
+    {
+      "name": "e7.b2",
+      "offset": 29634,
+      "length": 16
+    }
+  ],
+  "savedAt": "2026-11-23T12:00:23.602Z"
+}

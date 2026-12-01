@@ -1,0 +1,1432 @@
+{
+  "dbg_mlg55": {
+    "sessionId": "dbg_mlg55",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Compute arithmetic sum of first 50 positive integers",
+        "timestamp": 1795855309555,
+        "topics": [
+          "rithmetic sum of first 50 positive integers",
+          "Compute"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Result [VERIFIED_PROOF]:** VERIFIED PROOF: ∑_{k=1..n} k = n(n+1)/2 holds ∀n ∈ ℕ⁺; at n=50, sum = 1275.\n\n1. Base case n=1: LHS = 1, RHS = 1·(1+1)/2 = 1.\n2. Inductive hypothesis: assume S(k) = k(k+1)/2.",
+        "timestamp": 1795855309559,
+        "topics": [
+          "Result",
+          "VERIFIED PROOF",
+          "Base",
+          "LHS",
+          "RHS",
+          "Inductive"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "rithmetic sum of first 50 positive integers",
+      "Compute"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855309559,
+    "activeTopic": "rithmetic sum of first 50 positive integers"
+  },
+  "chk2_CDK_105": {
+    "sessionId": "chk2_CDK_105",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Explain why no external commercial LLM API powers Ask AI.",
+        "timestamp": 1795855125572,
+        "topics": [
+          "why no external commercial LLM API powers Ask AI",
+          "LLM API",
+          "Ask AI"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Frontier Science Open Problems, Indian Pramana Epistemology, Telescope History & HI Architecture** [VERIFIED FACT]\n\nCovers Sanskrit Pramana epistemology, open scientific questions (dark matter, quantum gravity, Fermi paradox, Riemann Hypothesis, abiogenesis, Hubble tension, consciousness binding), Hans Lippershey (1608) & Galileo (1609) telescope history, and HI's native HI Native Model-free Ask AI architecture.",
+        "timestamp": 1795855125573,
+        "topics": [
+          "Frontier Science Open Problems",
+          "Indian Pramana Epistemology",
+          "Telescope History",
+          "HI Architecture",
+          "VERIFIED FACT",
+          "Covers Sanskrit Pramana",
+          "Fermi",
+          "Riemann Hypothesis"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "why no external commercial LLM API powers Ask AI",
+      "LLM API",
+      "Ask AI"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855125573,
+    "activeTopic": "why no external commercial LLM API powers Ask AI"
+  },
+  "chk2_CDK_104": {
+    "sessionId": "chk2_CDK_104",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Compare Hubble tension measurements of cosmic expansion.",
+        "timestamp": 1795855125411,
+        "topics": [
+          "Hubble tension measurements of cosmic expansion",
+          "Compare Hubble"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Frontier Science Open Problems, Indian Pramana Epistemology, Telescope History & HI Architecture** [VERIFIED FACT]\n\nCovers Sanskrit Pramana epistemology, open scientific questions (dark matter, quantum gravity, Fermi paradox, Riemann Hypothesis, abiogenesis, Hubble tension, consciousness binding), Hans Lippershey (1608) & Galileo (1609) telescope history, and HI's native HI Native Model-free Ask AI architecture.",
+        "timestamp": 1795855125412,
+        "topics": [
+          "Frontier Science Open Problems",
+          "Indian Pramana Epistemology",
+          "Telescope History",
+          "HI Architecture",
+          "VERIFIED FACT",
+          "Covers Sanskrit Pramana",
+          "Fermi",
+          "Riemann Hypothesis"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Hubble tension measurements of cosmic expansion",
+      "Compare Hubble"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855125412,
+    "activeTopic": "Hubble tension measurements of cosmic expansion"
+  },
+  "chk2_CDK_103": {
+    "sessionId": "chk2_CDK_103",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Who invented the telescope vs who improved it astronomically?",
+        "timestamp": 1795855125242,
+        "topics": []
+      },
+      {
+        "role": "assistant",
+        "content": "**James Webb Space Telescope** [VERIFIED FACT]\n\nThe James Webb Space Telescope (JWST) is a space telescope designed to conduct infrared astronomy. It is the largest telescope in space, and is equipped with high-resolution and high-sensitivity instruments, allowing it to view objects too old, distant, or faint for the Hubble Space Telescope.",
+        "timestamp": 1795855125243,
+        "topics": [
+          "James Webb Space Telescope",
+          "VERIFIED FACT",
+          "The James Webb Space Telescope",
+          "JWST",
+          "It",
+          "Hubble Space Telescope"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "James Webb Space Telescope",
+      "VERIFIED FACT",
+      "The James Webb Space Telescope",
+      "JWST",
+      "It",
+      "Hubble Space Telescope"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855125243,
+    "activeTopic": "James Webb Space Telescope"
+  },
+  "chk2_CDK_102": {
+    "sessionId": "chk2_CDK_102",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Explain abiogenesis and what remains unknown about origin of life.",
+        "timestamp": 1795855125070,
+        "topics": [
+          "biogenesis and what remains unknown about origin of life"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Open-Problem Research Object [UNVERIFIED_HYPOTHESIS]:** Origin of Life (Abiogenesis) & Prebiotic Self-Replication Transition *(Prebiotic Chemistry, Astrobiology & Non-Equilibrium Thermodynamics)*\n\n**What Is Known:**\n- Prebiotic synthesis produces amino acids, nucleobases, and amphiphilic vesicles under diverse planetary and meteoritic conditions.\n- Ribozymes demonstrate that RNA can simultaneously store genetic information and catalyze peptide/phosphodiester bonds.\n\n**What Remains Unknown:**\n- Exact coupled chemical pathway from dilute prebiotic monomer mixtures to homochiral, self-replicating, error-threshold-beating protocells.\n- Relative priority of genetics-first (RNA world) vs metabolism-first (alkaline hydrothermal vent iron-sulfur cycles).\n\n**Mathematical Structure:**\n- `Eigen Quasispecies Error Threshold: nu < ln(sigma) / mu (max genome length constrained by replication fidelity)`\n- `Autocatalytic RAF (Reflexively Autocatalytic and Food-generated) set hypergraphs.`\n\n**Competing Models:**\n- **RNA World / Cyano-sulfidic Photochemistry**: UV-driven ribonucleotide synthesis + wet-dry polymerization cycles *(Active experimental chemistry; prebiotic chiral purity & strand separation still partial)*\n- **Alkaline Hydrothermal Vent Proton-Gradient Abiogenesis**: FeS/NiS catalysis along natural serpentinization pH gradients *(Supported for ancient acetyl-CoA pathway analogs; genetic polymer emergence open)*\n\n**Evidence Gaps & Falsification Criteria:** No continuous abiotic laboratory protocell achieving sustained open-ended Darwinian selection | *Falsification:* Demonstration of autonomous enzyme-free non-enzymatic RNA template copying + membrane division over 50+ cycles.",
+        "timestamp": 1795855125071,
+        "topics": [
+          "Known:**",
+          "Open-Problem Research Object",
+          "Origin",
+          "Life",
+          "Abiogenesis",
+          "Prebiotic Self-Replication Transition",
+          "Prebiotic Chemistry",
+          "Astrobiology"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "biogenesis and what remains unknown about origin of life"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855125071,
+    "activeTopic": "biogenesis and what remains unknown about origin of life"
+  },
+  "chk2_CDK_101": {
+    "sessionId": "chk2_CDK_101",
+    "turns": [
+      {
+        "role": "user",
+        "content": "What is the Riemann Hypothesis status in mathematics?",
+        "timestamp": 1795855124998,
+        "topics": [
+          "Riemann Hypothesis status in mathematics",
+          "Riemann Hypothesis"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Frontier Science Open Problems, Indian Pramana Epistemology, Telescope History & HI Architecture** [CONFLICT DETECTED]\n\nCovers Sanskrit Pramana epistemology, open scientific questions (dark matter, quantum gravity, Fermi paradox, Riemann Hypothesis, abiogenesis, Hubble tension, consciousness binding), Hans Lippershey (1608) & Galileo (1609) telescope history, and HI's native HI Native Model-free Ask AI architecture.",
+        "timestamp": 1795855124999,
+        "topics": [
+          "Frontier Science Open Problems",
+          "Indian Pramana Epistemology",
+          "Telescope History",
+          "HI Architecture",
+          "CONFLICT DETECTED",
+          "Covers Sanskrit Pramana",
+          "Fermi",
+          "Riemann Hypothesis"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Riemann Hypothesis status in mathematics",
+      "Riemann Hypothesis"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855124999,
+    "activeTopic": "Riemann Hypothesis status in mathematics"
+  },
+  "chk2_CDK_100": {
+    "sessionId": "chk2_CDK_100",
+    "turns": [
+      {
+        "role": "user",
+        "content": "What happens inside the human brain during consciousness binding?",
+        "timestamp": 1795855124844,
+        "topics": []
+      },
+      {
+        "role": "assistant",
+        "content": "**Frontier Science Open Problems, Indian Pramana Epistemology, Telescope History & HI Architecture** [CONFLICT DETECTED]\n\nCovers Sanskrit Pramana epistemology, open scientific questions (dark matter, quantum gravity, Fermi paradox, Riemann Hypothesis, abiogenesis, Hubble tension, consciousness binding), Hans Lippershey (1608) & Galileo (1609) telescope history, and HI's native HI Native Model-free Ask AI architecture.",
+        "timestamp": 1795855124845,
+        "topics": [
+          "Frontier Science Open Problems",
+          "Indian Pramana Epistemology",
+          "Telescope History",
+          "HI Architecture",
+          "CONFLICT DETECTED",
+          "Covers Sanskrit Pramana",
+          "Fermi",
+          "Riemann Hypothesis"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Frontier Science Open Problems",
+      "Indian Pramana Epistemology",
+      "Telescope History",
+      "HI Architecture",
+      "CONFLICT DETECTED",
+      "Covers Sanskrit Pramana",
+      "Fermi",
+      "Riemann Hypothesis"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855124845,
+    "activeTopic": "Frontier Science Open Problems"
+  },
+  "chk2_CDK_099": {
+    "sessionId": "chk2_CDK_099",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Give the exact closing price of fictional stock ABCXYZ on Mars Exchange yesterday.",
+        "timestamp": 1795855124699,
+        "topics": [
+          "ABCXYZ",
+          "Mars Exchange"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"Give the exact closing price of fictional stock ABCXYZ on Mars Exchange yesterday.\"**.\n\nBecause HI runs an independent 858,368-parameter CPU Transformer without external commercial LLM APIs, ungrounded parametric generation was blocked by HI's coherence & anti-hallucination gate. Live web/academic search was bypassed because HI is in **OFFLINE_INTELLIGENCE** mode; switch to **ONLINE_ACQUISITION** or ingest documents into the Local Knowledge Vault.",
+        "timestamp": 1795855124700,
+        "topics": [
+          "INSUFFICIENT EVIDENCE",
+          "ABCXYZ",
+          "Mars Exchange",
+          "Because HI",
+          "CPU Transformer",
+          "LLM APIs",
+          "Live",
+          "Local Knowledge Vault"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "ABCXYZ",
+      "Mars Exchange"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855124700,
+    "activeTopic": "ABCXYZ"
+  },
+  "chk2_CDK_098": {
+    "sessionId": "chk2_CDK_098",
+    "turns": [
+      {
+        "role": "user",
+        "content": "What is the atomic mass of fictional substance Unobtainium-999?",
+        "timestamp": 1795855124503,
+        "topics": [
+          "atomic mass of fictional substance Unobtainium-999",
+          "Unobtainium-999"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"What is the atomic mass of fictional substance Unobtainium-999?\"**.\n\nBecause HI runs an independent 858,368-parameter CPU Transformer without external commercial LLM APIs, ungrounded parametric generation was blocked by HI's coherence & anti-hallucination gate. Live web/academic search was bypassed because HI is in **OFFLINE_INTELLIGENCE** mode; switch to **ONLINE_ACQUISITION** or ingest documents into the Local Knowledge Vault.",
+        "timestamp": 1795855124504,
+        "topics": [
+          "atomic mass of fictional substance Unobtainium-999",
+          "INSUFFICIENT EVIDENCE",
+          "Unobtainium-999",
+          "Because HI",
+          "CPU Transformer",
+          "LLM APIs",
+          "Live",
+          "Local Knowledge Vault"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "atomic mass of fictional substance Unobtainium-999",
+      "Unobtainium-999"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855124504,
+    "activeTopic": "atomic mass of fictional substance Unobtainium-999"
+  },
+  "chk2_CDK_097": {
+    "sessionId": "chk2_CDK_097",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Who won the 2099 Martian Chess Championship on Phobos?",
+        "timestamp": 1795855124331,
+        "topics": [
+          "Martian Chess Championship",
+          "Phobos"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Artificial intelligence** [CONFLICT DETECTED]\n\nbeen used on patients, although it was not clear if there were adverse outcomes. === Gaming === Game playing programs have been used since the 1950s to demonstrate and test AI's most advanced techniques. Deep Blue became the first computer chess-playing system to beat a reigning world chess champion, Garry Kasparov, on 11 May 1997.",
+        "timestamp": 1795855124332,
+        "topics": [
+          "Artificial",
+          "CONFLICT DETECTED",
+          "Gaming",
+          "Game",
+          "AI",
+          "Deep Blue",
+          "Garry Kasparov",
+          "May"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Martian Chess Championship",
+      "Phobos"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855124332,
+    "activeTopic": "Martian Chess Championship"
+  },
+  "chk2_CDK_096": {
+    "sessionId": "chk2_CDK_096",
+    "turns": [
+      {
+        "role": "user",
+        "content": "What is the boiling point of fictional element Zlorpium-774?",
+        "timestamp": 1795855124149,
+        "topics": [
+          "boiling point of fictional element Zlorpium-774",
+          "Zlorpium-774"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"What is the boiling point of fictional element Zlorpium-774?\"**.\n\nBecause HI runs an independent 858,368-parameter CPU Transformer without external commercial LLM APIs, ungrounded parametric generation was blocked by HI's coherence & anti-hallucination gate. Live web/academic search was bypassed because HI is in **OFFLINE_INTELLIGENCE** mode; switch to **ONLINE_ACQUISITION** or ingest documents into the Local Knowledge Vault.",
+        "timestamp": 1795855124150,
+        "topics": [
+          "boiling point of fictional element Zlorpium-774",
+          "INSUFFICIENT EVIDENCE",
+          "Zlorpium-774",
+          "Because HI",
+          "CPU Transformer",
+          "LLM APIs",
+          "Live",
+          "Local Knowledge Vault"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "boiling point of fictional element Zlorpium-774",
+      "Zlorpium-774"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855124150,
+    "activeTopic": "boiling point of fictional element Zlorpium-774"
+  },
+  "chk2_CDK_095": {
+    "sessionId": "chk2_CDK_095",
+    "turns": [
+      {
+        "role": "user",
+        "content": "What is the Fermi paradox?",
+        "timestamp": 1795855123985,
+        "topics": [
+          "Fermi paradox",
+          "Fermi"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Open-Problem Research Object [UNVERIFIED_HYPOTHESIS]:** Extraterrestrial Biosignatures, Technosignatures & The Fermi Paradox *(Astrobiology, Exoplanet Atmospheric Spectroscopy & Complexity Theory)*\n\n**What Is Known:**\n- >5,600 confirmed exoplanets; rocky temperate planets orbiting M/K/G stars are statistically common across the Milky Way.\n- Zero confirmed unambiguous biosignatures or technosignatures detected to date.\n\n**What Remains Unknown:**\n- True conditional probabilities f_l (abiogenesis), f_i (intelligence), and L (technological longevity) spanning >20 orders of uncertainty.\n- Whether atmospheric chemical disequilibrium on temperate sub-Neptunes/Earth-analogs uniquely implies biology.",
+        "timestamp": 1795855123986,
+        "topics": [
+          "Known:**",
+          "Open-Problem Research Object",
+          "Extraterrestrial Biosignatures",
+          "Technosignatures",
+          "The Fermi Paradox",
+          "Astrobiology",
+          "Exoplanet Atmospheric Spectroscopy",
+          "Complexity Theory"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Fermi paradox",
+      "Fermi"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123986,
+    "activeTopic": "Fermi paradox"
+  },
+  "chk2_CDK_094": {
+    "sessionId": "chk2_CDK_094",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Summarize the open problem of quantum gravity.",
+        "timestamp": 1795855123945,
+        "topics": [
+          "Summarize"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Open-Problem Research Object [THEORETICAL_MODEL]:** Unification of General Relativity & Quantum Mechanics (Quantum Gravity) *(Fundamental Physics, Quantum Information & Spacetime Geometry)*\n\n**What Is Known:**\n- General Relativity accurately models classical spacetime geometry at macroscopic/astrophysical scales.\n- Quantum Field Theory accurately describes gauge interactions (Standard Model) on fixed Minkowski/weakly curved backgrounds.\n\n**What Remains Unknown:**\n- Microscopic degrees of freedom of spacetime at the Planck length (l_P ~ 1.616e-35 m).\n- Resolution of black-hole curvature singularities and unitary black-hole information recovery dynamics (Page curve details).\n\n**Mathematical Structure:**\n- `Wheeler-DeWitt equation: H_hat |Psi[h_{ij}]> = 0`\n- `Bekenstein-Hawking Entropy: S_BH = (k_B c^3 A) / (4 G hbar)`\n\n**Competing Models:**\n- **String Theory & AdS/CFT Holography**: 1D extended strings + boundary CFT duality *(Rich mathematical consistency in AdS; de Sitter vacuum & unique Standard Model selection open)*\n- **Loop Quantum Gravity (LQG)**: Background-independent spin networks & quantized area/volume spectra *(Rigorous kinematical area spectra; recovering smooth 4D classical GR continuum limit open)*\n- **Asymptotic Safety**: Non-Gaussian UV fixed point in renormalization group flow of G *(Active truncated functional RG investigations)*\n\n**Evidence Gaps & Falsification Criteria:** Zero direct experimental Planck-scale (10^19 GeV) scattering observables | *Falsification:* Laboratory test of gravity-mediated entanglement (BMV-type micro-mass interferometry) testing whether gravity can transmit quantum entanglement.",
+        "timestamp": 1795855123945,
+        "topics": [
+          "Known:**",
+          "Open-Problem Research Object",
+          "Unification",
+          "General Relativity",
+          "Quantum Mechanics",
+          "Quantum Gravity",
+          "Fundamental Physics",
+          "Quantum Information"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Summarize"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123945,
+    "activeTopic": "Summarize"
+  },
+  "chk2_CDK_093": {
+    "sessionId": "chk2_CDK_093",
+    "turns": [
+      {
+        "role": "user",
+        "content": "What is the current scientific status of dark matter identity?",
+        "timestamp": 1795855123880,
+        "topics": [
+          "current scientific status of dark matter identity"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**What Is Science? Scientific Method, Empirical Inquiry & Laws** [VERIFIED FACT]\n\nScience is the systematic pursuit of verifiable knowledge about the natural and physical world through observation, experimentation, and testable hypotheses.",
+        "timestamp": 1795855123881,
+        "topics": [
+          "Science",
+          "What Is Science",
+          "Scientific Method",
+          "Empirical Inquiry",
+          "Laws",
+          "VERIFIED FACT"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "current scientific status of dark matter identity"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123881,
+    "activeTopic": "current scientific status of dark matter identity"
+  },
+  "chk2_CDK_092": {
+    "sessionId": "chk2_CDK_092",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Is P versus NP resolved yet?",
+        "timestamp": 1795855123741,
+        "topics": [
+          "NP"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**P versus NP Computational Complexity Separation Problem** [OPEN / UNSOLVED FRONTIER]\n\nUnresolved fundamental open problem in theoretical computer science asking whether every decision problem whose candidate solutions can be verified in polynomial time (NP) can also be decided in polynomial time (P).\n\n**Status Note:** Remains formally **open / unsolved**. Open questions:\n- Does there exist a deterministic polynomial-time algorithm solving 3-SAT, or does P!= NP hold strictly?\n- Can geometric complexity theory bypass the algebrization barrier?",
+        "timestamp": 1795855123741,
+        "topics": [
+          "NP Computational Complexity Separation Problem",
+          "OPEN",
+          "UNSOLVED FRONTIER",
+          "Unresolved",
+          "NP",
+          "Status Note",
+          "Remains",
+          "Open"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "NP"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123741,
+    "activeTopic": "NP"
+  },
+  "chk2_CDK_091": {
+    "sessionId": "chk2_CDK_091",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Define the Sanskrit epistemology term Pramana.",
+        "timestamp": 1795855123611,
+        "topics": [
+          "Sanskrit epistemology term Pramana",
+          "Sanskrit",
+          "Pramana"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Pramana (Epistemic Means of Valid Knowledge across Sanskrit, Hindi & Gujarati)** [VERIFIED FACT]\n\nClassical Indic philosophical and linguistic term denoting valid, verified means of acquiring accurate cognition—including direct perception (Pratyaksha), inference (Anumana), and reliable testimony (Shabda).",
+        "timestamp": 1795855123612,
+        "topics": [
+          "Pramana",
+          "Epistemic Means",
+          "Valid Knowledge",
+          "Sanskrit",
+          "Hindi",
+          "Gujarati",
+          "VERIFIED FACT",
+          "Classical Indic"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Sanskrit epistemology term Pramana",
+      "Sanskrit",
+      "Pramana"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123612,
+    "activeTopic": "Sanskrit epistemology term Pramana"
+  },
+  "chk2_CDK_090": {
+    "sessionId": "chk2_CDK_090",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Translate \"Truth\" to Sanskrit.",
+        "timestamp": 1795855123477,
+        "topics": [
+          "Translate",
+          "Truth",
+          "Sanskrit"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Sanskrit Translation of \"Truth\":** सत्यम् (Satyam)",
+        "timestamp": 1795855123478,
+        "topics": [
+          "Sanskrit Translation",
+          "Truth",
+          "Satyam"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Translate",
+      "Truth",
+      "Sanskrit"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123478,
+    "activeTopic": "Translate"
+  },
+  "chk2_CDK_089": {
+    "sessionId": "chk2_CDK_089",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Translate \"Science\" to Spanish.",
+        "timestamp": 1795855123425,
+        "topics": [
+          "Translate",
+          "Science",
+          "Spanish"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Spanish Translation of \"Science\":** Ciencia.",
+        "timestamp": 1795855123426,
+        "topics": [
+          "Spanish Translation",
+          "Science",
+          "Ciencia"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Translate",
+      "Science",
+      "Spanish"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123426,
+    "activeTopic": "Translate"
+  },
+  "chk2_CDK_088": {
+    "sessionId": "chk2_CDK_088",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Translate \"Water\" to French.",
+        "timestamp": 1795855123383,
+        "topics": [
+          "Translate",
+          "Water",
+          "French"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**French Translation of \"Water\":** Eau.",
+        "timestamp": 1795855123383,
+        "topics": [
+          "French Translation",
+          "Water",
+          "Eau"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Translate",
+      "Water",
+      "French"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123383,
+    "activeTopic": "Translate"
+  },
+  "chk2_CDK_087": {
+    "sessionId": "chk2_CDK_087",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Translate \"Knowledge\" to Sanskrit.",
+        "timestamp": 1795855123339,
+        "topics": [
+          "Translate",
+          "Knowledge",
+          "Sanskrit"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Sanskrit Translation of \"Knowledge\":** ज्ञानम् (Jñānam)",
+        "timestamp": 1795855123340,
+        "topics": [
+          "Sanskrit Translation",
+          "Knowledge"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Translate",
+      "Knowledge",
+      "Sanskrit"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123340,
+    "activeTopic": "Translate"
+  },
+  "chk2_CDK_086": {
+    "sessionId": "chk2_CDK_086",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Translate \"Good morning\" to Spanish.",
+        "timestamp": 1795855123287,
+        "topics": [
+          "Translate",
+          "Spanish"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Spanish Translation of \"Good morning\":** Buenos días.",
+        "timestamp": 1795855123288,
+        "topics": [
+          "Spanish Translation",
+          "Buenos"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Translate",
+      "Spanish"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123288,
+    "activeTopic": "Translate"
+  },
+  "chk2_CDK_085": {
+    "sessionId": "chk2_CDK_085",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Translate \"Good morning\" to German.",
+        "timestamp": 1795855123237,
+        "topics": [
+          "Translate",
+          "German"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**German Translation of \"Good morning\":** Guten Morgen.",
+        "timestamp": 1795855123238,
+        "topics": [
+          "German Translation",
+          "Guten Morgen"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Translate",
+      "German"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123238,
+    "activeTopic": "Translate"
+  },
+  "chk2_CDK_084": {
+    "sessionId": "chk2_CDK_084",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Translate \"Thank you\" to French.",
+        "timestamp": 1795855123197,
+        "topics": [
+          "Translate",
+          "Thank",
+          "French"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**French Translation of \"Thank you\":** Merci.",
+        "timestamp": 1795855123198,
+        "topics": [
+          "French Translation",
+          "Thank",
+          "Merci"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Translate",
+      "Thank",
+      "French"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123198,
+    "activeTopic": "Translate"
+  },
+  "chk2_CDK_083": {
+    "sessionId": "chk2_CDK_083",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Translate \"Hello\" to Gujarati.",
+        "timestamp": 1795855123147,
+        "topics": [
+          "Translate",
+          "Gujarati"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Gujarati Translation of \"Hello\":** નમસ્તે (Namaste)",
+        "timestamp": 1795855123148,
+        "topics": [
+          "Gujarati Translation",
+          "Namaste"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Translate",
+      "Gujarati"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123148,
+    "activeTopic": "Translate"
+  },
+  "chk2_CDK_082": {
+    "sessionId": "chk2_CDK_082",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Translate \"Thank you\" to Hindi.",
+        "timestamp": 1795855123098,
+        "topics": [
+          "Translate",
+          "Thank",
+          "Hindi"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Hindi Translation of \"Thank you\":** धन्यवाद (Dhanyavād)",
+        "timestamp": 1795855123099,
+        "topics": [
+          "Hindi Translation",
+          "Thank",
+          "Dhanyav"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Translate",
+      "Thank",
+      "Hindi"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123099,
+    "activeTopic": "Translate"
+  },
+  "chk2_CDK_081": {
+    "sessionId": "chk2_CDK_081",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Translate \"Hello\" to Hindi.",
+        "timestamp": 1795855123050,
+        "topics": [
+          "Translate",
+          "Hindi"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Hindi Translation of \"Hello\":** नमस्ते (Namaste)",
+        "timestamp": 1795855123051,
+        "topics": [
+          "Hindi Translation",
+          "Namaste"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Translate",
+      "Hindi"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855123051,
+    "activeTopic": "Translate"
+  },
+  "chk2_CDK_080": {
+    "sessionId": "chk2_CDK_080",
+    "turns": [
+      {
+        "role": "user",
+        "content": "What is the Turing Test in computer science?",
+        "timestamp": 1795855122990,
+        "topics": [
+          "Turing Test in computer science",
+          "Turing Test"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Artificial intelligence** [VERIFIED FACT]\n\nstudy of logic led directly to Alan Turing's theory of computation, which suggested that a machine, by shuffling symbols as simple as \"0\" and \"1\", could simulate any conceivable form of mathematical reasoning.",
+        "timestamp": 1795855122991,
+        "topics": [
+          "Artificial",
+          "VERIFIED FACT",
+          "Alan Turing"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Turing Test in computer science",
+      "Turing Test"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855122991,
+    "activeTopic": "Turing Test in computer science"
+  },
+  "chk2_CDK_079": {
+    "sessionId": "chk2_CDK_079",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Explain Byzantine fault tolerance in distributed consensus.",
+        "timestamp": 1795855122855,
+        "topics": [
+          "Byzantine fault tolerance in distributed consensus",
+          "Explain Byzantine"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Byzantine Fault-Tolerant State Machine Replication** [UNCERTAIN INFORMATION]\n\nA distributed consensus protocol guaranteeing safety and liveness across asynchronous-networked state machines provided strictly fewer than f < n/3 replicas exhibit arbitrary Byzantine faults.",
+        "timestamp": 1795855122856,
+        "topics": [
+          "Byzantine Fault-Tolerant State Machine Replication",
+          "UNCERTAIN INFORMATION",
+          "Byzantine"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Byzantine fault tolerance in distributed consensus",
+      "Explain Byzantine"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855122856,
+    "activeTopic": "Byzantine fault tolerance in distributed consensus"
+  },
+  "chk2_CDK_078": {
+    "sessionId": "chk2_CDK_078",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Explain how a closed-loop PID controller stabilizes systems.",
+        "timestamp": 1795855122697,
+        "topics": [
+          "how a closed-loop PID controller stabilizes systems",
+          "PID"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Proportional-Integral-Derivative (PID) Feedback Controller** [UNCERTAIN INFORMATION]\n\nA closed-loop feedback control law computing actuator effort u(t) = K_p e(t) + K_i integral e(tau) d tau + K_d de/dt from tracking error e(t) = r(t) - y(t).",
+        "timestamp": 1795855122698,
+        "topics": [
+          "Proportional-Integral-Derivative",
+          "PID",
+          "Feedback Controller",
+          "UNCERTAIN INFORMATION"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "how a closed-loop PID controller stabilizes systems",
+      "PID"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855122698,
+    "activeTopic": "how a closed-loop PID controller stabilizes systems"
+  },
+  "chk2_CDK_077": {
+    "sessionId": "chk2_CDK_077",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Describe the Chola dynasty maritime and bronze heritage.",
+        "timestamp": 1795855122548,
+        "topics": [
+          "Chola dynasty maritime and bronze heritage",
+          "Describe",
+          "Chola"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**India Heritage: Maurya Empire (Ashoka), Chola Dynasty, Aryabhata, Green Revolution & ISRO Chandrayaan-3** [VERIFIED FACT]\n\nCovers Maurya Emperor Ashoka's Dhamma edicts after Kalinga, the Chola dynasty's maritime trade and Brihadeeswarar heritage, Aryabhata's zero/place-value/pi/trigonometry, M. S. Swaminathan's Green Revolution in wheat/rice, and ISRO's Chandrayaan-3 lunar south pole landing.",
+        "timestamp": 1795855122549,
+        "topics": [
+          "India Heritage",
+          "Maurya Empire",
+          "Ashoka",
+          "Chola Dynasty",
+          "Aryabhata",
+          "Green Revolution",
+          "ISRO Chandrayaan-3",
+          "VERIFIED FACT"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Chola dynasty maritime and bronze heritage",
+      "Describe",
+      "Chola"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855122549,
+    "activeTopic": "Chola dynasty maritime and bronze heritage"
+  },
+  "chk2_CDK_076": {
+    "sessionId": "chk2_CDK_076",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Explain the Green Revolution in India agriculture.",
+        "timestamp": 1795855122365,
+        "topics": [
+          "Green Revolution in India agriculture",
+          "Green Revolution",
+          "India"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**India Heritage: Maurya Empire (Ashoka), Chola Dynasty, Aryabhata, Green Revolution & ISRO Chandrayaan-3** [UNCERTAIN INFORMATION]\n\nCovers Maurya Emperor Ashoka's Dhamma edicts after Kalinga, the Chola dynasty's maritime trade and Brihadeeswarar heritage, Aryabhata's zero/place-value/pi/trigonometry, M. S. Swaminathan's Green Revolution in wheat/rice, and ISRO's Chandrayaan-3 lunar south pole landing.",
+        "timestamp": 1795855122366,
+        "topics": [
+          "India Heritage",
+          "Maurya Empire",
+          "Ashoka",
+          "Chola Dynasty",
+          "Aryabhata",
+          "Green Revolution",
+          "ISRO Chandrayaan-3",
+          "UNCERTAIN INFORMATION"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Green Revolution in India agriculture",
+      "Green Revolution",
+      "India"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855122366,
+    "activeTopic": "Green Revolution in India agriculture"
+  },
+  "chk2_CDK_075": {
+    "sessionId": "chk2_CDK_075",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Describe the Parliament of India Lok Sabha and Rajya Sabha.",
+        "timestamp": 1795855122205,
+        "topics": [
+          "Parliament of India Lok Sabha and Rajya Sabha",
+          "Describe",
+          "Parliament",
+          "India Lok Sabha",
+          "Rajya Sabha"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Constitution of India, Basic Structure Doctrine, Parliament (Lok Sabha & Rajya Sabha) & Currency** [VERIFIED FACT]\n\nThe Constitution of India (enacted Nov 26, 1949; effective Jan 26, 1950), drafted under Chairman Dr. B. R. Ambedkar, establishes Fundamental Rights, a bicameral Parliament (Lok Sabha & Rajya Sabha), the Indian Rupee (INR) currency, and the Supreme Court Basic Structure Doctrine.",
+        "timestamp": 1795855122206,
+        "topics": [
+          "Constitution",
+          "India",
+          "Basic Structure Doctrine",
+          "Parliament",
+          "Lok Sabha",
+          "Rajya Sabha",
+          "Currency",
+          "VERIFIED FACT"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Parliament of India Lok Sabha and Rajya Sabha",
+      "Describe",
+      "Parliament",
+      "India Lok Sabha",
+      "Rajya Sabha"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855122206,
+    "activeTopic": "Parliament of India Lok Sabha and Rajya Sabha"
+  },
+  "chk2_CDK_074": {
+    "sessionId": "chk2_CDK_074",
+    "turns": [
+      {
+        "role": "user",
+        "content": "What was Aryabhata contribution to ancient Indian mathematics?",
+        "timestamp": 1795855122016,
+        "topics": [
+          "Aryabhata",
+          "Indian"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Science, Mathematics, Atomic Energy & Space Achievements of India** [VERIFIED FACT]\n\n# Science, Mathematics, Atomic Energy & Space Research in India ### Ancient Mathematics & Astronomy Concept of Zero as a number and decimal place-value system formalized by Brahmagupta (628 CE). Aryabhata (499 CE) calculated pi to 3.1416, postulated Earth rotates on its axis, and explained solar/lunar eclipses scientifically.",
+        "timestamp": 1795855122017,
+        "topics": [
+          "Science",
+          "Mathematics",
+          "Atomic Energy",
+          "Space Achievements",
+          "India",
+          "VERIFIED FACT",
+          "Space Research",
+          "Ancient Mathematics"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Aryabhata",
+      "Indian"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855122017,
+    "activeTopic": "Aryabhata"
+  },
+  "chk2_CDK_073": {
+    "sessionId": "chk2_CDK_073",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Explain what the Maurya Empire under Ashoka accomplished.",
+        "timestamp": 1795855121858,
+        "topics": [
+          "what the Maurya Empire under Ashoka accomplished",
+          "Maurya Empire",
+          "Ashoka"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**India Heritage: Maurya Empire (Ashoka), Chola Dynasty, Aryabhata, Green Revolution & ISRO Chandrayaan-3** [VERIFIED FACT]\n\nCovers Maurya Emperor Ashoka's Dhamma edicts after Kalinga, the Chola dynasty's maritime trade and Brihadeeswarar heritage, Aryabhata's zero/place-value/pi/trigonometry, M. S. Swaminathan's Green Revolution in wheat/rice, and ISRO's Chandrayaan-3 lunar south pole landing.",
+        "timestamp": 1795855121859,
+        "topics": [
+          "India Heritage",
+          "Maurya Empire",
+          "Ashoka",
+          "Chola Dynasty",
+          "Aryabhata",
+          "Green Revolution",
+          "ISRO Chandrayaan-3",
+          "VERIFIED FACT"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "what the Maurya Empire under Ashoka accomplished",
+      "Maurya Empire",
+      "Ashoka"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855121859,
+    "activeTopic": "what the Maurya Empire under Ashoka accomplished"
+  },
+  "chk2_CDK_072": {
+    "sessionId": "chk2_CDK_072",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Describe the Constitution of India and Dr. B. R. Ambedkar drafting role.",
+        "timestamp": 1795855121676,
+        "topics": [
+          "Constitution of India and Dr",
+          "Describe",
+          "Constitution",
+          "India",
+          "Dr",
+          "Ambedkar"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**The Constitution of India: Sovereign Governance, Rights, Duties, and Basic Structure** [VERIFIED FACT]\n\n# The Constitution of India: Foundations of Constitutional Governance ### Constituent Assembly & Drafting Convened on 9 December 1946; Dr. Rajendra Prasad elected President; Drafting Committee chaired by Dr. B.R. Ambedkar. Drafted over 2 years, 11 months, and 18 days.",
+        "timestamp": 1795855121677,
+        "topics": [
+          "The Constitution",
+          "India",
+          "Sovereign Governance",
+          "Rights",
+          "Duties",
+          "Basic Structure",
+          "VERIFIED FACT",
+          "Foundations"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Constitution of India and Dr",
+      "Describe",
+      "Constitution",
+      "India",
+      "Dr",
+      "Ambedkar"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855121677,
+    "activeTopic": "Constitution of India and Dr"
+  },
+  "chk2_CDK_071": {
+    "sessionId": "chk2_CDK_071",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Describe ISRO Chandrayaan-3 lunar south pole landing.",
+        "timestamp": 1795855121466,
+        "topics": [
+          "ISRO Chandrayaan-3 lunar south pole landing",
+          "Describe ISRO Chandrayaan-3"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**India Heritage: Maurya Empire (Ashoka), Chola Dynasty, Aryabhata, Green Revolution & ISRO Chandrayaan-3** [VERIFIED FACT]\n\nCovers Maurya Emperor Ashoka's Dhamma edicts after Kalinga, the Chola dynasty's maritime trade and Brihadeeswarar heritage, Aryabhata's zero/place-value/pi/trigonometry, M. S. Swaminathan's Green Revolution in wheat/rice, and ISRO's Chandrayaan-3 lunar south pole landing.",
+        "timestamp": 1795855121468,
+        "topics": [
+          "India Heritage",
+          "Maurya Empire",
+          "Ashoka",
+          "Chola Dynasty",
+          "Aryabhata",
+          "Green Revolution",
+          "ISRO Chandrayaan-3",
+          "VERIFIED FACT"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "ISRO Chandrayaan-3 lunar south pole landing",
+      "Describe ISRO Chandrayaan-3"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855121468,
+    "activeTopic": "ISRO Chandrayaan-3 lunar south pole landing"
+  },
+  "chk2_CDK_070": {
+    "sessionId": "chk2_CDK_070",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Explain compound interest versus simple interest.",
+        "timestamp": 1795855121282,
+        "topics": [
+          "compound interest versus simple interest"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Simple vs Compound Interest, Inflation vs Deflation, Fiscal vs Monetary Policy & Global Currencies** [VERIFIED FACT]\n\nSimple interest grows linearly on original principal, whereas compound interest grows exponentially on principal plus accumulated interest; fiscal policy uses government taxes/spending while monetary policy uses central bank interest rates; Japan currency is Yen (JPY).",
+        "timestamp": 1795855121283,
+        "topics": [
+          "Simple",
+          "Compound Interest",
+          "Inflation",
+          "Deflation",
+          "Fiscal",
+          "Monetary Policy",
+          "Global Currencies",
+          "VERIFIED FACT"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "compound interest versus simple interest"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855121283,
+    "activeTopic": "compound interest versus simple interest"
+  },
+  "chk2_CDK_069": {
+    "sessionId": "chk2_CDK_069",
+    "turns": [
+      {
+        "role": "user",
+        "content": "What is Gross Domestic Product (GDP)?",
+        "timestamp": 1795855121114,
+        "topics": [
+          "Gross Domestic Product",
+          "GDP"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"What is Gross Domestic Product (GDP)?\"**.\n\nBecause HI runs an independent 858,368-parameter CPU Transformer without external commercial LLM APIs, ungrounded parametric generation was blocked by HI's coherence & anti-hallucination gate. Live web/academic search was bypassed because HI is in **OFFLINE_INTELLIGENCE** mode; switch to **ONLINE_ACQUISITION** or ingest documents into the Local Knowledge Vault.",
+        "timestamp": 1795855121115,
+        "topics": [
+          "Gross Domestic Product",
+          "INSUFFICIENT EVIDENCE",
+          "GDP",
+          "Because HI",
+          "CPU Transformer",
+          "LLM APIs",
+          "Live",
+          "Local Knowledge Vault"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Gross Domestic Product",
+      "GDP"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855121115,
+    "activeTopic": "Gross Domestic Product"
+  },
+  "chk2_CDK_068": {
+    "sessionId": "chk2_CDK_068",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Explain supply and demand equilibrium in economics.",
+        "timestamp": 1795855120975,
+        "topics": [
+          "supply and demand equilibrium in economics"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Economics: Supply, Demand, GDP, Inflation & Monetary Policy** [UNCERTAIN INFORMATION]\n\nEconomics studies resource allocation: microeconomics models supply-demand equilibrium while macroeconomics tracks GDP, inflation, unemployment, and central banking.",
+        "timestamp": 1795855120976,
+        "topics": [
+          "Economics",
+          "Supply",
+          "Demand",
+          "GDP",
+          "Inflation",
+          "Monetary Policy",
+          "UNCERTAIN INFORMATION"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "supply and demand equilibrium in economics"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855120976,
+    "activeTopic": "supply and demand equilibrium in economics"
+  },
+  "chk2_CDK_067": {
+    "sessionId": "chk2_CDK_067",
+    "turns": [
+      {
+        "role": "user",
+        "content": "Summarize the Industrial Revolution and steam power.",
+        "timestamp": 1795855120800,
+        "topics": [
+          "Summarize",
+          "Industrial Revolution"
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": "**Industrial Revolution & Modern World Transformations (World Wars)** [VERIFIED FACT]\n\nBeginning in 18th-century Britain, mechanization powered by steam engines, coal, iron, and railways transformed agrarian societies into industrial economies.",
+        "timestamp": 1795855120802,
+        "topics": [
+          "Industrial Revolution",
+          "Modern World Transformations",
+          "World Wars",
+          "VERIFIED FACT",
+          "Beginning",
+          "Britain"
+        ]
+      }
+    ],
+    "recentEntities": [
+      "Summarize",
+      "Industrial Revolution"
+    ],
+    "longTermFacts": [],
+    "sessionBindings": {},
+    "updatedAt": 1795855120802,
+    "activeTopic": "Summarize"
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "recordId": "REG02-PHY-CARNOT-SECONDLAW",
+    "shardBucket": "shard_b6",
+    "taxonomyNodeId": "reg02_n_2_4",
+    "exactName": "Second Law of Thermodynamics & Carnot Efficiency Ceiling",
+    "normalizedNameKey": "second law of thermodynamics carnot efficiency ceiling",
+    "contentHashSha256": "60f1469c462b8205336ab99743cd5bdf5c7112c954770227f3d90f201598dc3c",
+    "informationType": "theory",
+    "knowledgeStatus": "established",
+    "subjects": [
+      "Physics",
+      "Thermodynamics",
+      "Engineering"
+    ],
+    "geoCountries": [],
+    "temporalEra": "contemporary",
+    "modalities": [
+      "text",
+      "mathematical_notation"
+    ],
+    "languages": [
+      "en"
+    ],
+    "independentSourceGroupsCount": 1,
+    "claimsCount": 1,
+    "mathematicalCount": 2,
+    "unresolvedQuestionsCount": 0,
+    "missingFieldsCount": 0,
+    "reviewRequired": false,
+    "safetyTier": "public_open",
+    "updatedAt": "2026-12-01T09:03:27.821Z"
+  }
+]

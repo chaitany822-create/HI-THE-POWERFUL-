@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HI 3.0 Source Archive — 9-Part Download</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #050811; color: #e2e8f0; margin: 0; padding: 18px; }
+    .wrap { max-width: 740px; margin: 0 auto; }
+    h1 { font-size: 1.25rem; margin: 0 0 8px; color: #22d3ee; }
+    p { font-size: 0.88rem; color: #94a3b8; line-height: 1.5; }
+    .card { background: #0b1120; border: 1px solid #1e293b; border-radius: 12px; padding: 14px; margin: 12px 0; }
+    .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 0; border-bottom: 1px solid #1e293b; }
+    .row:last-child { border-bottom: none; }
+    .name { font-family: monospace; font-size: 0.9rem; font-weight: 700; color: #f8fafc; }
+    .meta { font-family: monospace; font-size: 0.75rem; color: #94a3b8; word-break: break-all; }
+    .btn { background: #06b6d4; color: #050811; border: none; border-radius: 8px; padding: 9px 14px; font-weight: 700; font-size: 0.85rem; cursor: pointer; text-decoration: none; display: inline-block; }
+    .btn-sec { background: #1e293b; color: #e2e8f0; border: 1px solid #334155; border-radius: 8px; padding: 8px 12px; font-weight: 600; font-size: 0.8rem; cursor: pointer; text-decoration: none; display: inline-block; }
+    .err { background: #450a0a; border: 1px solid #dc2626; color: #fecaca; border-radius: 10px; padding: 10px 12px; font-size: 0.82rem; display: none; margin-bottom: 12px; }
+    .ok { font-family: monospace; font-size: 0.75rem; color: #34d399; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>HI 3.0 Complete Source Archive — 9-Part Downloader</h1>
+    <p>
+      Archive: <code>HI_3.0_COMPLETE_SOURCE.zip</code> (179,978,972 bytes)<br />
+      Original SHA-256: <code>888b1efe94310bf5f983e2c32d093aea48a426aa5479a73c356317ebca8c3691</code><br />
+      Each part streams directly via Express (<code>application/octet-stream</code>, &lt; 20 MB).
+    </p>
+
+    <div id="errorBox" class="err"></div>
+
+    <div class="card">
+      <div class="row">
+        <div>
+          <div class="name">HI_COMPLETE_SOURCE_989.zip</div>
+          <div class="meta">179,930,137 bytes · Exact 989 offline files (Zero Gemini/Cloud) · SHA-256: f8e69f13945cf4cc674318782d8e9dda17d507b1fa38125d4b0aa34b3042477e</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a class="btn" href="/hi-complete-source-989.zip" download="HI_COMPLETE_SOURCE_989.zip">Download 989 ZIP</a>
+          <a class="btn-sec" href="/hi-complete-source-989-manifest.json" download="HI_COMPLETE_SOURCE_989_MANIFEST.json">Manifest</a>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <div class="name">HI_3.0_COMPLETE_SOURCE.zip</div>
+          <div class="meta">179,978,972 bytes · 1,001 original files (includes all 989 extraction manifest files) · SHA-256: 888b1efe94310bf5f983e2c32d093aea48a426aa5479a73c356317ebca8c3691</div>
+        </div>
+        <a class="btn-sec" href="/hi-complete-source.zip" download="HI_3.0_COMPLETE_SOURCE.zip">Download 1001 ZIP</a>
+      </div>
+    </div>
+
+    <div class="card" id="parts"></div>
+
+    <div class="card">
+      <div class="row">
+        <div>
+          <div class="name">HI_3.0_PARTS_SHA256.txt</div>
+          <div class="meta">958 bytes · SHA-256 checksums for parts 1–9</div>
+        </div>
+        <a class="btn-sec" href="/hi-parts-meta/HI_3.0_PARTS_SHA256.txt" download="HI_3.0_PARTS_SHA256.txt">Download Checksums</a>
+      </div>
+      <div class="row">
+        <div>
+          <div class="name">HI_3.0_PARTS_RECONSTRUCTION.txt</div>
+          <div class="meta">3,385 bytes · Android &amp; ChatGPT reconstruction steps</div>
+        </div>
+        <a class="btn-sec" href="/hi-parts-meta/HI_3.0_PARTS_RECONSTRUCTION.txt" download="HI_3.0_PARTS_RECONSTRUCTION.txt">Download Guide</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PARTS = [
+      { num: 1, name: 'HI_3.0_SOURCE.part001', bytes: '20,000,000', sha: 'bbfd7d733c85b21b9e30899b44fa99e908b96b9fda8049c4c7e094067cfcbd83' },
+      { num: 2, name: 'HI_3.0_SOURCE.part002', bytes: '20,000,000', sha: 'e60c61958e5664be3412fffc34ca2e1accb575d6c7bdbb4f3470324de94336fe' },
+      { num: 3, name: 'HI_3.0_SOURCE.part003', bytes: '20,000,000', sha: '3e0ac234d801510e14d4aab77980fa9b791bb286cbd4dd1576adf44df5469f05' },
+      { num: 4, name: 'HI_3.0_SOURCE.part004', bytes: '20,000,000', sha: 'df9df65b5cda6749135e25dbc8c88beb4cfc713cde635895c87243fdbf08dd33' },
+      { num: 5, name: 'HI_3.0_SOURCE.part005', bytes: '20,000,000', sha: '43370d99e04bcd91070ceb147a011790a296d643074c57cdf3a607bd2f03b8b6' },
+      { num: 6, name: 'HI_3.0_SOURCE.part006', bytes: '20,000,000', sha: '9724d9e6c48d5feef58c2043fc35e32074f75a029e9e1b3372b2f75d22860002' },
+      { num: 7, name: 'HI_3.0_SOURCE.part007', bytes: '20,000,000', sha: 'bbc60587126c6e547890390589a8948f9bce841dd7300a5b54f738e2c5083925' },
+      { num: 8, name: 'HI_3.0_SOURCE.part008', bytes: '20,000,000', sha: '32f63d3a02979af665920dce11b776b96780c49b6762a79a1d0900af077774bf' },
+      { num: 9, name: 'HI_3.0_SOURCE.part009', bytes: '19,978,972', sha: '05bd985d216e06bf2ec70298fd7265744e67c1f3fc940ec154e547a633428a58' }
+    ];
+
+    const container = document.getElementById('parts');
+    const errorBox = document.getElementById('errorBox');
+
+    function showError(msg) {
+      errorBox.style.display = 'block';
+      errorBox.textContent = msg;
+    }
+
+    for (const part of PARTS) {
+      const url = '/hi-source-part/' + part.num;
+      const row = document.createElement('div');
+      row.className = 'row';
+      row.innerHTML = `
+        <div>
+          <div class="name">${part.name}</div>
+          <div class="meta">${part.bytes} bytes · SHA-256: ${part.sha}</div>
+          <div class="ok" id="st_${part.num}">Ready (${url})</div>
+        </div>
+        <a class="btn" href="${url}" download="${part.name}">Download Part ${part.num}</a>
+      `;
+      container.appendChild(row);
+
+      const link = row.querySelector('a');
+      const statusEl = row.querySelector('#st_' + part.num);
+      link.addEventListener('click', async () => {
+        statusEl.textContent = 'Starting download for ' + part.name + '...';
+        try {
+          const check = await fetch(url, { method: 'HEAD' });
+          if (!check.ok) {
+            showError('Download endpoint ' + url + ' returned HTTP ' + check.status + '.');
+            statusEl.textContent = 'Error: HTTP ' + check.status;
+          } else {
+            statusEl.textContent = 'Download triggered (' + part.bytes + ' bytes)';
+          }
+        } catch (err) {
+          showError('Network check failed for ' + url + ': ' + (err && err.message ? err.message : String(err)));
+        }
+      });
+    }
+  </script>
+</body>
+</html>

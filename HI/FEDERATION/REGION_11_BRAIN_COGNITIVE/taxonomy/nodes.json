@@ -1,0 +1,62 @@
+[
+  {
+    "nodeId": "reg11_n_11_1",
+    "regionId": "HI-REG-11",
+    "code": "11.1",
+    "name": "Cellular & Systems Neurobiology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Synaptic LTP/LTD plasticity, ion channels, cortical microcircuits.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.185Z"
+  },
+  {
+    "nodeId": "reg11_n_11_2",
+    "regionId": "HI-REG-11",
+    "code": "11.2",
+    "name": "Perception, Memory, Attention & Decision Cognitive Models",
+    "parentId": null,
+    "depth": 0,
+    "description": "Working memory limits, cognitive load, predictive coding hypotheses.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.185Z"
+  },
+  {
+    "nodeId": "reg11_n_11_3",
+    "regionId": "HI-REG-11",
+    "code": "11.3",
+    "name": "Language Processing, Motor Control & Computational Neuroscience",
+    "parentId": null,
+    "depth": 0,
+    "description": "Hodgkin-Huxley biophysics, motor internal models, developmental trajectories.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.185Z"
+  }
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "nodeId": "reg01_n_1_1",
+    "regionId": "HI-REG-01",
+    "code": "1.1",
+    "name": "Linear Algebra, Matrix Theory & Multilinear Structures",
+    "parentId": null,
+    "depth": 0,
+    "description": "Scalars, vectors, matrices, tensors, operators, subspaces, eigenvalues, SVD and stability.",
+    "atomizationAxes": [
+      "Formal Definitions",
+      "Mathematical Properties",
+      "Operations",
+      "Theorems",
+      "Proofs",
+      "Algorithms",
+      "Applications",
+      "Numerical Stability",
+      "Limitations",
+      "Open Problems"
+    ],
+    "childNodeIds": [
+      "reg01_n_1_1_1"
+    ],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.173Z"
+  },
+  {
+    "nodeId": "reg01_n_1_1_1",
+    "regionId": "HI-REG-01",
+    "code": "1.1.1",
+    "name": "Matrix Decompositions (SVD, QR, LU, Cholesky)",
+    "parentId": "reg01_n_1_1",
+    "depth": 1,
+    "description": "Factorizations, proofs, numerical conditioning & applications.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.173Z"
+  },
+  {
+    "nodeId": "reg01_n_1_2",
+    "regionId": "HI-REG-01",
+    "code": "1.2",
+    "name": "Abstract Algebra, Rings, Fields, Lattices & Category Theory",
+    "parentId": null,
+    "depth": 0,
+    "description": "Groups, Galois fields, modules, Hopf algebras, functors, natural transformations.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.173Z"
+  },
+  {
+    "nodeId": "reg01_n_1_3",
+    "regionId": "HI-REG-01",
+    "code": "1.3",
+    "name": "Differential Geometry, Manifolds & Topology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Topological invariants, Riemannian curvature, Lie groups, homology and algebraic geometry.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.173Z"
+  },
+  {
+    "nodeId": "reg01_n_1_4",
+    "regionId": "HI-REG-01",
+    "code": "1.4",
+    "name": "Calculus, Real/Complex/Functional Analysis & PDEs",
+    "parentId": null,
+    "depth": 0,
+    "description": "Measure theory, Banach & Hilbert spaces, Sobolev spaces, spectral theory.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.173Z"
+  },
+  {
+    "nodeId": "reg01_n_1_5",
+    "regionId": "HI-REG-01",
+    "code": "1.5",
+    "name": "Probability, Statistics, Combinatorics, Hypergraphs & Logic",
+    "parentId": null,
+    "depth": 0,
+    "description": "Measure-theoretic probability, stochastic calculus, Ramsey/hypergraph theory, Goedel/model theory.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.173Z"
+  },
+  {
+    "nodeId": "reg01_n_1_6",
+    "regionId": "HI-REG-01",
+    "code": "1.6",
+    "name": "Optimization, Numerical Mathematics & Mathematical Physics",
+    "parentId": null,
+    "depth": 0,
+    "description": "Convex duality, KKT, variational calculus, integrable systems & emerging math.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.173Z"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-12",
+  "codeName": "HUMAN_HISTORY_CIVILIZATION",
+  "title": "REGION 12 — Human History and Civilization",
+  "idPrefix": "REG12-",
+  "coupledLegacySystem": "HI-UKA",
+  "recordsCount": 0,
+  "entitiesCount": 0,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 3,
+  "updatedAt": "2026-12-01T09:03:27.838Z"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "entityId": "REG10-ENT-hi_independent_ask_ai_pipeline",
+    "regionId": "HI-REG-10",
+    "entityType": "software_system",
+    "canonicalName": "HI Independent Ask AI Pipeline",
+    "aliases": [],
+    "attributes": {},
+    "temporalValidity": {
+      "era": "contemporary",
+      "asOfDate": "2026-11-23",
+      "isTimeDependent": false
+    },
+    "provenanceSourceIds": [
+      "src_hi_arch_audit"
+    ],
+    "recordIds": [
+      "REG10-AI-SCALING-NEUROSYM"
+    ],
+    "updatedAt": "2026-12-01T09:03:27.825Z"
+  }
+]

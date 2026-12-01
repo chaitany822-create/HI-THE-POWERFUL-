@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-16",
+  "codeName": "PHILOSOPHY_LOGIC_EPISTEMOLOGY",
+  "title": "REGION 16 — Philosophy, Logic and Epistemology",
+  "idPrefix": "REG16-",
+  "coupledLegacySystem": "HI-UKA",
+  "recordsCount": 0,
+  "entitiesCount": 0,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 3,
+  "updatedAt": "2026-12-01T09:03:27.840Z"
+}

@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "config": {
+    "modelName": "HI-Micro-Native",
+    "presetId": "micro",
+    "vocabSize": 1024,
+    "dModel": 128,
+    "nLayers": 4,
+    "nHeads": 4,
+    "dFf": 384,
+    "maxSeqLen": 72,
+    "posEncoding": "rope",
+    "seed": 202604
+  },
+  "parameterCount": 792832,
+  "adamStep": 17,
+  "manifest": [
+    {
+      "name": "wte",
+      "offset": 0,
+      "length": 131072
+    },
+    {
+      "name": "b0.ln1Gamma",
+      "offset": 131072,
+      "length": 128
+    },
+    {
+      "name": "b0.ln1Beta",
+      "offset": 131200,
+      "length": 128
+    },
+    {
+      "name": "b0.wqkv",
+      "offset": 131328,
+      "length": 49152
+    },
+    {
+      "name": "b0.bqkv",
+      "offset": 180480,
+      "length": 384
+    },
+    {
+      "name": "b0.wo",
+      "offset": 180864,
+      "length": 16384
+    },
+    {
+      "name": "b0.bo",
+      "offset": 197248,
+      "length": 128
+    },
+    {
+      "name": "b0.ln2Gamma",
+      "offset": 197376,
+      "length": 128
+    },
+    {
+      "name": "b0.ln2Beta",
+      "offset": 197504,
+      "length": 128
+    },
+    {
+      "name": "b0.fc1",
+      "offset": 197632,
+      "length": 49152
+    },
+    {
+      "name": "b0.bfc1",
+      "offset": 246784,
+      "length": 384
+    },
+    {
+      "name": "b0.fc2",
+      "offset": 247168,
+      "length": 49152
+    },
+    {
+      "name": "b0.bfc2",
+      "offset": 296320,
+      "length": 128
+    },
+    {
+      "name": "b1.ln1Gamma",
+      "offset": 296448,
+      "length": 128
+    },
+    {
+      "name": "b1.ln1Beta",
+      "offset": 296576,
+      "length": 128
+    },
+    {
+      "name": "b1.wqkv",
+      "offset": 296704,
+      "length": 49152
+    },
+    {
+      "name": "b1.bqkv",
+      "offset": 345856,
+      "length": 384
+    },
+    {
+      "name": "b1.wo",
+      "offset": 346240,
+      "length": 16384
+    },
+    {
+      "name": "b1.bo",
+      "offset": 362624,
+      "length": 128
+    },
+    {
+      "name": "b1.ln2Gamma",
+      "offset": 362752,
+      "length": 128
+    },
+    {
+      "name": "b1.ln2Beta",
+      "offset": 362880,
+      "length": 128
+    },
+    {
+      "name": "b1.fc1",
+      "offset": 363008,
+      "length": 49152
+    },
+    {
+      "name": "b1.bfc1",
+      "offset": 412160,
+      "length": 384
+    },
+    {
+      "name": "b1.fc2",
+      "offset": 412544,
+      "length": 49152
+    },
+    {
+      "name": "b1.bfc2",
+      "offset": 461696,
+      "length": 128
+    },
+    {
+      "name": "b2.ln1Gamma",
+      "offset": 461824,
+      "length": 128
+    },
+    {
+      "name": "b2.ln1Beta",
+      "offset": 461952,
+      "length": 128
+    },
+    {
+      "name": "b2.wqkv",
+      "offset": 462080,
+      "length": 49152
+    },
+    {
+      "name": "b2.bqkv",
+      "offset": 511232,
+      "length": 384
+    },
+    {
+      "name": "b2.wo",
+      "offset": 511616,
+      "length": 16384
+    },
+    {
+      "name": "b2.bo",
+      "offset": 528000,
+      "length": 128
+    },
+    {
+      "name": "b2.ln2Gamma",
+      "offset": 528128,
+      "length": 128
+    },
+    {
+      "name": "b2.ln2Beta",
+      "offset": 528256,
+      "length": 128
+    },
+    {
+      "name": "b2.fc1",
+      "offset": 528384,
+      "length": 49152
+    },
+    {
+      "name": "b2.bfc1",
+      "offset": 577536,
+      "length": 384
+    },
+    {
+      "name": "b2.fc2",
+      "offset": 577920,
+      "length": 49152
+    },
+    {
+      "name": "b2.bfc2",
+      "offset": 627072,
+      "length": 128
+    },
+    {
+      "name": "b3.ln1Gamma",
+      "offset": 627200,
+      "length": 128
+    },
+    {
+      "name": "b3.ln1Beta",
+      "offset": 627328,
+      "length": 128
+    },
+    {
+      "name": "b3.wqkv",
+      "offset": 627456,
+      "length": 49152
+    },
+    {
+      "name": "b3.bqkv",
+      "offset": 676608,
+      "length": 384
+    },
+    {
+      "name": "b3.wo",
+      "offset": 676992,
+      "length": 16384
+    },
+    {
+      "name": "b3.bo",
+      "offset": 693376,
+      "length": 128
+    },
+    {
+      "name": "b3.ln2Gamma",
+      "offset": 693504,
+      "length": 128
+    },
+    {
+      "name": "b3.ln2Beta",
+      "offset": 693632,
+      "length": 128
+    },
+    {
+      "name": "b3.fc1",
+      "offset": 693760,
+      "length": 49152
+    },
+    {
+      "name": "b3.bfc1",
+      "offset": 742912,
+      "length": 384
+    },
+    {
+      "name": "b3.fc2",
+      "offset": 743296,
+      "length": 49152
+    },
+    {
+      "name": "b3.bfc2",
+      "offset": 792448,
+      "length": 128
+    },
+    {
+      "name": "lnFGamma",
+      "offset": 792576,
+      "length": 128
+    },
+    {
+      "name": "lnFBeta",
+      "offset": 792704,
+      "length": 128
+    }
+  ],
+  "savedAt": "2026-11-16T11:35:09.239Z",
+  "stage": "stage1b-continued-pretrain",
+  "valLoss": 6.8343,
+  "perplexity": 929.18
+}

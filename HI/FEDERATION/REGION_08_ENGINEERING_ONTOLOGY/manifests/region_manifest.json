@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-08",
+  "codeName": "UNIVERSAL_ENGINEERING_ONTOLOGY",
+  "title": "REGION 08 — Universal Engineering Ontology (Preserves & Expands HI-UEO)",
+  "idPrefix": "REG08-",
+  "coupledLegacySystem": "HI-UEO",
+  "recordsCount": 0,
+  "entitiesCount": 0,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 3,
+  "updatedAt": "2026-12-01T09:03:27.835Z"
+}

@@ -1,0 +1,167 @@
+{
+  "executedAt": "2026-11-28T08:45:46.509Z",
+  "phaseTag": "final",
+  "uniquenessVerified": true,
+  "totalCases": 525,
+  "passedCases": 517,
+  "failedCases": 8,
+  "overallAccuracyPct": 98.48,
+  "geminiAskAiInvocations": 0,
+  "elapsedMs": 35578,
+  "categories": [
+    {
+      "category": "command_following",
+      "total": 105,
+      "passed": 105,
+      "failed": 0,
+      "accuracyPct": 100,
+      "avgLatencyMs": 3.73,
+      "topFailureReasons": []
+    },
+    {
+      "category": "semantic_understanding",
+      "total": 105,
+      "passed": 101,
+      "failed": 4,
+      "accuracyPct": 96.19,
+      "avgLatencyMs": 87.29,
+      "topFailureReasons": [
+        {
+          "reason": "Follow-up missed expected concepts: closest, inner, planet, mercury",
+          "count": 1
+        },
+        {
+          "reason": "Missing contrastive tokens: equator, meridian, north, east",
+          "count": 1
+        },
+        {
+          "reason": "Missing contrastive tokens: away, toward, heart, blood",
+          "count": 1
+        },
+        {
+          "reason": "Missing contrastive tokens: motion, position, kinetic, potential",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "category": "pattern_recognition",
+      "total": 105,
+      "passed": 103,
+      "failed": 2,
+      "accuracyPct": 98.1,
+      "avgLatencyMs": 69.18,
+      "topFailureReasons": [
+        {
+          "reason": "Expected next term 108",
+          "count": 1
+        },
+        {
+          "reason": "Expected next term 239",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "category": "math_and_logic",
+      "total": 105,
+      "passed": 105,
+      "failed": 0,
+      "accuracyPct": 100,
+      "avgLatencyMs": 63.15,
+      "topFailureReasons": []
+    },
+    {
+      "category": "cross_domain_knowledge",
+      "total": 105,
+      "passed": 103,
+      "failed": 2,
+      "accuracyPct": 98.1,
+      "avgLatencyMs": 114.66,
+      "topFailureReasons": [
+        {
+          "reason": "Missing science concepts: troposphere, stratosphere, ozone",
+          "count": 1
+        },
+        {
+          "reason": "Missing domain facts: goods, services, market value, economy",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "sampleFailures": [
+    {
+      "id": "SEM_043",
+      "category": "semantic_understanding",
+      "subcategory": "pronoun_and_elliptical_followup",
+      "prompt": "How close is it to the Sun compared to Earth?",
+      "reason": "Follow-up missed expected concepts: closest, inner, planet, mercury",
+      "routingDecision": "ask_ai_federated_knowledge",
+      "outputPreview": "**Astronomy, Solar System, Stars & Black Holes** [CONFLICT DETECTED] 5 days, and collapses massive stars beyond the Tolman-Oppenheimer-Volkoff limit into black holes. Earth orbits "
+    },
+    {
+      "id": "SEM_069",
+      "category": "semantic_understanding",
+      "subcategory": "disambiguation_and_contrast",
+      "prompt": "Compare latitude and longitude.",
+      "reason": "Missing contrastive tokens: equator, meridian, north, east",
+      "routingDecision": "ask_ai_offline_insufficient_evidence",
+      "outputPreview": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"Compare latitude and longitude.\"**. Because HI runs an independent 858,368-parameter CPU Transformer without external"
+    },
+    {
+      "id": "SEM_071",
+      "category": "semantic_understanding",
+      "subcategory": "disambiguation_and_contrast",
+      "prompt": "Compare arteries and veins.",
+      "reason": "Missing contrastive tokens: away, toward, heart, blood",
+      "routingDecision": "ask_ai_offline_insufficient_evidence",
+      "outputPreview": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"Compare arteries and veins.\"**. Because HI runs an independent 858,368-parameter CPU Transformer without external com"
+    },
+    {
+      "id": "SEM_075",
+      "category": "semantic_understanding",
+      "subcategory": "disambiguation_and_contrast",
+      "prompt": "Contrast kinetic and potential energy.",
+      "reason": "Missing contrastive tokens: motion, position, kinetic, potential",
+      "routingDecision": "ask_ai_federated_knowledge",
+      "outputPreview": "**Chemical reaction** [VERIFIED FACT] or liquid phases. In contrast, in endothermic reactions, heat is consumed from the environment. This can occur by increasing the entropy of th"
+    },
+    {
+      "id": "PAT_036",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "Find next term in recurrence: 1, 2, 4, 8, 15, 29, 56, ?",
+      "reason": "Expected next term 108",
+      "routingDecision": "ask_ai_offline_insufficient_evidence",
+      "outputPreview": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"Find next term in recurrence: 1, 2, 4, 8, 15, 29, 56,?\"**. Because HI runs an independent 858,368-parameter CPU Trans"
+    },
+    {
+      "id": "PAT_045",
+      "category": "pattern_recognition",
+      "subcategory": "geometric_and_linear_recurrence",
+      "prompt": "Find next in recurrence: 2, 3, 7, 17, 41, 99, ?",
+      "reason": "Expected next term 239",
+      "routingDecision": "ask_ai_offline_insufficient_evidence",
+      "outputPreview": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"Find next in recurrence: 2, 3, 7, 17, 41, 99,?\"**. Because HI runs an independent 858,368-parameter CPU Transformer w"
+    },
+    {
+      "id": "CDK_039",
+      "category": "cross_domain_knowledge",
+      "subcategory": "natural_sciences",
+      "prompt": "Explain Earth atmospheric layers.",
+      "reason": "Missing science concepts: troposphere, stratosphere, ozone",
+      "routingDecision": "ask_ai_federated_knowledge",
+      "outputPreview": "**Why the Sky Is Blue: Rayleigh Scattering & Atmospheric Optics** [CONFLICT DETECTED] Earth's daytime sky appears blue because atmospheric N2 and O2 molecules scatter short-wavelen"
+    },
+    {
+      "id": "CDK_069",
+      "category": "cross_domain_knowledge",
+      "subcategory": "cs_history_india_econ",
+      "prompt": "What is Gross Domestic Product (GDP)?",
+      "reason": "Missing domain facts: goods, services, market value, economy",
+      "routingDecision": "ask_ai_offline_insufficient_evidence",
+      "outputPreview": "**[INSUFFICIENT EVIDENCE]** No verified match was found for **\"What is Gross Domestic Product (GDP)?\"**. Because HI runs an independent 858,368-parameter CPU Transformer without ex"
+    }
+  ]
+}

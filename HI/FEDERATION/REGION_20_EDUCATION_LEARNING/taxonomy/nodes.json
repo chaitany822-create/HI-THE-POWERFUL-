@@ -1,0 +1,42 @@
+[
+  {
+    "nodeId": "reg20_n_20_1",
+    "regionId": "HI-REG-20",
+    "code": "20.1",
+    "name": "Learning Sciences, Memory Retention & Mastery Pedagogy",
+    "parentId": null,
+    "depth": 0,
+    "description": "Spaced repetition, retrieval practice, scaffolding, cognitive load balancing.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.193Z"
+  },
+  {
+    "nodeId": "reg20_n_20_2",
+    "regionId": "HI-REG-20",
+    "code": "20.2",
+    "name": "Curriculum Architecture & Psychometric Assessment",
+    "parentId": null,
+    "depth": 0,
+    "description": "Item response theory, foundational K-12 STEM & multilingual literacy.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.193Z"
+  }
+]

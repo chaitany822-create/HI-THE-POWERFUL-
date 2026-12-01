@@ -1,0 +1,31 @@
+{
+  "docId": "doc_gov_intl_open_da_6b7660a80b",
+  "title": "WHO Global Health Observatory Indicators (Open OData)",
+  "subjectDirectory": "MEDICINE",
+  "sourceName": "NASA, World Bank, WHO & data.gov.in Open APIs",
+  "url": "https://ghoapi.azureedge.net/api/Indicator?$top=12",
+  "licence": "CC-BY-IGO (WHO)",
+  "extractedTextPath": "HI/KNOWLEDGE_VAULT/MEDICINE/EXTRACTED_TEXT/who_global_health_observatory_indicators_ope_doc_gov_intl_open_da.txt",
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "chunkId": "doc_gov_intl_open_da_6b7660a80b_c0",
+      "docId": "doc_gov_intl_open_da_6b7660a80b",
+      "chunkIndex": 0,
+      "totalChunks": 1,
+      "title": "WHO Global Health Observatory Indicators (Open OData)",
+      "subjectDir": "MEDICINE",
+      "subject": "MEDICINE",
+      "sourceId": "gov_intl_open_data",
+      "sourceName": "NASA, World Bank, WHO & data.gov.in Open APIs",
+      "author": "NASA, World Bank, WHO & data.gov.in Open APIs",
+      "publicationDate": "2024-2026",
+      "licence": "CC-BY-IGO (WHO)",
+      "url": "https://ghoapi.azureedge.net/api/Indicator?$top=12",
+      "extractedTextPath": "HI/KNOWLEDGE_VAULT/MEDICINE/EXTRACTED_TEXT/who_global_health_observatory_indicators_ope_doc_gov_intl_open_da.txt",
+      "headingHint": "WHO Global Health Observatory Indicators (Open OData)",
+      "wordCount": 41,
+      "text": "@odata.context: https://ghoapi.azureedge.net/api/$metadata#Indicator IndicatorCode: ABORTION_ADMISSIONS IndicatorName: Abortion admissions per 1000 women of reproductive age Language: EN IndicatorCode: Adult_curr_cig_smoking IndicatorName: Archived, see TOBACCO_INDICATOR IndicatorCode: Adult_curr_e-cig IndicatorCode: Adult_curr_smokeless IndicatorCode: Adult_curr_tob_smoking IndicatorCode: Adult_curr_tob_use IndicatorCode: Adult_daily_cig_smoking IndicatorCode: Adult_daily_e-cig IndicatorCode: Adult_daily_smokeless IndicatorCode: Adult_daily_tob_smoking IndicatorCode: Adult_daily_tob_use IndicatorCode: Adult_nonsmoked_age_grp"
+    }
+  ]
+}

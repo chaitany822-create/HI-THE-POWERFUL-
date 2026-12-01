@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-10",
+  "codeName": "ARTIFICIAL_INTELLIGENCE_SCIENCE",
+  "title": "REGION 10 — Artificial Intelligence and Intelligence Science",
+  "idPrefix": "REG10-",
+  "coupledLegacySystem": "HI-UEO",
+  "recordsCount": 1,
+  "entitiesCount": 1,
+  "relationshipsCount": 0,
+  "taxonomyNodesCount": 3,
+  "updatedAt": "2026-12-01T09:03:27.836Z"
+}

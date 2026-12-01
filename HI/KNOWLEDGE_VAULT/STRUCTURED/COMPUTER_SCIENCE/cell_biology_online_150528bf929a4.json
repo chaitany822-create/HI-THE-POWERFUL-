@@ -1,0 +1,24 @@
+{
+  "docId": "online_150528bf929a4f",
+  "title": "Cell (biology)",
+  "subjectDirectory": "COMPUTER_SCIENCE",
+  "subject": "Compare prokaryotic and eukaryotic cell structures",
+  "language": "en",
+  "wordCount": 90,
+  "headings": [
+    "Cell (biology)"
+  ],
+  "definitions": [
+    "Cell (biology). Eukaryotic cells possess a membrane-bound nucleus, and prokaryotic cells lack a nucleus but have a nucleoid region. Prokaryotes are single-celled organisms."
+  ],
+  "equations": [],
+  "tables": [],
+  "codeBlocks": [],
+  "examples": [],
+  "references": [
+    "Cell (biology) — https://en.wikipedia.org/wiki/Cell_(biology)",
+    "Eukaryotic chromosome structure — https://en.wikipedia.org/wiki/Eukaryotic_chromosome_structure",
+    "Eukaryotic ribosome — https://en.wikipedia.org/wiki/Eukaryotic_ribosome",
+    "Mitochondria — https://en.wikipedia.org/wiki/Mitochondria"
+  ]
+}

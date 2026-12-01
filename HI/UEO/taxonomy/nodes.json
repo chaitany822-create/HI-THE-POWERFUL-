@@ -1,0 +1,763 @@
+[
+  {
+    "nodeId": "ueo_A_mathematical_structures",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "A",
+    "name": "Mathematical Structures",
+    "parentId": null,
+    "depth": 0,
+    "description": "Algebraic, topological, geometric, differential, and relational objects forming formal structural foundations.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [
+      "ueo_A_linear_multilinear",
+      "ueo_A_algebraic_structures",
+      "ueo_A_manifolds_spaces",
+      "ueo_A_relational_graphs"
+    ],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_A_linear_multilinear",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "A.1",
+    "name": "Linear & Multilinear Objects",
+    "parentId": "ueo_A_mathematical_structures",
+    "depth": 1,
+    "description": "Scalars, vectors, matrices, tensors, multivectors, quaternions, and octonions.",
+    "expansionAxes": [
+      "Matrices",
+      "Tensors",
+      "Vectors",
+      "Scalars",
+      "Multivectors",
+      "Quaternions",
+      "Octonions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_A_algebraic_structures",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "A.2",
+    "name": "Abstract Algebraic Structures",
+    "parentId": "ueo_A_mathematical_structures",
+    "depth": 1,
+    "description": "Groups, rings, fields, modules, algebras, lattices, and category-theoretic structures.",
+    "expansionAxes": [
+      "Groups",
+      "Rings",
+      "Fields",
+      "Modules",
+      "Algebras",
+      "Lattices",
+      "Categories"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_A_manifolds_spaces",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "A.3",
+    "name": "Manifolds, Topological & Metric Spaces",
+    "parentId": "ueo_A_mathematical_structures",
+    "depth": 1,
+    "description": "Topological spaces, metric spaces, smooth/Riemannian manifolds, differential & geometric structures.",
+    "expansionAxes": [
+      "Manifolds",
+      "Topological Spaces",
+      "Metric Spaces",
+      "Differential Structures",
+      "Geometric Structures"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_A_relational_graphs",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "A.4",
+    "name": "Graphs, Hypergraphs & Combinatorial Structures",
+    "parentId": "ueo_A_mathematical_structures",
+    "depth": 1,
+    "description": "Directed/undirected graphs, weighted multigraphs, hypergraphs, simplicial complexes.",
+    "expansionAxes": [
+      "Graphs",
+      "Hypergraphs",
+      "Simplicial Complexes",
+      "Spectral Graph Properties"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_B_spatial_structural_systems",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "B",
+    "name": "Spatial and Structural Systems",
+    "parentId": null,
+    "depth": 0,
+    "description": "Discretizations, coordinate frames, meshes, partitions, and geometric decompositions.",
+    "expansionAxes": [
+      "Grids",
+      "Meshes",
+      "Voronoi & Delaunay",
+      "Spatial Partitions",
+      "Graph Embeddings"
+    ],
+    "childNodeIds": [
+      "ueo_B_grids_meshes",
+      "ueo_B_geometric_partitions"
+    ],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_B_grids_meshes",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "B.1",
+    "name": "Grids, Coordinate Systems & Meshes",
+    "parentId": "ueo_B_spatial_structural_systems",
+    "depth": 1,
+    "description": "Cartesian, polar, spherical, adaptive, hierarchical grids, structured/unstructured meshes, and lattices.",
+    "expansionAxes": [
+      "Cartesian Grids",
+      "Polar Grids",
+      "Spherical Grids",
+      "Adaptive Grids",
+      "Hierarchical Grids",
+      "Meshes"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_B_geometric_partitions",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "B.2",
+    "name": "Spatial Partitions & Geometric Decompositions",
+    "parentId": "ueo_B_spatial_structural_systems",
+    "depth": 1,
+    "description": "Voronoi tessellations, Delaunay triangulations, KD-trees, octrees, BVH, graph embeddings.",
+    "expansionAxes": [
+      "Voronoi Structures",
+      "Delaunay Structures",
+      "Spatial Partitions",
+      "Trees & Networks",
+      "Graph Embeddings"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_C_computational_structures",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "C",
+    "name": "Computational Structures",
+    "parentId": null,
+    "depth": 0,
+    "description": "Data representations, execution/dependency graphs, distributed structures, memory & VM architectures.",
+    "expansionAxes": [
+      "Sequential Structures",
+      "Hierarchical & Indexed Structures",
+      "Execution & Dependency Graphs",
+      "Memory & ISA"
+    ],
+    "childNodeIds": [
+      "ueo_C_core_data_structures",
+      "ueo_C_execution_vm_arch"
+    ],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_C_core_data_structures",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "C.1",
+    "name": "Core Memory & Indexed Data Structures",
+    "parentId": "ueo_C_computational_structures",
+    "depth": 1,
+    "description": "Arrays, multidimensional arrays, linked lists, stacks, queues, heaps, hash tables, trees, graphs.",
+    "expansionAxes": [
+      "Arrays & Tensors in RAM",
+      "Stacks/Queues/Heaps",
+      "Hash Tables",
+      "Balanced & Prefix Trees"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_C_execution_vm_arch",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "C.2",
+    "name": "Computational Graphs, Memory & Execution Architectures",
+    "parentId": "ueo_C_computational_structures",
+    "depth": 1,
+    "description": "Computational graphs, execution DAGs, dependency graphs, distributed CRDTs, memory hierarchies, ISAs, virtual machines.",
+    "expansionAxes": [
+      "Computational & Dependency Graphs",
+      "Distributed Data Structures",
+      "Memory Architectures",
+      "Instruction Sets & VMs"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_D_math_operations_transforms",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "D",
+    "name": "Mathematical Operations and Transformations",
+    "parentId": null,
+    "depth": 0,
+    "description": "Decompositions, spectral transforms, differential/integral operators, coordinate transforms & numerical methods.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [
+      "ueo_D_decompositions",
+      "ueo_D_spectral_operators"
+    ],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_D_decompositions",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "D.1",
+    "name": "Matrix & Tensor Decompositions",
+    "parentId": "ueo_D_math_operations_transforms",
+    "depth": 1,
+    "description": "SVD, QR, LU, Cholesky, Eigendecomposition, CP/Tucker/Tensor-Train decompositions.",
+    "expansionAxes": [
+      "Singular Value Decomposition",
+      "QR & Cholesky",
+      "Eigendecomposition",
+      "Tucker & CP Tensor Decompositions"
+    ],
+    "childNodeIds": [
+      "ueo_D_svd_branch"
+    ],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_D_svd_branch",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "D.1.1",
+    "name": "Singular Value Decomposition (SVD)",
+    "parentId": "ueo_D_decompositions",
+    "depth": 2,
+    "description": "Factorization A = U * Sigma * V^T into orthogonal subspaces and singular values.",
+    "expansionAxes": [
+      "Algorithms",
+      "Numerical Stability",
+      "Applications",
+      "Research Problems"
+    ],
+    "childNodeIds": [
+      "ueo_D_1_1_randomized_subspace_svd_meth_aee1"
+    ],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_D_spectral_operators",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "D.2",
+    "name": "Spectral Transforms & Differential/Integral Operators",
+    "parentId": "ueo_D_math_operations_transforms",
+    "depth": 1,
+    "description": "Fourier transforms (FFT/DFT), Wavelet transforms, Laplace transforms, PDE differential/integral operators.",
+    "expansionAxes": [
+      "Fourier Transforms",
+      "Wavelet Transforms",
+      "Laplace Transforms",
+      "Differential & Integral Operators"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_E_computer_science_engineering",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "E",
+    "name": "Computer Science & Computing Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "Algorithms, compilers, OS, distributed consensus, databases, formal verification, computer architecture.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_F_electrical_electronics",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "F",
+    "name": "Electrical & Electronics Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "Circuits, power electronics, VLSI semiconductor devices, electromagnetics, RF & signal processing hardware.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_G_mechanical_engineering",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "G",
+    "name": "Mechanical Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "Kinematics, solid mechanics, thermodynamics, fluid dynamics, heat transfer, tribology, machine design.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_H_civil_structural",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "H",
+    "name": "Civil & Structural Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "Structural analysis, finite-element trusses/frames, geotechnics, hydraulics, bridge & seismic resilience.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_I_aerospace_engineering",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "I",
+    "name": "Aerospace Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "Aerodynamics, compressible flow, orbital astrodynamics, propulsion, flight stability & avionics.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_J_chemical_engineering",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "J",
+    "name": "Chemical Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "Reaction kinetics, transport phenomena, separation processes, catalysis, process control & reactor design.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_K_materials_science",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "K",
+    "name": "Materials Science & Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "Crystallography, phase diagrams, composites, superconductors, polymers, failure fatigue & nanomaterials.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_L_robotics_automation",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "L",
+    "name": "Robotics & Automation",
+    "parentId": null,
+    "depth": 0,
+    "description": "Forward/inverse kinematics, SLAM, motion planning, compliant actuators, industrial & autonomous robotics.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_M_control_cybernetics",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "M",
+    "name": "Control Engineering & Cybernetics",
+    "parentId": null,
+    "depth": 0,
+    "description": "Feedback loops, PID/LQR/MPC, Lyapunov stability, Kalman state estimation, adaptive & nonlinear control.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_N_information_communication",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "N",
+    "name": "Information & Communication Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "Shannon information theory, error-correcting codes, modulation, networking protocols, optical & wireless systems.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_O_neural_computational_arch",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "O",
+    "name": "Neural & Computational Architectures",
+    "parentId": null,
+    "depth": 0,
+    "description": "Transformers, attention kernels, state-space models, sparse MoE routing, KV caching, quantization, neuromorphic hardware.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_P_ai_engineering",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "P",
+    "name": "Artificial Intelligence Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "Training pipelines, optimization (AdamW/SGD), contrastive representation learning, neuro-symbolic verification, alignment.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_Q_quantum_engineering",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "Q",
+    "name": "Quantum Computing & Quantum Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "Qubit Hamiltonians, quantum gates, QFT, Shor/Grover algorithms, surface-code QEC, cryogenic microwave control.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_R_scientific_computing",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "R",
+    "name": "Scientific Computing & Simulation",
+    "parentId": null,
+    "depth": 0,
+    "description": "FEM/FVM/CFD solvers, ODE/PDE integrators, Monte Carlo methods, molecular dynamics, uncertainty quantification.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_S_systems_engineering",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "S",
+    "name": "Systems Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "Requirements decomposition, fault-tree/FMEA reliability, formal specification, MBSE, lifecycle verification.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_T_energy_power_engineering",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "T",
+    "name": "Energy & Power Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "AC/DC grids, synchronous generators, nuclear thermal loops, photovoltaics, grid-scale storage & microgrids.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_U_biomedical_engineering",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "U",
+    "name": "Biomedical Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "Medical imaging reconstruction, biomechanics, physiological control modeling, biosensors, microfluidic diagnostics.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_V_manufacturing_industrial",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "V",
+    "name": "Manufacturing & Industrial Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "CNC/additive fabrication, statistical process control, supply chain scheduling, digital twins, cleanroom metrology.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_W_optimization_operations",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "W",
+    "name": "Optimization & Operations Research",
+    "parentId": null,
+    "depth": 0,
+    "description": "Linear/convex/integer programming, interior-point & simplex methods, duality, queueing & stochastic optimization.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_X_complex_systems",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "X",
+    "name": "Complex Systems & Nonlinear Dynamics",
+    "parentId": null,
+    "depth": 0,
+    "description": "Dynamical bifurcations, chaos attractors, self-organizing criticality, multi-agent systems & network resilience.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_Y_emerging_theoretical_eng",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "Y",
+    "name": "Emerging & Theoretical Engineering",
+    "parentId": null,
+    "depth": 0,
+    "description": "DNA/molecular computing, metamaterials, programmable matter, topological photonics & bio-hybrid transducers.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_Z_discovered_eng_territories",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "Z",
+    "name": "Discovered Engineering & Computational Territories",
+    "parentId": null,
+    "depth": 0,
+    "description": "Open frontier root holding newly discovered engineering subdisciplines generated via verified recursive expansion.",
+    "expansionAxes": [
+      "Structures & Formal Objects",
+      "Governing Principles & Proofs",
+      "Algorithms & Computational Methods",
+      "Engineering Implementations",
+      "Failure Modes & Limitations",
+      "Open Research Problems"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-22T17:34:24.619Z"
+  },
+  {
+    "nodeId": "ueo_D_1_1_randomized_subspace_svd_meth_aee1",
+    "repositoryId": "HI-UEO",
+    "territoryCode": "D.1.1.1",
+    "name": "Randomized Subspace SVD Methods",
+    "parentId": "ueo_D_svd_branch",
+    "depth": 3,
+    "description": "Probabilistic matrix sketching and randomized QB/SVD algorithms for large-scale matrices.",
+    "expansionAxes": [
+      "Algorithms",
+      "Spectral Error Bounds",
+      "Applications",
+      "Open Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": true,
+    "createdAt": "2026-11-22T17:34:53.549Z"
+  }
+]

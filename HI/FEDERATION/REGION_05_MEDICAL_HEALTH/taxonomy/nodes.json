@@ -1,0 +1,82 @@
+[
+  {
+    "nodeId": "reg05_n_5_1",
+    "regionId": "HI-REG-05",
+    "code": "5.1",
+    "name": "Human Anatomy, Physiology & Homeostasis",
+    "parentId": null,
+    "depth": 0,
+    "description": "Organ system mechanisms, cardiovascular, endocrine & respiratory balance.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.179Z"
+  },
+  {
+    "nodeId": "reg05_n_5_2",
+    "regionId": "HI-REG-05",
+    "code": "5.2",
+    "name": "Pathology, Immunology & Medical Microbiology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Innate/adaptive immunity, infectious disease agents, oncogenesis.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.179Z"
+  },
+  {
+    "nodeId": "reg05_n_5_3",
+    "regionId": "HI-REG-05",
+    "code": "5.3",
+    "name": "Pharmacology, Clinical Trials & Epidemiology",
+    "parentId": null,
+    "depth": 0,
+    "description": "Pharmacokinetics, randomized controlled evidence, biostatistics & outbreak modeling.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.179Z"
+  },
+  {
+    "nodeId": "reg05_n_5_4",
+    "regionId": "HI-REG-05",
+    "code": "5.4",
+    "name": "Diagnostics, Medical Imaging & Public Health",
+    "parentId": null,
+    "depth": 0,
+    "description": "MRI/CT reconstruction physics, PCR assays, preventive epidemiology.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.179Z"
+  }
+]

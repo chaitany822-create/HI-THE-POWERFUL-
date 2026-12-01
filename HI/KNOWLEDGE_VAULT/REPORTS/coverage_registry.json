@@ -1,0 +1,362 @@
+{
+  "generatedAt": "2026-11-20T12:38:07.934Z",
+  "vaultRoot": "/app/applet/HI/KNOWLEDGE_VAULT",
+  "totalKnownRepositories": 35,
+  "totalDiscoveredRepositories": 30,
+  "totalAccessibleDocuments": 78,
+  "totalAcquiredDocuments": 26,
+  "totalFailedAcquisitions": 6,
+  "totalRestrictedCollections": 10,
+  "totalRemainingUnprocessed": 52,
+  "measuredCoveragePct": 33.3,
+  "coverageMeasurementNote": "Measured coverage reflects verified acquired documents divided strictly by discovered eligible open-licensed catalog items (never fabricated). Restricted copyrighted portals are tracked separately.",
+  "domains": [
+    {
+      "knowledgeDomain": "ncert_education",
+      "knownRepositories": [
+        "NCERT Official Portal",
+        "NCERT Textbooks (Classes 1–12)",
+        "ePathshala & eResources",
+        "DIKSHA National Digital Infrastructure for Teachers",
+        "CIET-NCERT Digital Education",
+        "NPTEL & SWAYAM Engineering Lectures",
+        "NROER, Khan Academy & SWAYAM Educational Portals"
+      ],
+      "discoveredRepositories": [
+        "DIKSHA National Digital Infrastructure for Teachers",
+        "CIET-NCERT Digital Education",
+        "NPTEL & SWAYAM Engineering Lectures",
+        "NROER, Khan Academy & SWAYAM Educational Portals"
+      ],
+      "accessibleDocuments": 0,
+      "acquiredDocuments": 0,
+      "failedAcquisitions": 2,
+      "restrictedCollections": 7,
+      "remainingUnprocessedMaterials": 0,
+      "measuredCoveragePct": 0
+    },
+    {
+      "knowledgeDomain": "open_books",
+      "knownRepositories": [
+        "OpenStax Peer-Reviewed Textbooks",
+        "Wikibooks Open Textbooks",
+        "Project Gutenberg Public Domain Library",
+        "Open Textbook Library (UMN)",
+        "MIT OpenCourseWare",
+        "Open Book Publishers & OAPEN / DOAB",
+        "Noba Project Psychology",
+        "OER Commons Open Educational Resources"
+      ],
+      "discoveredRepositories": [
+        "OpenStax Peer-Reviewed Textbooks",
+        "Wikibooks Open Textbooks",
+        "Open Textbook Library (UMN)",
+        "MIT OpenCourseWare",
+        "Open Book Publishers & OAPEN / DOAB",
+        "Noba Project Psychology",
+        "OER Commons Open Educational Resources"
+      ],
+      "accessibleDocuments": 6,
+      "acquiredDocuments": 0,
+      "failedAcquisitions": 3,
+      "restrictedCollections": 2,
+      "remainingUnprocessedMaterials": 6,
+      "measuredCoveragePct": 0
+    },
+    {
+      "knowledgeDomain": "encyclopedic",
+      "knownRepositories": [
+        "Wikipedia (Preserved MediaWiki API + Full Article Extractor)",
+        "Wikidata & SPARQL Query Service",
+        "Wikisource & Wiktionary Open Corpus",
+        "Open Library & Internet Archive Metadata API",
+        "Encyclopaedia Britannica (Robots & Licence Check)",
+        "Internet Archive & Biodiversity Heritage Library"
+      ],
+      "discoveredRepositories": [
+        "Wikipedia (Preserved MediaWiki API + Full Article Extractor)",
+        "Wikidata & SPARQL Query Service",
+        "Wikisource & Wiktionary Open Corpus",
+        "Open Library & Internet Archive Metadata API",
+        "Internet Archive & Biodiversity Heritage Library"
+      ],
+      "accessibleDocuments": 39,
+      "acquiredDocuments": 20,
+      "failedAcquisitions": 1,
+      "restrictedCollections": 1,
+      "remainingUnprocessedMaterials": 19,
+      "measuredCoveragePct": 51.3
+    },
+    {
+      "knowledgeDomain": "scientific_research",
+      "knownRepositories": [
+        "arXiv e-Print API (Physics, CS, Math, Q-Bio)",
+        "Europe PMC Open Access Full-Text XML (incl. PLOS / PMC)",
+        "OpenAlex Scholarly Knowledge Index",
+        "Crossref, PubMed & Semantic Scholar APIs",
+        "DOAJ Directory of Open Access Journals",
+        "PLOS, Zenodo, CORE & Figshare Open Science Repositories"
+      ],
+      "discoveredRepositories": [
+        "arXiv e-Print API (Physics, CS, Math, Q-Bio)",
+        "Europe PMC Open Access Full-Text XML (incl. PLOS / PMC)",
+        "OpenAlex Scholarly Knowledge Index",
+        "Crossref, PubMed & Semantic Scholar APIs",
+        "DOAJ Directory of Open Access Journals",
+        "PLOS, Zenodo, CORE & Figshare Open Science Repositories"
+      ],
+      "accessibleDocuments": 10,
+      "acquiredDocuments": 0,
+      "failedAcquisitions": 0,
+      "restrictedCollections": 0,
+      "remainingUnprocessedMaterials": 10,
+      "measuredCoveragePct": 0
+    },
+    {
+      "knowledgeDomain": "programming_tech",
+      "knownRepositories": [
+        "Python 3 Official Documentation",
+        "MDN Web Docs, Rust Book & Go Docs",
+        "Stack Exchange Public Q&A API",
+        "ISO C++, Dev.Java, Go, Git SCM & GNU Official Documentation"
+      ],
+      "discoveredRepositories": [
+        "Python 3 Official Documentation",
+        "MDN Web Docs, Rust Book & Go Docs",
+        "Stack Exchange Public Q&A API",
+        "ISO C++, Dev.Java, Go, Git SCM & GNU Official Documentation"
+      ],
+      "accessibleDocuments": 7,
+      "acquiredDocuments": 1,
+      "failedAcquisitions": 0,
+      "restrictedCollections": 0,
+      "remainingUnprocessedMaterials": 6,
+      "measuredCoveragePct": 14.3
+    },
+    {
+      "knowledgeDomain": "ai_ml_quantum",
+      "knownRepositories": [
+        "GitHub Open-Source Repositories & AI/ML Docs API",
+        "PyTorch, TensorFlow, JAX, Keras, SciPy, SymPy, Pandas, Scikit-Learn, ONNX Docs",
+        "IBM Quantum (Qiskit), Google Cirq, NVIDIA CUDA-Q & PennyLane Docs"
+      ],
+      "discoveredRepositories": [
+        "GitHub Open-Source Repositories & AI/ML Docs API",
+        "PyTorch, TensorFlow, JAX, Keras, SciPy, SymPy, Pandas, Scikit-Learn, ONNX Docs",
+        "IBM Quantum (Qiskit), Google Cirq, NVIDIA CUDA-Q & PennyLane Docs"
+      ],
+      "accessibleDocuments": 11,
+      "acquiredDocuments": 2,
+      "failedAcquisitions": 0,
+      "restrictedCollections": 0,
+      "remainingUnprocessedMaterials": 9,
+      "measuredCoveragePct": 18.2
+    },
+    {
+      "knowledgeDomain": "gov_intl_data",
+      "knownRepositories": [
+        "NASA, World Bank, WHO & data.gov.in Open APIs"
+      ],
+      "discoveredRepositories": [
+        "NASA, World Bank, WHO & data.gov.in Open APIs"
+      ],
+      "accessibleDocuments": 5,
+      "acquiredDocuments": 3,
+      "failedAcquisitions": 0,
+      "restrictedCollections": 0,
+      "remainingUnprocessedMaterials": 2,
+      "measuredCoveragePct": 60
+    }
+  ],
+  "subjectsCovered": [
+    {
+      "subjectDir": "SCIENCE",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 11623,
+      "bytesStored": 234360
+    },
+    {
+      "subjectDir": "MATHEMATICS",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 5785,
+      "bytesStored": 113643
+    },
+    {
+      "subjectDir": "PHYSICS",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 4750,
+      "bytesStored": 97340
+    },
+    {
+      "subjectDir": "CHEMISTRY",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 6484,
+      "bytesStored": 133004
+    },
+    {
+      "subjectDir": "BIOLOGY",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 7359,
+      "bytesStored": 152646
+    },
+    {
+      "subjectDir": "MEDICINE",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 0,
+      "wordsExtracted": 41,
+      "bytesStored": 3729
+    },
+    {
+      "subjectDir": "ENGINEERING",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 2058,
+      "bytesStored": 43921
+    },
+    {
+      "subjectDir": "COMPUTER_SCIENCE",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 452,
+      "bytesStored": 13077
+    },
+    {
+      "subjectDir": "ARTIFICIAL_INTELLIGENCE",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 13316,
+      "bytesStored": 265719
+    },
+    {
+      "subjectDir": "QUANTUM_COMPUTING",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 730,
+      "bytesStored": 28706
+    },
+    {
+      "subjectDir": "HISTORY",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 16131,
+      "bytesStored": 321543
+    },
+    {
+      "subjectDir": "GEOGRAPHY",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 9240,
+      "bytesStored": 180104
+    },
+    {
+      "subjectDir": "POLITICAL_SCIENCE",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 2381,
+      "bytesStored": 51317
+    },
+    {
+      "subjectDir": "ECONOMICS",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 6764,
+      "bytesStored": 140297
+    },
+    {
+      "subjectDir": "LAW",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 1522,
+      "bytesStored": 30533
+    },
+    {
+      "subjectDir": "PHILOSOPHY",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 8037,
+      "bytesStored": 167317
+    },
+    {
+      "subjectDir": "PSYCHOLOGY",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 4216,
+      "bytesStored": 88246
+    },
+    {
+      "subjectDir": "LANGUAGES",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 5507,
+      "bytesStored": 115190
+    },
+    {
+      "subjectDir": "LITERATURE",
+      "acquiredDocuments": 0,
+      "verifiedDocuments": 0,
+      "wordsExtracted": 0,
+      "bytesStored": 0
+    },
+    {
+      "subjectDir": "AGRICULTURE",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 695,
+      "bytesStored": 15620
+    },
+    {
+      "subjectDir": "ASTRONOMY",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 955,
+      "bytesStored": 32599
+    },
+    {
+      "subjectDir": "ENVIRONMENT",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 9813,
+      "bytesStored": 194984
+    },
+    {
+      "subjectDir": "TECHNOLOGY",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 4535,
+      "bytesStored": 92119
+    },
+    {
+      "subjectDir": "ARTS_AND_CULTURE",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 16398,
+      "bytesStored": 322799
+    },
+    {
+      "subjectDir": "GOVERNMENT_DATA",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 67,
+      "bytesStored": 4200
+    },
+    {
+      "subjectDir": "OPEN_SOURCE_LIBRARIES",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 782,
+      "bytesStored": 32653
+    },
+    {
+      "subjectDir": "OTHER_KNOWLEDGE",
+      "acquiredDocuments": 1,
+      "verifiedDocuments": 1,
+      "wordsExtracted": 4072,
+      "bytesStored": 88256
+    }
+  ]
+}

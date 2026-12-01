@@ -1,0 +1,62 @@
+[
+  {
+    "nodeId": "reg10_n_10_1",
+    "regionId": "HI-REG-10",
+    "code": "10.1",
+    "name": "Sequence Architectures: Transformers, SSMs & Sparse MoE",
+    "parentId": null,
+    "depth": 0,
+    "description": "Attention kernels, RoPE, Mamba/state-space, conditional expert routing.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.183Z"
+  },
+  {
+    "nodeId": "reg10_n_10_2",
+    "regionId": "HI-REG-10",
+    "code": "10.2",
+    "name": "Learning Theory, Optimization, RL & Self-Supervised Objectives",
+    "parentId": null,
+    "depth": 0,
+    "description": "InfoNCE contrastive learning, policy gradient/DPO, AdamW, generalization bounds.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.183Z"
+  },
+  {
+    "nodeId": "reg10_n_10_3",
+    "regionId": "HI-REG-10",
+    "code": "10.3",
+    "name": "Neuro-Symbolic Reasoning, Interpretability, Agents & AI Safety",
+    "parentId": null,
+    "depth": 0,
+    "description": "Formal verifiers, mechanistic interpretability, automated scientific discovery.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.183Z"
+  }
+]

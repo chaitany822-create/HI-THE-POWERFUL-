@@ -1,0 +1,12 @@
+{
+  "repositoryId": "HI-UEO",
+  "repositoryTitle": "HI Universal Engineering & Intelligence Ontology",
+  "storageRoot": "HI/UEO",
+  "targetInventory": 900000,
+  "totalDistinctRecords": 44,
+  "totalTaxonomyNodes": 38,
+  "totalEntities": 44,
+  "totalRelationships": 6,
+  "totalEvidenceRecords": 46,
+  "updatedAt": "2026-12-01T09:03:27.802Z"
+}

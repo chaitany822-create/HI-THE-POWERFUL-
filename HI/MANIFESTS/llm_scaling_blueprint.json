@@ -1,0 +1,73 @@
+{
+  "generatedAt": "2026-11-27T12:07:40.215Z",
+  "currentCpuRuntime": {
+    "activeCheckpoint": "stage-vault-pretrain",
+    "parameterCount": 858368,
+    "tokenizerVocabSize": 1536,
+    "resources": {
+      "cpuCores": 2,
+      "cpuModel": "unknown",
+      "totalMemoryGB": 4,
+      "freeMemoryGB": 2.76,
+      "processRssMB": 872.4,
+      "gpuCount": 0,
+      "deviceLabel": "CPU (2 vCPU threads, 4.0 GiB RAM, 0 GPUs)"
+    }
+  },
+  "exportedCorpusJsonlPath": "HI/MANIFESTS/llm_corpus_export.jsonl",
+  "exportedRecordsCount": 250,
+  "blueprintManifestPath": "HI/MANIFESTS/llm_scaling_blueprint.json",
+  "scalingTiers": [
+    {
+      "tier": "HI-Micro-Native (Active Host CPU)",
+      "approxParams": "858,368",
+      "architectureSpec": {
+        "vocabSize": 1536,
+        "dModel": 128,
+        "nLayers": 4,
+        "nHeads": 4,
+        "nKvHeadsGqa": 4,
+        "dFfSwiglu": 384,
+        "contextLen": 72,
+        "ropeTheta": 10000
+      },
+      "estimatedVramFp16TrainGB": 0.05,
+      "hardwareRequirement": "Runs directly in Pure-TS on current 2-vCPU host with exact analytical backprop & KV-cache.",
+      "runnableOnCurrentHost": true
+    },
+    {
+      "tier": "HI-Compact-125M (Single Workstation GPU)",
+      "approxParams": "125M",
+      "architectureSpec": {
+        "vocabSize": 32000,
+        "dModel": 768,
+        "nLayers": 12,
+        "nHeads": 12,
+        "nKvHeadsGqa": 4,
+        "dFfSwiglu": 2048,
+        "contextLen": 4096,
+        "ropeTheta": 500000
+      },
+      "estimatedVramFp16TrainGB": 6.5,
+      "hardwareRequirement": "Requires CUDA/ROCm PyTorch runner (>= 16 GB VRAM GPU; cannot train natively in Node 2-vCPU).",
+      "runnableOnCurrentHost": false
+    },
+    {
+      "tier": "HI-Frontier-7B (Multi-GPU FSDP/DeepSpeed)",
+      "approxParams": "7.0B",
+      "architectureSpec": {
+        "vocabSize": 65536,
+        "dModel": 4096,
+        "nLayers": 32,
+        "nHeads": 32,
+        "nKvHeadsGqa": 8,
+        "dFfSwiglu": 11008,
+        "contextLen": 32768,
+        "ropeTheta": 1000000
+      },
+      "estimatedVramFp16TrainGB": 145,
+      "hardwareRequirement": "Requires 4x–8x 80GB H100/A100 GPUs with PyTorch FSDP + FlashAttention + curated TB corpus.",
+      "runnableOnCurrentHost": false
+    }
+  ]
+}

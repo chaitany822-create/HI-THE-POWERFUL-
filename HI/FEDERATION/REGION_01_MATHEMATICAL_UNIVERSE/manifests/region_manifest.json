@@ -1,0 +1,12 @@
+{
+  "regionId": "HI-REG-01",
+  "codeName": "MATHEMATICAL_UNIVERSE",
+  "title": "REGION 01 — Mathematical Universe",
+  "idPrefix": "REG01-",
+  "coupledLegacySystem": null,
+  "recordsCount": 2,
+  "entitiesCount": 3,
+  "relationshipsCount": 1,
+  "taxonomyNodesCount": 7,
+  "updatedAt": "2026-12-01T09:03:27.831Z"
+}

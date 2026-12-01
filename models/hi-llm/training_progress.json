@@ -1,0 +1,8 @@
+{
+  "status": "paused_missing_dependencies",
+  "stage": "Stage3_Science_Preparing",
+  "step": 0,
+  "totalSteps": 100,
+  "rssMB": 0,
+  "reason": "Python runtime lacks pip, torch, and datasets packages (/opt/hi-ml/venv not present; 2 vCPU / 4.0 GiB RAM / no GPU). Existing checkpoints preserved."
+}

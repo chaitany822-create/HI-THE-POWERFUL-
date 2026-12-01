@@ -1,0 +1,53 @@
+HI 3.0 COMPLETE SOURCE ARCHIVE — 9-PART RECONSTRUCTION INSTRUCTIONS
+====================================================================
+
+Original Archive : HI_3.0_COMPLETE_SOURCE.zip
+Original Size    : 179978972 bytes
+Original SHA-256 : 888b1efe94310bf5f983e2c32d093aea48a426aa5479a73c356317ebca8c3691
+
+Parts (9 total, byte-exact split):
+  - HI_3.0_SOURCE.part001  (20000000 bytes)  SHA-256: bbfd7d733c85b21b9e30899b44fa99e908b96b9fda8049c4c7e094067cfcbd83
+  - HI_3.0_SOURCE.part002  (20000000 bytes)  SHA-256: e60c61958e5664be3412fffc34ca2e1accb575d6c7bdbb4f3470324de94336fe
+  - HI_3.0_SOURCE.part003  (20000000 bytes)  SHA-256: 3e0ac234d801510e14d4aab77980fa9b791bb286cbd4dd1576adf44df5469f05
+  - HI_3.0_SOURCE.part004  (20000000 bytes)  SHA-256: df9df65b5cda6749135e25dbc8c88beb4cfc713cde635895c87243fdbf08dd33
+  - HI_3.0_SOURCE.part005  (20000000 bytes)  SHA-256: 43370d99e04bcd91070ceb147a011790a296d643074c57cdf3a607bd2f03b8b6
+  - HI_3.0_SOURCE.part006  (20000000 bytes)  SHA-256: 9724d9e6c48d5feef58c2043fc35e32074f75a029e9e1b3372b2f75d22860002
+  - HI_3.0_SOURCE.part007  (20000000 bytes)  SHA-256: bbc60587126c6e547890390589a8948f9bce841dd7300a5b54f738e2c5083925
+  - HI_3.0_SOURCE.part008  (20000000 bytes)  SHA-256: 32f63d3a02979af665920dce11b776b96780c49b6762a79a1d0900af077774bf
+  - HI_3.0_SOURCE.part009  (19978972 bytes)  SHA-256: 05bd985d216e06bf2ec70298fd7265744e67c1f3fc940ec154e547a633428a58
+
+OPTION A — Reconstruct Directly Inside ChatGPT (Easiest on Android)
+-------------------------------------------------------------------
+1. Download all 9 files (HI_3.0_SOURCE.part001 through HI_3.0_SOURCE.part009)
+   to your Android phone's Downloads folder.
+2. Open ChatGPT on Android and attach/upload all 9 part files (you can upload
+   in batches if a single message has an attachment count limit).
+3. Send this prompt to ChatGPT:
+   "Concatenate HI_3.0_SOURCE.part001 through HI_3.0_SOURCE.part009 in order into
+   HI_3.0_COMPLETE_SOURCE.zip, verify its size is 179978972 bytes and
+   SHA-256 is 888b1efe94310bf5f983e2c32d093aea48a426aa5479a73c356317ebca8c3691, then extract the ZIP to inspect the project."
+
+OPTION B — Reconstruct on Android (Termux) / Linux / macOS
+----------------------------------------------------------
+  cat HI_3.0_SOURCE.part001 HI_3.0_SOURCE.part002 HI_3.0_SOURCE.part003 \
+      HI_3.0_SOURCE.part004 HI_3.0_SOURCE.part005 HI_3.0_SOURCE.part006 \
+      HI_3.0_SOURCE.part007 HI_3.0_SOURCE.part008 HI_3.0_SOURCE.part009 \
+      > HI_3.0_COMPLETE_SOURCE.zip
+
+  sha256sum HI_3.0_COMPLETE_SOURCE.zip
+  # Expected: 888b1efe94310bf5f983e2c32d093aea48a426aa5479a73c356317ebca8c3691
+
+OPTION C — Reconstruct on Windows (Command Prompt)
+--------------------------------------------------
+  copy /b HI_3.0_SOURCE.part001+HI_3.0_SOURCE.part002+HI_3.0_SOURCE.part003+HI_3.0_SOURCE.part004+HI_3.0_SOURCE.part005+HI_3.0_SOURCE.part006+HI_3.0_SOURCE.part007+HI_3.0_SOURCE.part008+HI_3.0_SOURCE.part009 HI_3.0_COMPLETE_SOURCE.zip
+  certutil -hashfile HI_3.0_COMPLETE_SOURCE.zip SHA256
+
+OPTION D — Reconstruct in Python (Any Platform)
+-----------------------------------------------
+  import hashlib
+  out = "HI_3.0_COMPLETE_SOURCE.zip"
+  with open(out, "wb") as w:
+      for i in range(1, 10):
+          with open(f"HI_3.0_SOURCE.part{i:03d}", "rb") as r:
+              w.write(r.read())
+  print(hashlib.sha256(open(out, "rb").read()).hexdigest())

@@ -1,0 +1,62 @@
+[
+  {
+    "nodeId": "reg27_n_27_1",
+    "regionId": "HI-REG-27",
+    "code": "27.1",
+    "name": "Unsolved Mathematical & Computational Problems",
+    "parentId": null,
+    "depth": 0,
+    "description": "P vs NP, Riemann Hypothesis, Navier-Stokes global smoothness, Hodge/Birch-Swinnerton-Dyer.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.201Z"
+  },
+  {
+    "nodeId": "reg27_n_27_2",
+    "regionId": "HI-REG-27",
+    "code": "27.2",
+    "name": "Open Physical, Biological & Emerging Scientific Frontiers",
+    "parentId": null,
+    "depth": 0,
+    "description": "Quantum gravity, dark matter/energy nature, abiogenesis pathway, origin of consciousness.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.201Z"
+  },
+  {
+    "nodeId": "reg27_n_27_3",
+    "regionId": "HI-REG-27",
+    "code": "27.3",
+    "name": "HI-Detected Research Gaps & Emerging Knowledge Territories",
+    "parentId": null,
+    "depth": 0,
+    "description": "Structured missing-evidence & newly registered interdisciplinary inquiries.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.201Z"
+  }
+]

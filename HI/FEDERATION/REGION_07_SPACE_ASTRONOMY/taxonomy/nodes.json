@@ -1,0 +1,62 @@
+[
+  {
+    "nodeId": "reg07_n_7_1",
+    "regionId": "HI-REG-07",
+    "code": "7.1",
+    "name": "Stellar Evolution, Exoplanets & Planetary Science",
+    "parentId": null,
+    "depth": 0,
+    "description": "HR diagram nucleosynthesis, transit photometry, radial velocity, planetary atmospheres.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.180Z"
+  },
+  {
+    "nodeId": "reg07_n_7_2",
+    "regionId": "HI-REG-07",
+    "code": "7.2",
+    "name": "Galactic Astronomy & Observational Cosmology",
+    "parentId": null,
+    "depth": 0,
+    "description": "CMB anisotropy, baryon acoustic oscillations, supermassive black holes, JWST/ALMA surveys.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.180Z"
+  },
+  {
+    "nodeId": "reg07_n_7_3",
+    "regionId": "HI-REG-07",
+    "code": "7.3",
+    "name": "Orbital Mechanics & Space Exploration Missions",
+    "parentId": null,
+    "depth": 0,
+    "description": "Keplerian/Lagrange trajectories, deep-space telemetry, rovers & observatories.",
+    "atomizationAxes": [
+      "Core Concepts & Phenomena",
+      "Governing Equations & Models",
+      "Experimental & Observational Evidence",
+      "Measurements & Units",
+      "Competing Explanations",
+      "Limitations & Unresolved Questions"
+    ],
+    "childNodeIds": [],
+    "isDiscoveredExpansion": false,
+    "createdAt": "2026-11-28T09:58:40.180Z"
+  }
+]
